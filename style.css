@@ -164,6 +164,45 @@ h3 { font-size: 1.6rem; color: var(--focus); }
   .page { flex: 0 0 47%; }
 }
 
+/* The old paper scroll that opens over a standing-still run (see ui/PaperScroll.kt). */
+.scroll-layer { background: rgb(20 10 4 / .43); pointer-events: auto; cursor: pointer; }
+.scroll { position: relative; display: flex; flex-direction: column; align-items: center; width: min(46rem, 100% - 2rem); max-height: 100%; }
+.rod { position: relative; z-index: 1; flex: none; width: calc(100% + 2.6rem); height: 1.3rem; border-radius: .55rem; background: linear-gradient(#7a4a26, #b27440 35%, #4e2a12); box-shadow: 0 .3rem .7rem rgb(0 0 0 / .35); }
+.rod::before, .rod::after { content: ""; position: absolute; top: -.3rem; bottom: -.3rem; width: 1.7rem; border-radius: .75rem; background: linear-gradient(#965c22, #dea44c 35%, #683a14); }
+.rod::before { left: -.8rem; }
+.rod::after { right: -.8rem; }
+/* It unrolls by growing from nothing to the height of its words: WebScroll.OPEN_MILLIS. */
+.paper {
+  width: 100%; height: 0; min-height: 0; flex: 0 1 auto; margin: -.3rem 0; overflow: hidden; transition: height .38s ease-in-out; color: var(--ink); text-align: center; touch-action: pan-y;
+  background:
+    radial-gradient(circle at 18% 74%, rgb(140 90 30 / .16), transparent 5.5rem), radial-gradient(circle at 83% 20%, rgb(140 90 30 / .13), transparent 4.5rem), radial-gradient(circle at 66% 92%, rgb(140 90 30 / .1), transparent 3.5rem),
+    linear-gradient(90deg, #cda86c, #f0deb2 9%, #f8eccc 50%, #f0deb2 91%, #cda86c);
+  clip-path: polygon(.35rem 0, 0 6%, .3rem 13%, .05rem 21%, .35rem 30%, .1rem 38%, .3rem 47%, 0 55%, .3rem 64%, .1rem 72%, .35rem 81%, .05rem 90%, .3rem 100%,
+    calc(100% - .1rem) 100%, calc(100% - .35rem) 92%, 100% 84%, calc(100% - .3rem) 75%, calc(100% - .05rem) 66%, calc(100% - .35rem) 57%, 100% 48%, calc(100% - .3rem) 40%, calc(100% - .1rem) 31%, calc(100% - .35rem) 22%, 100% 12%, calc(100% - .3rem) 0);
+}
+.scroll.open .paper { transition-duration: .7s; }
+.scroll.read .paper { overflow-y: auto; }
+.written { padding: 1.7rem 2.4rem 1.4rem; }
+.scroll :is(h2, h3, p) { text-shadow: none; }
+.scroll h2 { font-size: 1.85rem; }
+.scroll h3 { font-size: 1.5rem; color: #8e2c12; text-align: left; }
+.telling { display: flex; align-items: center; gap: 1.6rem; margin-top: .9rem; }
+.shown { flex: none; }
+.shown > img { display: block; width: 12.5rem; height: 12.5rem; border-radius: .9rem; margin: 0 auto; }
+.gift { display: flex; align-items: center; justify-content: center; gap: .5em; margin-top: .6rem; font-size: 1.2rem; color: #8e2c12; }
+.scroll .story { margin-top: .35rem; font-size: 1.1rem; font-weight: 500; }
+.go-on { margin-top: .8rem; font-size: 1rem; font-weight: 500; color: #7c5430; opacity: 0; transition: opacity .25s; }
+.scroll.read .go-on { opacity: 1; }
+.count { position: absolute; inset: 0; margin: auto; width: fit-content; height: fit-content; font-size: 9rem; line-height: 1; color: var(--focus); text-shadow: 0 .4rem 1.2rem #000, 0 .1rem .3rem #000; }
+.count.pop { animation-duration: .33s; }
+@media (orientation: portrait) {
+  .scroll { width: calc(100% - 2rem); }
+  .written { padding: 1.5rem 1.5rem 1.2rem; }
+  .telling { flex-direction: column; gap: .8rem; }
+  .scroll h3 { text-align: center; }
+  .scroll .story { font-size: 1.15rem; }
+}
+
 /* Arrow buttons, laid out as on a remote. */
 .pad { position: absolute; right: 1.2rem; bottom: calc(var(--edge-bottom) + 3rem); display: grid; grid-template: repeat(3, 64px) / repeat(3, 64px); place-items: center; }
 .pad.on-left { right: auto; left: 1.2rem; }

@@ -49,8 +49,8 @@ const FILES = {
  "img/ic_tale_kerbau.svg": "3c3c116b35bde2a52d54650ae8e926ca3e439ac30089f735d8bdc4dfeb1ee011",
  "img/ic_tale_siput.svg": "b6a928d0aab3f710c57749d235dc5ef74d1620c6b28396077528659ea5ee5b04",
  "img/ic_tale_timun.svg": "3221519ba1c51b99420dd8f3fa3f2174556ac41d38914a0ff7905ea3cdc59a49",
- "index.html": "e8dbf05f3d0b208fb4812f02f89c333f89f83d17cb9be2b8595f5a205e403956",
- "kancil.mjs": "b6cdea95d2aa835ea6fec86268834c8387f1393e2e465197dfd3fbacaa570569",
+ "index.html": "83eabff04a6ca26573fdf93fa06c072255b2aa62844f2a3d986e482908ab38cc",
+ "kancil.mjs": "ef90b9a7ccf1726c36b54a31c8045253bfba5e3cf445cae097a933d4f72bdc60",
  "kancil.webmanifest": "03245c16fa0cfdaba106de609f23b422fae98f43e5a16284d96ea8dca0259960",
  "sound/amb_crickets.wav": "093d2cf713618150143ada2ae62fa99fbd9a25a8fb2a052ef7d2f3c0b0dae08a",
  "sound/amb_forest.wav": "0c378e10430319b30b1f07bec8269ab11e7c9ed7f8f4b639d83f8336a1163bf4",
@@ -81,6 +81,7 @@ const FILES = {
  "sound/sfx_latex.wav": "b2642bb32a5f54a91f8782c4a423b7f299c5a6fa9214aeded0316c1b417b0838",
  "sound/sfx_memerang.wav": "900ad9a6e098cbbdee5cd02969ff8cf20910acf18b490b89781855358cb9da65",
  "sound/sfx_new_best.wav": "371bb4ef22163acdae97660cc337287e8a3806421c06969c39e4ee36e7738e81",
+ "sound/sfx_paper.wav": "b194bfd6075b50a2f740a8107cf5292988de3f927bd8f37aa1fb9cd827061534",
  "sound/sfx_rain.wav": "34a316bb5d7c0fb6ecc9f8f5f11ca13a2b60c50e45fb2cb21ac85cf4d6addb1a",
  "sound/sfx_roar.wav": "e7b8df308daa8a96c100ef4f8d3f7fea60f9a0e40cbb5c0a77bde732e57d6fdd",
  "sound/sfx_splash.wav": "6e238ba105d16cd0a2310a4cc33b422b5d81c87b05d7791537b4330373d6a458",
@@ -92,7 +93,7 @@ const FILES = {
  "sound/sfx_ui_select.wav": "8bec276eb62eb4c15d98069ec53f051287ccb93dbbeb0930189a8c7b58e2f517",
  "sound/sfx_whistle.wav": "7585504724abfe74ac225a5d3d079b1dc5d3078c780f9d01794bbad1569aacf3",
  "sound/sfx_wings.wav": "bd4bb848a5a78b572302211b3b407da5ef87359da03ccf47cec61130701b2d8b",
- "style.css": "e59358d91c500aa3ab5d5ae9445d82b50a110d0574d60acadf471e8680b33394"
+ "style.css": "9793209a25a0cb3af4477df122f281d94d12c9e79220fc4f448d57f64740a539"
 };
 
 const PREFIX = "kancil-";
