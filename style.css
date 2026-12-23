@@ -15,7 +15,7 @@
   --edge-bottom: max(1.2rem, env(safe-area-inset-bottom));
 }
 @media (orientation: portrait) {
-  :root { font-size: clamp(12px, 3.7vw, 24px); --edge-x: 1rem; }
+  :root { font-size: clamp(12px, min(3.7vw, 1.75vh), 24px); --edge-x: 1rem; }
 }
 
 [hidden] { display: none !important; }
@@ -77,6 +77,9 @@ img { width: 1.3em; height: 1.3em; vertical-align: -.3em; }
   /* With arrow buttons below, it goes over the animal instead. */
   #ui:has(.pad:not([hidden])) :is(.hint, .banner.low) { top: 40%; bottom: auto; }
 }
+/* Above the discoveries' banner. */
+.banner.mission-done { bottom: calc(var(--edge-bottom) + 3.8rem); }
+@media (orientation: portrait) { .banner.mission-done { bottom: calc(var(--edge-bottom) + 7rem); } }
 .gold { background: rgb(255 201 60 / .93); color: var(--ink); font-size: 1.75rem; }
 .area { font-size: 2.1rem; }
 .about { font-size: 1.15rem; font-weight: 400; color: var(--hint); }
@@ -117,7 +120,21 @@ img { width: 1.3em; height: 1.3em; vertical-align: -.3em; }
 .layer:has(~ .gate:not([hidden])) { visibility: hidden; }
 @media (orientation: portrait) {
   /* Leaves the chosen animal in sight below. */
-  .layer.side { align-items: flex-start; justify-content: center; padding-left: var(--edge-x); }
+  .layer.side { flex-direction: column; align-items: center; justify-content: flex-start; gap: .8rem; padding-left: var(--edge-x); }
+  .layer.side .card { flex: 0 1 auto; min-height: 0; }
+}
+/* The day's missions, across from the home card, with the animal between them. */
+.missions { position: absolute; top: var(--edge-top); right: var(--edge-x); width: 18rem; padding: .7rem 1.2rem .9rem; border-radius: 1.5rem; background: var(--wood); font-size: 1.05rem; }
+.missions h3 { font-size: 1.35rem; }
+.missions .note { margin-top: .5rem; }
+.mission { margin-top: .5rem; line-height: 1.25; }
+.tally { display: flex; gap: 1.2rem; font-weight: 400; color: var(--hint); }
+.good .tally { color: inherit; }
+@media (orientation: portrait) {
+  /* Below the card, never over it: the card scrolls if the screen is too short for both. */
+  .missions { position: static; flex: none; width: 100%; margin-top: auto; }
+  .mission { display: flex; justify-content: space-between; gap: 1rem; }
+  .tally { flex: none; }
 }
 h1 { font-size: 2.5rem; line-height: 1.1; }
 h1 span { display: block; font-size: 1.65rem; color: var(--focus); }
