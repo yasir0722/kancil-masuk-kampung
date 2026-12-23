@@ -3,8 +3,11 @@
 Android TV game: help Sang Kancil hop across roads, rivers and railways through the kampung.
 Play with the TV remote or a gamepad. In English and Bahasa Melayu.
 
-This repository holds **only the APK releases**. The game checks it for updates
-(Settings → Check for updates).
+## Play in a browser
+
+https://yasir0722.github.io/kancil-masuk-kampung/
+
+Nothing to install. Play with the arrow keys on a computer, or swipe on a phone.
 
 ## Install on an Android TV
 
@@ -14,6 +17,10 @@ and install the file:
 https://github.com/yasir0722/kancil-masuk-kampung/releases/latest/download/KancilMasukKampung.apk
 
 After that, new versions install from inside the game: Settings → Check for updates.
+
+## What is in this repository
+
+The APK releases, which the game checks for updates, and the browser version (branch `gh-pages`).
 
 ## Release format
 
