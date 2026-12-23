@@ -1,0 +1,176 @@
+/* The same look as the TV game (see ui/MenuKit.kt): brown wood panels, yellow for what is in focus.
+   One rem is 16 of the TV's units, on a screen 960 by 540 of them. */
+:root {
+  font-size: clamp(12px, min(1.667vw, 2.963vh), 28px);
+  --wood: rgb(59 31 14 / .88);
+  --wood-light: rgb(59 31 14 / .67);
+  --button: rgb(122 74 42 / .9);
+  --focus: #ffd54f;
+  --ink: #3e200c;
+  --hint: #ffe0b2;
+  --good: #aeea00;
+  --gold: #ffc93c;
+  --edge-x: max(1.6rem, env(safe-area-inset-left), env(safe-area-inset-right));
+  --edge-top: max(1.2rem, env(safe-area-inset-top));
+  --edge-bottom: max(1.2rem, env(safe-area-inset-bottom));
+}
+@media (orientation: portrait) {
+  :root { font-size: clamp(12px, 3.7vw, 24px); --edge-x: 1rem; }
+}
+
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; overflow: hidden; background: #7ec4d8; color: #fff;
+  font-family: system-ui, -apple-system, Roboto, sans-serif; font-weight: 700;
+  -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none; touch-action: none;
+}
+#game { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+#sorry, noscript { position: fixed; inset: 0; margin: auto; padding: 2rem; height: fit-content; text-align: center; background: var(--wood); }
+button { font: inherit; color: inherit; border: 0; margin: 0; pointer-events: auto; cursor: pointer; touch-action: manipulation; }
+h1, h2, h3, h4, p { margin: 0; text-shadow: 0 .12rem .25rem rgb(0 0 0 / .6); }
+img { width: 1.3em; height: 1.3em; vertical-align: -.3em; }
+.card { background: var(--wood); border-radius: 1.5rem; }
+.panel { background: var(--wood-light); border-radius: 1.1rem; }
+
+/* Fruit pictures with their counts. */
+.basket { display: inline-flex; vertical-align: middle; flex-wrap: wrap; justify-content: center; gap: .2em .8em; }
+.amount { position: relative; display: inline-flex; align-items: center; gap: .25em; white-space: nowrap; }
+.amount > * { display: inline-block; }
+
+/* While playing. */
+.top { position: absolute; top: var(--edge-top); left: var(--edge-x); right: var(--edge-x); display: flex; align-items: flex-start; gap: .8rem; }
+.scores { display: flex; gap: 1.4rem; padding: .5rem 1.2rem .6rem; }
+.label { font-size: 1rem; letter-spacing: .12em; color: var(--hint); }
+.score { font-size: 2.75rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.hearts { font-size: 1.9rem; line-height: 1.2; white-space: nowrap; }
+.heart { color: #ff5252; margin-left: .15em; }
+.heart.lost { color: rgb(255 255 255 / .43); }
+.fruits { margin-left: auto; padding: .6rem 1.2rem; font-size: 1.5rem; text-align: right; }
+.latex { margin-top: .3rem; }
+.gain { position: absolute; right: 0; top: 0; color: #ffeb3b; font-size: 1.1rem; opacity: 0; text-shadow: 0 .1rem .2rem rgb(0 0 0 / .6); }
+.pause { position: relative; flex: none; width: 3.4rem; height: 3.4rem; border-radius: 1.1rem; background: var(--wood-light); }
+.pause::before { content: ""; position: absolute; inset: 1.05rem 1.1rem; border: solid #fff; border-width: 0 .38rem; }
+@media (pointer: coarse) { .pause { min-width: 48px; min-height: 48px; } }
+@media (orientation: portrait) {
+  .top { flex-wrap: wrap; }
+  .pause { order: 1; margin-left: auto; }
+  .fruits { order: 2; margin: 0; font-size: 1.35rem; }
+}
+/* The clock and the screen time left, in the one corner nothing else uses. */
+.clock { position: absolute; right: var(--edge-x); bottom: var(--edge-bottom); padding: .35rem 1rem .45rem; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.bubble { position: absolute; inset: 0; margin: auto; width: 9.4rem; height: 9.4rem; border-radius: 50%; display: grid; place-items: center; font-size: 4rem; background: #e53935; border: .25rem solid #fff; box-shadow: 0 .5rem 1.5rem rgb(0 0 0 / .4); animation: pop .38s; }
+
+.hint { position: absolute; bottom: var(--edge-bottom); left: 50%; translate: -50% 0; padding: .6rem 1.7rem .7rem; font-size: 1.5rem; width: max-content; max-width: 92vw; text-align: center; }
+
+.banner { position: absolute; top: 7.5rem; left: 50%; translate: -50% 0; padding: .6rem 2rem .8rem; border-radius: 1.5rem; text-align: center; white-space: pre-line; width: max-content; max-width: 92vw; opacity: 0; }
+@media (orientation: portrait) { .banner { top: 13rem; } }
+.banner.low { top: auto; bottom: var(--edge-bottom); font-size: 1.4rem; }
+@media (orientation: portrait) {
+  .hint, .banner.low { bottom: calc(var(--edge-bottom) + 3.2rem); }
+  /* With arrow buttons below, it goes over the animal instead. */
+  #ui:has(.pad:not([hidden])) :is(.hint, .banner.low) { top: 40%; bottom: auto; }
+}
+.gold { background: rgb(255 201 60 / .93); color: var(--ink); font-size: 1.75rem; }
+.area { font-size: 2.1rem; }
+.about { font-size: 1.15rem; font-weight: 400; color: var(--hint); }
+
+/* 3 seconds: WebHud.BANNER_MILLIS. */
+.announce { animation: announce 3s backwards; }
+@keyframes announce {
+  0% { opacity: 0; scale: .85; }
+  4% { opacity: 1; }
+  8% { scale: 1.06; }
+  13%, 80% { opacity: 1; scale: 1; }
+  100% { opacity: 0; }
+}
+.pop { animation: pop .38s; }
+@keyframes pop { 0% { scale: 1.45; } 70% { scale: .95; } }
+.rise { animation: rise .95s; }
+@keyframes rise { 0%, 37% { opacity: 1; translate: 0 -.9rem; } 100% { opacity: 0; translate: 0 -2.4rem; } }
+
+/* The screens around the game. */
+.layer { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: var(--edge-top) var(--edge-x) var(--edge-bottom); }
+.layer.side { justify-content: flex-start; padding-left: max(3rem, var(--edge-x)); }
+.layer .card { display: flex; flex-direction: column; align-items: center; gap: .3rem; width: min(26rem, 100%); max-height: 100%; overflow: auto; touch-action: pan-y; padding: 1rem 2rem 1.4rem; text-align: center; pointer-events: auto; font-size: 1.2rem; }
+.layer.side .card { width: min(24rem, 100%); }
+.layer .card.wide { width: min(34rem, 100%); }
+.layer .card.full { width: auto; max-width: 100%; padding-inline: 1.5rem; }
+.card.full > .choice { width: min(18rem, 100%); flex: none; }
+.layer.high { align-items: flex-start; }
+.layer.gate { background: rgb(0 0 0 / .59); pointer-events: auto; }
+.layer:has(~ .gate:not([hidden])) { visibility: hidden; }
+@media (orientation: portrait) {
+  /* Leaves the chosen animal in sight below. */
+  .layer.side { align-items: flex-start; justify-content: center; padding-left: var(--edge-x); }
+}
+h1 { font-size: 2.5rem; line-height: 1.1; }
+h1 span { display: block; font-size: 1.65rem; color: var(--focus); }
+h2 { font-size: 2.1rem; line-height: 1.2; }
+.big { font-size: 1.9rem; }
+.note { color: var(--hint); font-weight: 400; }
+.good { color: var(--good); }
+.gold-text { color: var(--focus); }
+.choice { width: 100%; margin-top: .35rem; flex: none; padding: .45rem 1rem .55rem; min-height: 2.7rem; border-radius: .9rem; background: var(--button); font-size: 1.35rem; outline: none; transition: scale .12s; }
+p + .choice, h2 + .choice { margin-top: .7rem; }
+.choice:focus { background: var(--focus); color: var(--ink); scale: 1.05; }
+.choice:disabled { opacity: .55; cursor: default; }
+
+.sum { font-size: 2.5rem; }
+
+/* Cards to choose from: animal friends in a row that scrolls, and the shop's two shelves. */
+.strip { display: flex; gap: .75rem; max-width: 100%; overflow-x: auto; padding: .7rem .6rem; touch-action: pan-x; scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / .4) transparent; flex: none; }
+.shelf { display: flex; gap: .75rem; padding: .3rem; max-width: 100%; }
+.tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; flex: none; width: 9.4rem; min-width: 0; padding: .5rem .4rem .6rem; border-radius: .9rem; background: var(--button); font-size: 1rem; font-weight: 400; outline: none; transition: scale .12s; }
+.tile strong { font-size: 1.35rem; line-height: 1.15; }
+.tile > img { width: 2.8rem; height: 2.8rem; }
+.tile.dim { opacity: .6; }
+.tile.chosen, .entry.chosen { background: #b0781e; }
+.tile:disabled { background: rgb(40 21 9 / .59); cursor: default; }
+.tile:focus { background: var(--focus); color: var(--ink); scale: 1.05; opacity: 1; }
+@media (orientation: portrait) {
+  /* Above the clock. */
+  .layer { padding-bottom: calc(var(--edge-bottom) + 2.9rem); }
+  .layer .card.wide { padding-inline: 1.1rem; }
+  .layer .card.full { padding-inline: .8rem; }
+  .shelf { gap: .4rem; width: 100%; }
+  .shelf .tile { flex: 1 1 0; width: auto; padding-inline: .15rem; font-size: .85rem; }
+  .shelf .tile strong { font-size: 1.05rem; }
+  .shelf .tile > img { width: 2.6rem; height: 2.6rem; }
+}
+
+/* Buku Penemuan: the chapters on the left, the page on the right. */
+.layer .card.book { overflow: hidden; }
+.spread { display: flex; gap: 1rem; margin-top: .4rem; width: 51rem; max-width: 100%; height: 22rem; min-height: 0; flex: 0 1 auto; }
+.chapters { flex: 0 0 20rem; overflow-y: auto; padding: .3rem 1rem; display: flex; flex-direction: column; gap: .35rem; touch-action: pan-y; scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / .4) transparent; }
+h4 { font-size: 1.05rem; color: var(--hint); margin-top: .6rem; }
+.entry { flex: none; padding: .35rem .7rem .45rem; border-radius: .9rem; background: var(--button); font-size: 1.1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; outline: none; }
+.entry:focus { background: var(--focus); color: var(--ink); scale: 1.03; }
+.page { flex: 1; min-width: 0; overflow-y: auto; padding: .8rem 1.4rem; border-radius: .9rem; background: rgb(40 21 9 / .59); touch-action: pan-y; }
+.plate img { width: 5.5rem; height: 5.5rem; border-radius: .8rem; display: block; margin: 0 auto .4rem; }
+h3 { font-size: 1.6rem; color: var(--focus); }
+.story { margin-top: .5rem; font-size: 1.15rem; font-weight: 400; line-height: 1.35; text-align: left; white-space: pre-line; }
+.story.hint-text { text-align: center; }
+.stamps { display: flex; justify-content: center; gap: 3rem; margin-top: .9rem; font-size: .95rem; font-weight: 400; color: var(--hint); }
+.stamps img { display: block; width: 2.75rem; height: 2.75rem; margin: 0 auto .15rem; }
+.stamps:empty { display: none; }
+.unstamped { opacity: .25; }
+@media (orientation: portrait) {
+  .layer .card.book { height: 100%; }
+  .spread { flex-direction: column-reverse; flex: 1; width: 100%; }
+  .chapters { flex: 1 1 0; }
+  .page { flex: 0 0 47%; }
+}
+
+/* Arrow buttons, laid out as on a remote. */
+.pad { position: absolute; right: 1.2rem; bottom: calc(var(--edge-bottom) + 3rem); display: grid; grid-template: repeat(3, 64px) / repeat(3, 64px); place-items: center; }
+.pad.on-left { right: auto; left: 1.2rem; }
+.pad button { width: 62px; height: 62px; border-radius: 50%; background: rgb(255 255 255 / .43); border: 2px solid rgb(40 30 20 / .59); touch-action: none; }
+.pad button.held { background: rgb(255 236 170 / .78); }
+.pad button::before { content: ""; display: block; margin: auto; width: 26px; height: 21px; background: rgb(50 38 26 / .86); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.pad .up { grid-area: 1 / 2; }
+.pad .left { grid-area: 2 / 1; rotate: -90deg; }
+.pad .right { grid-area: 2 / 3; rotate: 90deg; }
+.pad .down { grid-area: 3 / 2; rotate: 180deg; }
