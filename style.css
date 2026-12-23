@@ -67,6 +67,10 @@ img { width: 1.3em; height: 1.3em; vertical-align: -.3em; }
 
 .banner { position: absolute; top: 7.5rem; left: 50%; translate: -50% 0; padding: .6rem 2rem .8rem; border-radius: 1.5rem; text-align: center; white-space: pre-line; width: max-content; max-width: 92vw; opacity: 0; }
 @media (orientation: portrait) { .banner { top: 13rem; } }
+.new-stamp { display: flex; align-items: center; justify-content: center; gap: .7rem; margin-top: .35rem; font-size: 1.45rem; }
+/* On a dark disc: the sun is as yellow as the banner. */
+.new-stamp img { width: 3rem; height: 3rem; padding: .35rem; box-sizing: border-box; border-radius: 50%; background: var(--ink); flex: none; }
+.weighed { font-size: 1.45rem; }
 .banner.low { top: auto; bottom: var(--edge-bottom); font-size: 1.4rem; }
 @media (orientation: portrait) {
   .hint, .banner.low { bottom: calc(var(--edge-bottom) + 3.2rem); }
@@ -79,6 +83,15 @@ img { width: 1.3em; height: 1.3em; vertical-align: -.3em; }
 
 /* 3 seconds: WebHud.BANNER_MILLIS. */
 .announce { animation: announce 3s backwards; }
+/* A new stamp is more to read. 4.5 seconds: WebHud.STAMP_MILLIS. */
+.long.announce { animation: announce-long 4.5s backwards; }
+@keyframes announce-long {
+  0% { opacity: 0; scale: .85; }
+  3% { opacity: 1; }
+  5% { scale: 1.06; }
+  9%, 87% { opacity: 1; scale: 1; }
+  100% { opacity: 0; }
+}
 @keyframes announce {
   0% { opacity: 0; scale: .85; }
   4% { opacity: 1; }
