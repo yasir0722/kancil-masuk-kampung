@@ -148,6 +148,31 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 .choice:focus { background: var(--focus); color: var(--ink); scale: 1.05; }
 .choice:disabled { opacity: .55; cursor: default; }
 
+/* Two buttons side by side. */
+.pair { display: flex; gap: .5rem; width: 100%; flex: none; margin-top: .35rem; }
+.pair .choice { flex: 1 1 0; margin-top: 0; padding-inline: .3rem; font-size: 1.2rem; }
+
+.layer .card.mini { width: min(42rem, 100%); }
+
+/* The counting game (WebCountHud). */
+.counting .progress { padding: .4rem 1.1rem .5rem; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.counting .pause { margin-left: auto; }
+.numbers { position: absolute; top: var(--edge-top); left: 50%; translate: -50% 0; display: flex; gap: .4rem; padding: .5rem .8rem; font-size: 2.75rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.numbers span { min-width: 4.2rem; text-align: center; border-radius: .9rem; }
+.numbers .gap { background: var(--focus); color: var(--ink); }
+.said { position: absolute; right: var(--edge-x); top: 40%; padding: .1rem 1.8rem .7rem; text-align: center; font-size: 1.9rem; opacity: 0; }
+.said .figure { font-size: 4rem; line-height: 1.15; color: var(--focus); }
+.said.announce { animation-duration: 2.4s; }
+/* Under the numbers: at the bottom it would cover the crocodiles or the clock. */
+@media (orientation: landscape) { .counting .hint { top: calc(var(--edge-top) + 5.4rem); bottom: auto; } }
+.level { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .1rem .9rem; }
+.stars { letter-spacing: .1em; white-space: nowrap; }
+.won-stars { font-size: 3.4rem; line-height: 1.2; letter-spacing: .1em; color: var(--focus); }
+@media (orientation: portrait) {
+  .numbers { top: calc(var(--edge-top) + 4.2rem); }
+  .said { top: calc(var(--edge-top) + 9.5rem); right: 50%; translate: 50% 0; }
+}
+
 .sum { font-size: 2.5rem; }
 
 /* Cards to choose from: animal friends in a row that scrolls, and the shop's two shelves. */
