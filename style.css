@@ -156,6 +156,9 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 
 /* The counting game (WebMiniHud). */
 .counting .progress { padding: .4rem 1.1rem .5rem; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.counting .progress .left { margin: 0 .7em; }
+.counting .progress .left:last-child { margin-right: 0; }
+.points { font-weight: 700; }
 .counting .pause { margin-left: auto; }
 .numbers { position: absolute; top: var(--edge-top); left: 50%; translate: -50% 0; display: flex; gap: .4rem; padding: .5rem .8rem; font-size: 2.75rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .numbers span { min-width: 4.2rem; text-align: center; border-radius: .9rem; }
@@ -165,7 +168,7 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 .said.announce { animation-duration: 2.4s; }
 /* Under the numbers: at the bottom it would cover the crocodiles or the clock. */
 @media (orientation: landscape) { .counting .hint { top: calc(var(--edge-top) + 5.4rem); bottom: auto; } }
-@media (orientation: landscape) { .counting.no-numbers .hint { top: var(--edge-top); } }
+@media (orientation: landscape) { .counting.no-numbers .hint { top: var(--edge-top); } .counting.beside .hint { left: 67%; } }
 .level { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .1rem .9rem; }
 .stars { letter-spacing: .1em; white-space: nowrap; }
 .won-stars { font-size: 3.4rem; line-height: 1.2; letter-spacing: .1em; color: var(--focus); }
