@@ -152,7 +152,9 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 .pair { display: flex; gap: .5rem; width: 100%; flex: none; margin-top: .35rem; }
 .pair .choice { flex: 1 1 0; margin-top: 0; padding-inline: .3rem; font-size: 1.2rem; }
 
-.layer .card.mini { width: min(42rem, 100%); }
+.layer .card.mini { width: min(29rem, 100%); }
+/* A mini game plays itself beside the card that offers it, or above it. */
+@media (orientation: portrait) { .layer.picking { justify-content: flex-end; } .layer.picking .card { max-height: 62%; } }
 
 /* The counting game (WebMiniHud). */
 .counting .progress { padding: .4rem 1.1rem .5rem; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
