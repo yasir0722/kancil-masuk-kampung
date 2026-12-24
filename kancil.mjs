@@ -108,24 +108,24 @@ initMetadataForClass(AbstractCollection, 'AbstractCollection', VOID, VOID, [Coll
 initMetadataForClass(AbstractMutableCollection, 'AbstractMutableCollection', VOID, AbstractCollection, [MutableCollection]);
 initMetadataForClass(IteratorImpl, 'IteratorImpl');
 initMetadataForClass(ListIteratorImpl, 'ListIteratorImpl', VOID, IteratorImpl);
-initMetadataForClass(AbstractMutableList, 'AbstractMutableList', VOID, AbstractMutableCollection, [MutableCollection, KtList]);
+initMetadataForClass(AbstractMutableList, 'AbstractMutableList', VOID, AbstractMutableCollection, [KtList, MutableCollection]);
 initMetadataForInterface(RandomAccess, 'RandomAccess');
 initMetadataForClass(SubList, 'SubList', VOID, AbstractMutableList, [RandomAccess]);
 initMetadataForClass(AbstractMap, 'AbstractMap', VOID, VOID, [KtMap]);
 initMetadataForClass(AbstractMutableMap, 'AbstractMutableMap', VOID, AbstractMap, [KtMap]);
-initMetadataForClass(AbstractMutableSet, 'AbstractMutableSet', VOID, AbstractMutableCollection, [MutableCollection, KtSet]);
+initMetadataForClass(AbstractMutableSet, 'AbstractMutableSet', VOID, AbstractMutableCollection, [KtSet, MutableCollection]);
 initMetadataForCompanion(Companion_1);
-initMetadataForClass(ArrayList, 'ArrayList', ArrayList_init_$Create$, AbstractMutableList, [MutableCollection, KtList, RandomAccess]);
+initMetadataForClass(ArrayList, 'ArrayList', ArrayList_init_$Create$, AbstractMutableList, [KtList, MutableCollection, RandomAccess]);
 initMetadataForClass(HashMap, 'HashMap', HashMap_init_$Create$, AbstractMutableMap, [KtMap]);
-initMetadataForClass(HashMapKeys, 'HashMapKeys', VOID, AbstractMutableSet, [MutableCollection, KtSet]);
+initMetadataForClass(HashMapKeys, 'HashMapKeys', VOID, AbstractMutableSet, [KtSet, MutableCollection]);
 initMetadataForClass(HashMapValues, 'HashMapValues', VOID, AbstractMutableCollection, [MutableCollection]);
-initMetadataForClass(HashMapEntrySetBase, 'HashMapEntrySetBase', VOID, AbstractMutableSet, [MutableCollection, KtSet]);
+initMetadataForClass(HashMapEntrySetBase, 'HashMapEntrySetBase', VOID, AbstractMutableSet, [KtSet, MutableCollection]);
 initMetadataForClass(HashMapEntrySet, 'HashMapEntrySet', VOID, HashMapEntrySetBase);
 initMetadataForClass(HashMapKeysDefault$iterator$1);
 initMetadataForClass(HashMapKeysDefault, 'HashMapKeysDefault', VOID, AbstractMutableSet);
 initMetadataForClass(HashMapValuesDefault$iterator$1);
 initMetadataForClass(HashMapValuesDefault, 'HashMapValuesDefault', VOID, AbstractMutableCollection);
-initMetadataForClass(HashSet, 'HashSet', HashSet_init_$Create$, AbstractMutableSet, [MutableCollection, KtSet]);
+initMetadataForClass(HashSet, 'HashSet', HashSet_init_$Create$, AbstractMutableSet, [KtSet, MutableCollection]);
 initMetadataForCompanion(Companion_2);
 initMetadataForClass(Itr, 'Itr');
 initMetadataForClass(KeysItr, 'KeysItr', VOID, Itr);
@@ -170,7 +170,7 @@ function containsAllEntries(m) {
 initMetadataForInterface(InternalMap, 'InternalMap');
 initMetadataForClass(InternalHashMap, 'InternalHashMap', InternalHashMap_init_$Create$, VOID, [InternalMap]);
 initMetadataForClass(LinkedHashMap, 'LinkedHashMap', LinkedHashMap_init_$Create$, HashMap, [KtMap]);
-initMetadataForClass(LinkedHashSet, 'LinkedHashSet', LinkedHashSet_init_$Create$, HashSet, [MutableCollection, KtSet]);
+initMetadataForClass(LinkedHashSet, 'LinkedHashSet', LinkedHashSet_init_$Create$, HashSet, [KtSet, MutableCollection]);
 initMetadataForClass(Exception, 'Exception', Exception_init_$Create$, Error);
 initMetadataForClass(RuntimeException, 'RuntimeException', RuntimeException_init_$Create$, Exception);
 initMetadataForClass(UnsupportedOperationException, 'UnsupportedOperationException', UnsupportedOperationException_init_$Create$, RuntimeException);
@@ -38054,61 +38054,61 @@ protoOf(BookPages).y3e = function (discovery) {
   var tmp;
   switch (discovery.j1_1) {
     case 0:
-      tmp = new BookPage(192, 193, 18);
+      tmp = new BookPage(199, 200, 18);
       break;
     case 1:
-      tmp = new BookPage(195, 196, 5);
+      tmp = new BookPage(202, 203, 5);
       break;
     case 2:
-      tmp = new BookPage(198, 199, 7);
+      tmp = new BookPage(205, 206, 7);
       break;
     case 5:
-      tmp = new BookPage(201, 202, 3);
+      tmp = new BookPage(208, 209, 3);
       break;
     case 6:
-      tmp = new BookPage(204, 205, 6);
+      tmp = new BookPage(211, 212, 6);
       break;
     case 8:
-      tmp = new BookPage(207, 208, 8);
+      tmp = new BookPage(214, 215, 8);
       break;
     case 9:
-      tmp = new BookPage(210, 211, 15);
+      tmp = new BookPage(217, 218, 15);
       break;
     case 11:
-      tmp = new BookPage(213, 214, 4);
+      tmp = new BookPage(220, 221, 4);
       break;
     case 12:
-      tmp = new BookPage(216, 217, 11);
+      tmp = new BookPage(223, 224, 11);
       break;
     case 13:
-      tmp = new BookPage(219, 220, 20);
+      tmp = new BookPage(226, 227, 20);
       break;
     case 14:
-      tmp = new BookPage(222, 223, 12);
+      tmp = new BookPage(229, 230, 12);
       break;
     case 15:
-      tmp = new BookPage(225, 226, 14);
+      tmp = new BookPage(232, 233, 14);
       break;
     case 16:
-      tmp = new BookPage(228, 229, 13);
+      tmp = new BookPage(235, 236, 13);
       break;
     case 17:
-      tmp = new BookPage(162, 163, 17);
+      tmp = new BookPage(169, 170, 17);
       break;
     case 18:
-      tmp = new BookPage(165, 166, 2);
+      tmp = new BookPage(172, 173, 2);
       break;
     case 4:
-      tmp = new BookPage(168, 169, 9);
+      tmp = new BookPage(175, 176, 9);
       break;
     case 7:
-      tmp = new BookPage(171, 172, 16);
+      tmp = new BookPage(178, 179, 16);
       break;
     case 3:
-      tmp = new BookPage(174, 175, 19);
+      tmp = new BookPage(181, 182, 19);
       break;
     case 10:
-      tmp = new BookPage(177, 178, 10);
+      tmp = new BookPage(184, 185, 10);
       break;
     default:
       noWhenBranchMatchedException();
@@ -38121,19 +38121,19 @@ protoOf(BookPages).z3e = function (tale) {
   var tmp;
   switch (tmp0_subject == null ? -1 : tmp0_subject.j1_1) {
     case 0:
-      tmp = 247;
+      tmp = 254;
       break;
     case 1:
-      tmp = 248;
+      tmp = 255;
       break;
     case 2:
-      tmp = 249;
+      tmp = 256;
       break;
     case 3:
-      tmp = 250;
+      tmp = 257;
       break;
     case -1:
-      tmp = 246;
+      tmp = 253;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38145,61 +38145,61 @@ protoOf(BookPages).a3f = function (discovery) {
   var tmp;
   switch (discovery.j1_1) {
     case 0:
-      tmp = 254;
-      break;
-    case 1:
-      tmp = 255;
-      break;
-    case 2:
-      tmp = 256;
-      break;
-    case 5:
-      tmp = 257;
-      break;
-    case 6:
-      tmp = 258;
-      break;
-    case 8:
-      tmp = 259;
-      break;
-    case 9:
-      tmp = 260;
-      break;
-    case 11:
       tmp = 261;
       break;
-    case 12:
+    case 1:
       tmp = 262;
       break;
-    case 13:
+    case 2:
       tmp = 263;
       break;
-    case 14:
+    case 5:
       tmp = 264;
       break;
-    case 15:
+    case 6:
       tmp = 265;
       break;
-    case 16:
+    case 8:
       tmp = 266;
       break;
-    case 17:
+    case 9:
       tmp = 267;
       break;
-    case 18:
+    case 11:
       tmp = 268;
       break;
-    case 4:
+    case 12:
       tmp = 269;
       break;
-    case 7:
+    case 13:
       tmp = 270;
       break;
-    case 3:
+    case 14:
       tmp = 271;
       break;
-    case 10:
+    case 15:
       tmp = 272;
+      break;
+    case 16:
+      tmp = 273;
+      break;
+    case 17:
+      tmp = 274;
+      break;
+    case 18:
+      tmp = 275;
+      break;
+    case 4:
+      tmp = 276;
+      break;
+    case 7:
+      tmp = 277;
+      break;
+    case 3:
+      tmp = 278;
+      break;
+    case 10:
+      tmp = 279;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38211,61 +38211,61 @@ protoOf(BookPages).b3f = function (discovery) {
   var tmp;
   switch (discovery.j1_1) {
     case 0:
-      tmp = 194;
+      tmp = 201;
       break;
     case 1:
-      tmp = 197;
+      tmp = 204;
       break;
     case 2:
-      tmp = 200;
+      tmp = 207;
       break;
     case 5:
-      tmp = 203;
+      tmp = 210;
       break;
     case 6:
-      tmp = 206;
+      tmp = 213;
       break;
     case 8:
-      tmp = 209;
+      tmp = 216;
       break;
     case 9:
-      tmp = 212;
+      tmp = 219;
       break;
     case 11:
-      tmp = 215;
+      tmp = 222;
       break;
     case 12:
-      tmp = 218;
+      tmp = 225;
       break;
     case 13:
-      tmp = 221;
+      tmp = 228;
       break;
     case 14:
-      tmp = 224;
+      tmp = 231;
       break;
     case 15:
-      tmp = 227;
+      tmp = 234;
       break;
     case 16:
-      tmp = 230;
+      tmp = 237;
       break;
     case 17:
-      tmp = 164;
+      tmp = 171;
       break;
     case 18:
-      tmp = 167;
+      tmp = 174;
       break;
     case 4:
-      tmp = 170;
+      tmp = 177;
       break;
     case 7:
-      tmp = 173;
+      tmp = 180;
       break;
     case 3:
-      tmp = 176;
+      tmp = 183;
       break;
     case 10:
-      tmp = 179;
+      tmp = 186;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38277,25 +38277,25 @@ protoOf(BookPages).c3f = function (landmark) {
   var tmp;
   switch (landmark.j1_1) {
     case 0:
-      tmp = new BookPage(16, 238, 27);
+      tmp = new BookPage(16, 245, 27);
       break;
     case 1:
-      tmp = new BookPage(17, 239, 26);
+      tmp = new BookPage(17, 246, 26);
       break;
     case 2:
-      tmp = new BookPage(18, 240, 32);
+      tmp = new BookPage(18, 247, 32);
       break;
     case 3:
-      tmp = new BookPage(19, 241, 29);
+      tmp = new BookPage(19, 248, 29);
       break;
     case 4:
-      tmp = new BookPage(20, 242, 31);
+      tmp = new BookPage(20, 249, 31);
       break;
     case 5:
-      tmp = new BookPage(21, 243, 28);
+      tmp = new BookPage(21, 250, 28);
       break;
     case 6:
-      tmp = new BookPage(22, 244, 30);
+      tmp = new BookPage(22, 251, 30);
       break;
     default:
       noWhenBranchMatchedException();
@@ -38307,22 +38307,22 @@ protoOf(BookPages).d3f = function (tale) {
   var tmp;
   switch (tale.j1_1) {
     case 0:
-      tmp = new BookPage(180, 181, 36);
+      tmp = new BookPage(187, 188, 36);
       break;
     case 1:
-      tmp = new BookPage(182, 183, 37);
+      tmp = new BookPage(189, 190, 37);
       break;
     case 2:
-      tmp = new BookPage(184, 185, 38);
+      tmp = new BookPage(191, 192, 38);
       break;
     case 3:
-      tmp = new BookPage(186, 187, 40);
+      tmp = new BookPage(193, 194, 40);
       break;
     case 4:
-      tmp = new BookPage(188, 189, 39);
+      tmp = new BookPage(195, 196, 39);
       break;
     case 5:
-      tmp = new BookPage(190, 191, 41);
+      tmp = new BookPage(197, 198, 41);
       break;
     default:
       noWhenBranchMatchedException();
@@ -38334,13 +38334,13 @@ protoOf(BookPages).e3f = function (tale) {
   var tmp;
   switch (tale.m3b_1.j1_1) {
     case 0:
-      tmp = 159;
+      tmp = 166;
       break;
     case 1:
-      tmp = 160;
+      tmp = 167;
       break;
     case 2:
-      tmp = 161;
+      tmp = 168;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38358,13 +38358,13 @@ protoOf(MiniWords).f3f = function (game) {
   var tmp;
   switch (game.j1_1) {
     case 0:
-      tmp = 289;
+      tmp = 296;
       break;
     case 1:
-      tmp = 303;
+      tmp = 310;
       break;
     case 2:
-      tmp = 313;
+      tmp = 320;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38379,13 +38379,13 @@ protoOf(MiniWords).g3f = function (choice) {
       var tmp_0;
       switch (choice.q1b_1.j1_1) {
         case 0:
-          tmp_0 = 290;
+          tmp_0 = 297;
           break;
         case 1:
-          tmp_0 = 291;
+          tmp_0 = 298;
           break;
         case 2:
-          tmp_0 = 292;
+          tmp_0 = 299;
           break;
         default:
           noWhenBranchMatchedException();
@@ -38398,13 +38398,13 @@ protoOf(MiniWords).g3f = function (choice) {
       var tmp_1;
       switch (choice.q1b_1.j1_1) {
         case 0:
-          tmp_1 = 304;
+          tmp_1 = 311;
           break;
         case 1:
-          tmp_1 = 305;
+          tmp_1 = 312;
           break;
         case 2:
-          tmp_1 = 306;
+          tmp_1 = 313;
           break;
         default:
           noWhenBranchMatchedException();
@@ -38417,13 +38417,13 @@ protoOf(MiniWords).g3f = function (choice) {
       var tmp_2;
       switch (choice.q1b_1.j1_1) {
         case 0:
-          tmp_2 = 314;
+          tmp_2 = 321;
           break;
         case 1:
-          tmp_2 = 315;
+          tmp_2 = 322;
           break;
         case 2:
-          tmp_2 = 316;
+          tmp_2 = 323;
           break;
         default:
           noWhenBranchMatchedException();
@@ -38442,13 +38442,13 @@ protoOf(MiniWords).h3f = function (game) {
   var tmp;
   switch (game.j1_1) {
     case 0:
-      tmp = 299;
+      tmp = 306;
       break;
     case 1:
-      tmp = 312;
+      tmp = 319;
       break;
     case 2:
-      tmp = 321;
+      tmp = 328;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38461,17 +38461,17 @@ protoOf(MiniWords).i3f = function (state, touch) {
   switch (state.j1_1) {
     case 0:
     case 1:
-      tmp = 307;
+      tmp = 314;
       break;
     case 2:
-      tmp = touch ? 309 : 308;
+      tmp = touch ? 316 : 315;
       break;
     case 3:
     case 5:
-      tmp = 310;
+      tmp = 317;
       break;
     case 4:
-      tmp = 311;
+      tmp = 318;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38483,19 +38483,19 @@ protoOf(MiniWords).j3f = function (hint) {
   var tmp;
   switch (hint.j1_1) {
     case 0:
-      tmp = 317;
+      tmp = 324;
       break;
     case 1:
-      tmp = 318;
+      tmp = 325;
       break;
     case 2:
-      tmp = 319;
+      tmp = 326;
       break;
     case 3:
-      tmp = 320;
+      tmp = 327;
       break;
     case 4:
-      tmp = 321;
+      tmp = 328;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38516,31 +38516,31 @@ protoOf(MissionWords).l3f = function (mission) {
   var tmp;
   switch (mission.o12_1.j1_1) {
     case 0:
-      tmp = 276;
-      break;
-    case 1:
-      tmp = 277;
-      break;
-    case 2:
-      tmp = 278;
-      break;
-    case 3:
-      tmp = 279;
-      break;
-    case 4:
-      tmp = 280;
-      break;
-    case 5:
-      tmp = 281;
-      break;
-    case 6:
-      tmp = 282;
-      break;
-    case 7:
       tmp = 283;
       break;
+    case 1:
+      tmp = 284;
+      break;
+    case 2:
+      tmp = 285;
+      break;
+    case 3:
+      tmp = 286;
+      break;
+    case 4:
+      tmp = 287;
+      break;
+    case 5:
+      tmp = 288;
+      break;
+    case 6:
+      tmp = 289;
+      break;
+    case 7:
+      tmp = 290;
+      break;
     case 8:
-      tmp = mission.p12_1 === 1 ? 284 : 285;
+      tmp = mission.p12_1 === 1 ? 291 : 292;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38720,28 +38720,28 @@ protoOf(VillageWords).r3f = function (building) {
   var tmp;
   switch (building.j1_1) {
     case 0:
-      tmp = 332;
+      tmp = 339;
       break;
     case 1:
-      tmp = 333;
+      tmp = 340;
       break;
     case 2:
-      tmp = 334;
+      tmp = 341;
       break;
     case 3:
-      tmp = 335;
+      tmp = 342;
       break;
     case 4:
-      tmp = 336;
+      tmp = 343;
       break;
     case 5:
-      tmp = 337;
+      tmp = 344;
       break;
     case 6:
-      tmp = 338;
+      tmp = 345;
       break;
     case 7:
-      tmp = 339;
+      tmp = 346;
       break;
     default:
       noWhenBranchMatchedException();
@@ -38780,11 +38780,11 @@ function _init_properties_R_kt__wkoby8() {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    ENGLISH = ['Kancil Masuk Kampung', 'Kancil', 'Masuk Kampung', 'Play', 'Animal friends', 'Fruit shop', 'Settings', 'Exit', '%1$s mode', 'Best %1$d', 'Kids', 'Challenge', 'SCORE', '%1$d', '+%1$d', 'Kampung Gate', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'You reached the %1$s!', 'Hutan', 'The rainforest', 'Sawah & Kebun', 'Rice fields and orchards', 'Kampung', 'The village', 'Pekan', 'The town', 'Kebun Getah', 'The rubber estate', 'Bump the rubber trees to collect latex', '%1$d cups of latex: +%2$d fruit!', 'Kuala', 'The river mouth', 'Pantai', 'The beach', 'Landmarks %1$d/%2$d \xB7 Best run %3$d', 'Reached: %1$s', 'Press a direction or OK to start', 'Paused', 'Resume', 'Restart', 'Home', 'Bumped by traffic!', 'Splash! Into the river.', 'Splash! Cross on the planks.', 'Drifted away down the river!', 'The rain cloud caught up!', 'Snap! Sang Buaya was hungry.', 'Grr! Sang Harimau caught you.', 'Moo! The kerbau herd bumped you.', 'Oops! A jogger ran into you.', 'Splash! Off the batas and into the muddy sawah.', 'Kring kring! Too late, the bicycle got you.', 'The beca rolled right into you. Listen for its tune!', 'Score %1$d', 'Best score %1$d', 'New best score!', 'Fruit collected:', 'No fruit this time', 'Play again', 'Home', 'Animal friends', 'Fruit shop', 'Collect these first:', 'I want one:', 'You have %1$d', 'Pay with:', 'Pick a fruit to buy, then press down to pay', 'Need %1$d more', 'Worth more', 'Apple', 'Banana', 'Manggis', 'Dragon fruit', 'Durian', 'Chosen', 'Choose', 'Collect these to unlock:', 'Unlock %1$s?', 'This uses', 'Unlock', 'Not now', '%1$s has joined you!', 'Kancil', 'Cat', 'Duck', 'Turtle', 'Orang-utan', 'Buffalo', 'Hornbill', 'Goat', 'Deer', 'Malayan tiger', 'Settings', 'Game mode: %1$s', 'Language: %1$s', 'Graphics: %1$s', 'Done', 'Sound: %1$s', 'Screen time: %1$s', 'Music and effects', 'Effects only', 'Off', 'Controls: %1$s', 'Swipe', 'Arrow buttons, right', 'Arrow buttons, left', 'Music: %1$s', 'Kompang', 'Peaceful kampung', 'Rainforest', '%1$s \u2022 %2$s left', 'Time is up!', 'Choose the correct answer to keep playing.', '%1$d + %2$d = ?', 'Not quite. Try this one!', 'Well done!', 'How much more time?', '%1$d minutes', '1 hour', 'Same as TV', 'Bahasa Melayu', 'English', 'Smooth (720p)', 'Sharp (1080p)', 'Pixel', 'Check for updates (version %1$s)', 'Game updates', 'Installed: version %1$s', 'Checking for a new version\u2026', 'No version has been published yet.', 'You have the newest version.', 'Version %1$s is ready to download.', 'Download and install', 'Downloading and checking the update\u2026', 'The update is downloaded and checked.', 'Install update', 'Allow installs from this game on the screen that opened, then come back here.', "This TV can't open the install permission screen.", 'This TV has no app installer.', "Couldn't update: %1$s", 'Try again', 'Back', 'Your progress moved over from the old Kancil. You can uninstall the old one now.', 'Book %1$d/%2$d', 'Book of discoveries', 'Discoveries %1$d/%2$d', 'Tales of Sang Kancil %1$d/%2$d', '? ? ?', 'Not found yet', 'A tale still to come', 'Done', 'New in your book: %1$s', 'New tale in your book: %1$s', 'Score %1$d in one run to open this tale.', 'Reach %1$d different landmarks to open this tale.', 'Make %1$d discoveries to open this tale.', 'Penyu laying eggs', 'On a quiet night the penyu comes back to the beach. She digs a deep hollow with her back flippers, lays about a hundred round white eggs, covers them with sand and goes home to the sea. Keep still, keep the lights off, and leave the eggs where they are, so the babies can hatch.', 'Walk softly on the beach at night.', 'Baby penyu', 'After about two months under the sand, the eggs hatch and the babies climb out together. They hurry towards the brightest place they can see: the sky over the sea. Let them walk by themselves. Those that grow up may come back to a beach near here to lay their own eggs.', 'First find a penyu laying eggs. Then be on the beach at dawn.', 'Kelip-kelip', 'Kelip-kelip are tiny beetles with a lamp in their tails. The light is cool, not hot like a fire. They blink to find one another in the dark. They like clean rivers and riverside trees, so where kelip-kelip shine, the river is being looked after.', 'Look among the trees of the Hutan or the Kuala at night.', 'Ripe padi', 'Young padi is green and stands up straight. After about four months it turns gold, and the heavy grains make it bow its head. Old people say: be like the padi, the fuller it is, the lower it bows. It means that the more you know, the more humble you should be.', 'Push through the tall golden padi in the Sawah.', 'Titi balak', 'When a big tree falls across a stream, it makes a bridge that nobody had to build. In the kampung a small bridge like this is called a titi. Walk slowly, one step at a time, and do not run: a wet trunk is slippery!', 'Cross a stream in the Hutan on a fallen tree.', 'Rombongan kenduri', 'There is a wedding today! The bunga manggar go first, bright paper flowers on tall poles. The kompang players beat their drums so that everyone knows the bridal couple are coming. Guests carry gifts on trays. The whole kampung helps to cook, and everyone is welcome to eat.', 'Listen for the kompang in the Kampung by day.', 'Kancil counts the crocodiles', 'Kancil wanted the sweet fruit across the river, but the river was full of crocodiles. \u201CSang Buaya!\u201D he called. \u201CThe King is giving a feast. Line up, so I can count you!\u201D The crocodiles lined up from bank to bank. Hop! One. Hop! Two. Hop! Three. Kancil hopped all the way over. \u201CThank you for the bridge!\u201D he laughed, and ran off to eat.', 'Kancil in the pit', 'Kancil fell into a deep pit and could not climb out. Then Sang Gajah came by. \u201CQuick, jump in!\u201D cried Kancil. \u201CThe sky is about to fall. It is safe down here!\u201D Sang Gajah was frightened and climbed in too. Hop! Kancil jumped onto his broad back and out of the pit. He called the other elephants, and together they pulled their friend out.', 'The King\u2019s gong', 'Sang Harimau was hungry and caught Kancil under a tree. \u201CI cannot come with you,\u201D said Kancil. \u201CI am guarding the King\u2019s gong.\u201D He pointed up at a big round wasps\u2019 nest. \u201CMay I strike it?\u201D asked Sang Harimau. \u201CWait until I am far away,\u201D said Kancil, and off he ran. Bong! Out came the wasps, and Sang Harimau ran all the way to the river.', 'The race with Sang Siput', 'Kancil boasted that nobody could beat him. \u201CRace me along the river,\u201D said Sang Siput, the little snail. Kancil ran and called, \u201CSiput, where are you?\u201D \u201CHere, in front!\u201D said a voice from the water. He ran faster and faster, but a snail always answered from ahead. All of Siput\u2019s family were waiting along the bank! Kancil was tired out, and never boasted about running again.', 'Kerbau\u2019s kindness', 'A tree had fallen on Sang Buaya. Kind Sang Kerbau lifted it off and carried him to the river. But then Buaya held on to Kerbau\u2019s leg! \u201CIs that fair?\u201D they asked Kancil. \u201CI do not understand,\u201D said Kancil. \u201CShow me how it was before.\u201D So Kerbau put Buaya back under the tree. \u201CNow I understand,\u201D said Kancil. \u201CKerbau, let us go home!\u201D Always repay kindness with kindness.', 'Kancil and the cucumbers', 'Every night Kancil crept into the farm to eat cucumbers. So Pak Tani made a scarecrow and covered it with sticky sap. \u201CGood evening!\u201D said Kancil, but it did not answer. He gave it a push, and his foot stuck fast! In the morning Pak Tani found him. \u201CSorry, Pak Tani,\u201D said Kancil. \u201CI should have asked first.\u201D Pak Tani laughed, set him free and gave him one cucumber.', 'Tenuk (tapir)', 'The tenuk is black in front and behind and white in the middle. In the dark it looks like a big stone, so tigers do not notice it. It is shy and walks at night, picking leaves with its bendy nose. Its babies have spots and stripes, like a little watermelon!', 'Look on the forest floor of the Hutan at night.', 'Bunga pakma', 'The bunga pakma, or Rafflesia, is the biggest flower in the world. Some grow as wide as a car tyre! It has no leaves and no stem. It smells like bad meat, and flies love that. It takes many months to open and lasts only about a week, so never pick or step on one.', 'Look among the trees of the Hutan by day.', 'A pair of enggang', 'You often hear enggang before you see them: their big wings go whoosh, whoosh. A pair stays together for years. The mother sits on her egg inside a hollow tree, and the father brings her fruit. They drop seeds as they fly, and new trees grow. They are the farmers of the forest.', 'Look up in the Hutan by day.', 'Ploughing with a kerbau', 'Before there were tractors, a farmer and a kerbau worked the sawah together. The kerbau pulled the wooden plough, and the farmer walked behind and held it down. It turned the mud over and made it soft for planting. After work, the kerbau had a bath in the river.', 'Look beside the fields of the Sawah by day.', 'Burung hantu jelapang', 'This owl has a white face shaped like a heart. Its soft feathers make no sound when it flies. One family of owls can catch hundreds of rats in a year. Rats eat the padi, so farmers put up nest boxes and welcome the owls. They are the farmer\u2019s friend.', 'Look for a box on a post in the Sawah at night.', 'The gasing champion', 'A big gasing can weigh as much as five bags of sugar! The champion winds a long rope round it, throws it hard, then lifts it gently onto a small stand. A good gasing can spin for more than an hour. The winner is the one still spinning when all the others have stopped.', 'Look for a clapping crowd in the Kampung by day.', 'Musang on the roof', 'Did something run across the roof last night? It may be a musang. It sleeps by day and comes out at night to eat fruit and catch rats. Its long tail helps it balance. Some musang smell like pandan leaves! If you see one, just say goodnight and let it pass.', 'Look at the rooftops of the Kampung at night.', 'The beca berhias', 'A beca has three wheels, and the rider pedals it like a bicycle. Before there were many cars, people rode a beca to the market. Now some riders cover theirs with paper flowers and coloured lights and play music, and visitors love to ride along. At dusk you can hear one coming before you see it.', 'Listen for a tune on the roads of the Pekan at dusk or at night.', 'The old steam train', 'Long ago, trains ran on steam. A fire boiled water inside the round boiler, and the steam pushed the big wheels round. The driver blew the whistle to say: we are coming! Trains like this carried rubber, tin and people from town to town. Always stop, look and listen before you cross.', 'Wait by the railway in the Pekan by day.', 'A sleeping ular sawa', 'The ular sawa, or python, is one of the longest snakes in the world. It has no venom. After a big meal it may sleep for many days. It eats rats, and that helps farmers. If you see a snake, do not touch it. Step back, walk around it slowly, and tell a grown-up.', 'Watch where you step in the Kebun getah by day.', 'The porcupine family', 'A landak has thousands of sharp quills. They are really very stiff hairs! It cannot shoot them. When it is afraid, it shakes them so that they rattle, to say: please keep away. Babies are born with soft quills that harden after a few days. They walk behind their mother at night to look for roots and fallen fruit.', 'Listen for a rattle in the Kebun getah at night.', 'The otter family', 'Memerang live by the river in big, noisy families. They squeak to one another all day long. Their thick fur keeps the water out, and one good shake makes them almost dry. They hunt fish together and like to play. Where there are otters, the river is clean.', 'Watch the river bank in the Kuala at dawn or at dusk.', 'Dolphins at the Kuala', 'A lumba-lumba lives in the sea, but it is not a fish. It breathes air, just like you, so it has to come up to the top. Dolphins near the river mouth are grey when they are young and turn pink as they grow up. They talk with clicks and whistles. Keep plastic out of the water, so they stay safe.', 'Watch the wide water of the Kuala by day.', 'Landmarks %1$d/%2$d', 'Not reached yet', 'It stands where the %1$s ends.', 'By day', 'At night', 'Sun stamp: you came by day!', 'Moon stamp: you came at night!', 'The wooden gate says \u201CSelamat Datang\u201D: welcome! The forest ends here and the open country begins. People say salam and wave as they come in.', 'The hall that belongs to everyone. People meet here, cook here for a kenduri, and shelter here when the river floods.', 'Every morning the flag goes up and the children sing. Then come lessons, and running about at rehat!', 'The market that comes at night. Stalls sell satay, apam balik and cold drinks, all lit up with bright lamps.', 'Sheets of rubber hang inside in warm smoke for a few days, until they are dry and golden brown.', 'The boats come home here. The fishermen lift out baskets of fish and prawns, and the seabirds wait for a share.', 'Its lamp turns all night and tells the boats where the shore is, so that everyone gets home safely.', '%1$d new tales in your book', 'A new tale for your book!', 'You met Sang Buaya, the crocodile!', 'You met Sang Gajah, the elephant!', 'You met Sang Harimau, the tiger!', 'You met Sang Kerbau, the buffalo!', 'A gift for you:', 'Press OK to go on', 'Tap to go on', 'You found a tenuk!', 'You found a bunga pakma!', 'You found a pair of enggang!', 'You found a kerbau ploughing the sawah!', 'You found a burung hantu!', 'You found the gasing champion!', 'You found a musang on the roof!', 'You found the beca berhias!', 'You found the old steam train!', 'You found a sleeping ular sawa!', 'You found a porcupine family!', 'You found an otter family!', 'You found two dolphins!', 'You found a penyu laying her eggs!', 'You found baby penyu!', 'You found kelip-kelip!', 'You found ripe padi!', 'You found a titi balak!', 'You found a rombongan kenduri!', "Today's missions", 'All done! New ones tomorrow.', '%1$d/%2$d', 'Hop %1$d steps forward', 'Hop %1$d steps forward at night', 'Cross %1$d lanes of road', 'Ride %1$d logs, boats or crocodiles', 'Collect %1$d fruit', 'Collect %1$d bananas', 'Collect %1$d manggis', 'Shake fruit from %1$d trees', 'Reach %1$d landmark', 'Reach %1$d landmarks', 'Mission done: %1$s', "Today's missions: %1$d/%2$d", 'Mini games', 'Count the crocodiles', 'Easy: 1 to 10', 'Medium: twos, fives, backwards', 'Hard: the missing number', 'Your first win today gives fruit.', "You have today's fruit. Play on for fun!", 'Score %1$d in one run to open this game.', 'Left or right to choose, up to hop', 'Tap the crocodile with the right number', 'Not that one. Try again!', 'You made it across!', 'Next level', 'Mini game stars: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Find the fruit', 'Easy: 3 shells, slow', 'Medium: 3 shells, faster', 'Hard: 4 shells', 'Watch the shell with the fruit!', 'Where is the fruit? Left or right, then OK', 'Tap the shell with the fruit', 'You found it!', 'It was here. Watch once more!', 'You found them all!', 'Falling durian', 'Easy: a few durian', 'Medium: more, and faster', 'Hard: durian everywhere', 'Hop out of the shadows!', 'Pick up the durian on the ground!', 'Ouch! Watch for the shadow!', 'Try once more!', 'You made it!', '%1$d s', 'Points: %1$d', 'en', 'My kampung', '\u2713 Built', 'Collect these to build:', 'Build this: %1$s?', 'Build', '%1$s: ready!', 'Your kampung is complete!', 'Fruit trees', 'Pangkin', 'Garden', 'Well', 'Oil lamps', 'Wakaf', 'House', 'Shop'];
+    ENGLISH = ['Kancil Masuk Kampung', 'Kancil', 'Masuk Kampung', 'Play', 'Animal friends', 'Fruit shop', 'Settings', 'Exit', '%1$s mode', 'Best %1$d', 'Kids', 'Challenge', 'SCORE', '%1$d', '+%1$d', 'Kampung Gate', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'You reached the %1$s!', 'Hutan', 'The rainforest', 'Sawah & Kebun', 'Rice fields and orchards', 'Kampung', 'The village', 'Pekan', 'The town', 'Kebun Getah', 'The rubber estate', 'Bump the rubber trees to collect latex', '%1$d cups of latex: +%2$d fruit!', 'Kuala', 'The river mouth', 'Pantai', 'The beach', 'Landmarks %1$d/%2$d \xB7 Best run %3$d', 'Reached: %1$s', 'Press a direction or OK to start', 'Paused', 'Resume', 'Restart', 'Home', 'Bumped by traffic!', 'Splash! Into the river.', 'Splash! Cross on the planks.', 'Drifted away down the river!', 'The rain cloud caught up!', 'Snap! Sang Buaya was hungry.', 'Grr! Sang Harimau caught you.', 'Moo! The kerbau herd bumped you.', 'Oops! A jogger ran into you.', 'Splash! Off the batas and into the muddy sawah.', 'Kring kring! Too late, the bicycle got you.', 'The beca rolled right into you. Listen for its tune!', 'Score %1$d', 'Best score %1$d', 'New best score!', 'Fruit collected:', 'No fruit this time', 'Play again', 'Home', 'Animal friends', 'Fruit shop', 'Collect these first:', 'I want one:', 'You have %1$d', 'Pay with:', 'Pick a fruit to buy, then press down to pay', 'Need %1$d more', 'Worth more', 'Apple', 'Banana', 'Manggis', 'Dragon fruit', 'Durian', 'Chosen', 'Choose', 'Collect these to unlock:', 'Unlock %1$s?', 'This uses', 'Unlock', 'Not now', '%1$s has joined you!', 'Kancil', 'Cat', 'Duck', 'Turtle', 'Orang-utan', 'Buffalo', 'Hornbill', 'Goat', 'Deer', 'Malayan tiger', 'Settings', 'Game mode: %1$s', 'Language: %1$s', 'Graphics: %1$s', 'Done', 'Sound: %1$s', 'Screen time: %1$s', 'Music and effects', 'Effects only', 'Off', 'Controls: %1$s', 'Swipe', 'Arrow buttons, right', 'Arrow buttons, left', 'Music: %1$s', 'Kompang', 'Peaceful kampung', 'Rainforest', '%1$s \u2022 %2$s left', 'Time is up!', 'Choose the correct answer to keep playing.', '%1$d + %2$d = ?', 'Not quite. Try this one!', 'Well done!', 'How much more time?', '%1$d minutes', '1 hour', 'Same as TV', 'Bahasa Melayu', 'English', 'Smooth (720p)', 'Sharp (1080p)', 'Pixel', 'Check for updates (version %1$s)', 'Game updates', 'Installed: version %1$s', 'Checking for a new version\u2026', 'No version has been published yet.', 'You have the newest version.', 'Version %1$s is ready to download.', 'Download and install', 'Downloading and checking the update\u2026', 'The update is downloaded and checked.', 'Install update', 'Allow installs from this game on the screen that opened, then come back here.', "This TV can't open the install permission screen.", 'This TV has no app installer.', "Couldn't update: %1$s", 'Try again', 'Other game: %1$s', 'This game is installed.', 'Open game', 'Downloading and checking the game\u2026', 'The game is downloaded and checked.', 'Install game', "Couldn't download: %1$s", 'Back', 'Your progress moved over from the old Kancil. You can uninstall the old one now.', 'Book %1$d/%2$d', 'Book of discoveries', 'Discoveries %1$d/%2$d', 'Tales of Sang Kancil %1$d/%2$d', '? ? ?', 'Not found yet', 'A tale still to come', 'Done', 'New in your book: %1$s', 'New tale in your book: %1$s', 'Score %1$d in one run to open this tale.', 'Reach %1$d different landmarks to open this tale.', 'Make %1$d discoveries to open this tale.', 'Penyu laying eggs', 'On a quiet night the penyu comes back to the beach. She digs a deep hollow with her back flippers, lays about a hundred round white eggs, covers them with sand and goes home to the sea. Keep still, keep the lights off, and leave the eggs where they are, so the babies can hatch.', 'Walk softly on the beach at night.', 'Baby penyu', 'After about two months under the sand, the eggs hatch and the babies climb out together. They hurry towards the brightest place they can see: the sky over the sea. Let them walk by themselves. Those that grow up may come back to a beach near here to lay their own eggs.', 'First find a penyu laying eggs. Then be on the beach at dawn.', 'Kelip-kelip', 'Kelip-kelip are tiny beetles with a lamp in their tails. The light is cool, not hot like a fire. They blink to find one another in the dark. They like clean rivers and riverside trees, so where kelip-kelip shine, the river is being looked after.', 'Look among the trees of the Hutan or the Kuala at night.', 'Ripe padi', 'Young padi is green and stands up straight. After about four months it turns gold, and the heavy grains make it bow its head. Old people say: be like the padi, the fuller it is, the lower it bows. It means that the more you know, the more humble you should be.', 'Push through the tall golden padi in the Sawah.', 'Titi balak', 'When a big tree falls across a stream, it makes a bridge that nobody had to build. In the kampung a small bridge like this is called a titi. Walk slowly, one step at a time, and do not run: a wet trunk is slippery!', 'Cross a stream in the Hutan on a fallen tree.', 'Rombongan kenduri', 'There is a wedding today! The bunga manggar go first, bright paper flowers on tall poles. The kompang players beat their drums so that everyone knows the bridal couple are coming. Guests carry gifts on trays. The whole kampung helps to cook, and everyone is welcome to eat.', 'Listen for the kompang in the Kampung by day.', 'Kancil counts the crocodiles', 'Kancil wanted the sweet fruit across the river, but the river was full of crocodiles. \u201CSang Buaya!\u201D he called. \u201CThe King is giving a feast. Line up, so I can count you!\u201D The crocodiles lined up from bank to bank. Hop! One. Hop! Two. Hop! Three. Kancil hopped all the way over. \u201CThank you for the bridge!\u201D he laughed, and ran off to eat.', 'Kancil in the pit', 'Kancil fell into a deep pit and could not climb out. Then Sang Gajah came by. \u201CQuick, jump in!\u201D cried Kancil. \u201CThe sky is about to fall. It is safe down here!\u201D Sang Gajah was frightened and climbed in too. Hop! Kancil jumped onto his broad back and out of the pit. He called the other elephants, and together they pulled their friend out.', 'The King\u2019s gong', 'Sang Harimau was hungry and caught Kancil under a tree. \u201CI cannot come with you,\u201D said Kancil. \u201CI am guarding the King\u2019s gong.\u201D He pointed up at a big round wasps\u2019 nest. \u201CMay I strike it?\u201D asked Sang Harimau. \u201CWait until I am far away,\u201D said Kancil, and off he ran. Bong! Out came the wasps, and Sang Harimau ran all the way to the river.', 'The race with Sang Siput', 'Kancil boasted that nobody could beat him. \u201CRace me along the river,\u201D said Sang Siput, the little snail. Kancil ran and called, \u201CSiput, where are you?\u201D \u201CHere, in front!\u201D said a voice from the water. He ran faster and faster, but a snail always answered from ahead. All of Siput\u2019s family were waiting along the bank! Kancil was tired out, and never boasted about running again.', 'Kerbau\u2019s kindness', 'A tree had fallen on Sang Buaya. Kind Sang Kerbau lifted it off and carried him to the river. But then Buaya held on to Kerbau\u2019s leg! \u201CIs that fair?\u201D they asked Kancil. \u201CI do not understand,\u201D said Kancil. \u201CShow me how it was before.\u201D So Kerbau put Buaya back under the tree. \u201CNow I understand,\u201D said Kancil. \u201CKerbau, let us go home!\u201D Always repay kindness with kindness.', 'Kancil and the cucumbers', 'Every night Kancil crept into the farm to eat cucumbers. So Pak Tani made a scarecrow and covered it with sticky sap. \u201CGood evening!\u201D said Kancil, but it did not answer. He gave it a push, and his foot stuck fast! In the morning Pak Tani found him. \u201CSorry, Pak Tani,\u201D said Kancil. \u201CI should have asked first.\u201D Pak Tani laughed, set him free and gave him one cucumber.', 'Tenuk (tapir)', 'The tenuk is black in front and behind and white in the middle. In the dark it looks like a big stone, so tigers do not notice it. It is shy and walks at night, picking leaves with its bendy nose. Its babies have spots and stripes, like a little watermelon!', 'Look on the forest floor of the Hutan at night.', 'Bunga pakma', 'The bunga pakma, or Rafflesia, is the biggest flower in the world. Some grow as wide as a car tyre! It has no leaves and no stem. It smells like bad meat, and flies love that. It takes many months to open and lasts only about a week, so never pick or step on one.', 'Look among the trees of the Hutan by day.', 'A pair of enggang', 'You often hear enggang before you see them: their big wings go whoosh, whoosh. A pair stays together for years. The mother sits on her egg inside a hollow tree, and the father brings her fruit. They drop seeds as they fly, and new trees grow. They are the farmers of the forest.', 'Look up in the Hutan by day.', 'Ploughing with a kerbau', 'Before there were tractors, a farmer and a kerbau worked the sawah together. The kerbau pulled the wooden plough, and the farmer walked behind and held it down. It turned the mud over and made it soft for planting. After work, the kerbau had a bath in the river.', 'Look beside the fields of the Sawah by day.', 'Burung hantu jelapang', 'This owl has a white face shaped like a heart. Its soft feathers make no sound when it flies. One family of owls can catch hundreds of rats in a year. Rats eat the padi, so farmers put up nest boxes and welcome the owls. They are the farmer\u2019s friend.', 'Look for a box on a post in the Sawah at night.', 'The gasing champion', 'A big gasing can weigh as much as five bags of sugar! The champion winds a long rope round it, throws it hard, then lifts it gently onto a small stand. A good gasing can spin for more than an hour. The winner is the one still spinning when all the others have stopped.', 'Look for a clapping crowd in the Kampung by day.', 'Musang on the roof', 'Did something run across the roof last night? It may be a musang. It sleeps by day and comes out at night to eat fruit and catch rats. Its long tail helps it balance. Some musang smell like pandan leaves! If you see one, just say goodnight and let it pass.', 'Look at the rooftops of the Kampung at night.', 'The beca berhias', 'A beca has three wheels, and the rider pedals it like a bicycle. Before there were many cars, people rode a beca to the market. Now some riders cover theirs with paper flowers and coloured lights and play music, and visitors love to ride along. At dusk you can hear one coming before you see it.', 'Listen for a tune on the roads of the Pekan at dusk or at night.', 'The old steam train', 'Long ago, trains ran on steam. A fire boiled water inside the round boiler, and the steam pushed the big wheels round. The driver blew the whistle to say: we are coming! Trains like this carried rubber, tin and people from town to town. Always stop, look and listen before you cross.', 'Wait by the railway in the Pekan by day.', 'A sleeping ular sawa', 'The ular sawa, or python, is one of the longest snakes in the world. It has no venom. After a big meal it may sleep for many days. It eats rats, and that helps farmers. If you see a snake, do not touch it. Step back, walk around it slowly, and tell a grown-up.', 'Watch where you step in the Kebun getah by day.', 'The porcupine family', 'A landak has thousands of sharp quills. They are really very stiff hairs! It cannot shoot them. When it is afraid, it shakes them so that they rattle, to say: please keep away. Babies are born with soft quills that harden after a few days. They walk behind their mother at night to look for roots and fallen fruit.', 'Listen for a rattle in the Kebun getah at night.', 'The otter family', 'Memerang live by the river in big, noisy families. They squeak to one another all day long. Their thick fur keeps the water out, and one good shake makes them almost dry. They hunt fish together and like to play. Where there are otters, the river is clean.', 'Watch the river bank in the Kuala at dawn or at dusk.', 'Dolphins at the Kuala', 'A lumba-lumba lives in the sea, but it is not a fish. It breathes air, just like you, so it has to come up to the top. Dolphins near the river mouth are grey when they are young and turn pink as they grow up. They talk with clicks and whistles. Keep plastic out of the water, so they stay safe.', 'Watch the wide water of the Kuala by day.', 'Landmarks %1$d/%2$d', 'Not reached yet', 'It stands where the %1$s ends.', 'By day', 'At night', 'Sun stamp: you came by day!', 'Moon stamp: you came at night!', 'The wooden gate says \u201CSelamat Datang\u201D: welcome! The forest ends here and the open country begins. People say salam and wave as they come in.', 'The hall that belongs to everyone. People meet here, cook here for a kenduri, and shelter here when the river floods.', 'Every morning the flag goes up and the children sing. Then come lessons, and running about at rehat!', 'The market that comes at night. Stalls sell satay, apam balik and cold drinks, all lit up with bright lamps.', 'Sheets of rubber hang inside in warm smoke for a few days, until they are dry and golden brown.', 'The boats come home here. The fishermen lift out baskets of fish and prawns, and the seabirds wait for a share.', 'Its lamp turns all night and tells the boats where the shore is, so that everyone gets home safely.', '%1$d new tales in your book', 'A new tale for your book!', 'You met Sang Buaya, the crocodile!', 'You met Sang Gajah, the elephant!', 'You met Sang Harimau, the tiger!', 'You met Sang Kerbau, the buffalo!', 'A gift for you:', 'Press OK to go on', 'Tap to go on', 'You found a tenuk!', 'You found a bunga pakma!', 'You found a pair of enggang!', 'You found a kerbau ploughing the sawah!', 'You found a burung hantu!', 'You found the gasing champion!', 'You found a musang on the roof!', 'You found the beca berhias!', 'You found the old steam train!', 'You found a sleeping ular sawa!', 'You found a porcupine family!', 'You found an otter family!', 'You found two dolphins!', 'You found a penyu laying her eggs!', 'You found baby penyu!', 'You found kelip-kelip!', 'You found ripe padi!', 'You found a titi balak!', 'You found a rombongan kenduri!', "Today's missions", 'All done! New ones tomorrow.', '%1$d/%2$d', 'Hop %1$d steps forward', 'Hop %1$d steps forward at night', 'Cross %1$d lanes of road', 'Ride %1$d logs, boats or crocodiles', 'Collect %1$d fruit', 'Collect %1$d bananas', 'Collect %1$d manggis', 'Shake fruit from %1$d trees', 'Reach %1$d landmark', 'Reach %1$d landmarks', 'Mission done: %1$s', "Today's missions: %1$d/%2$d", 'Mini games', 'Count the crocodiles', 'Easy: 1 to 10', 'Medium: twos, fives, backwards', 'Hard: the missing number', 'Your first win today gives fruit.', "You have today's fruit. Play on for fun!", 'Score %1$d in one run to open this game.', 'Left or right to choose, up to hop', 'Tap the crocodile with the right number', 'Not that one. Try again!', 'You made it across!', 'Next level', 'Mini game stars: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Find the fruit', 'Easy: 3 shells, slow', 'Medium: 3 shells, faster', 'Hard: 4 shells', 'Watch the shell with the fruit!', 'Where is the fruit? Left or right, then OK', 'Tap the shell with the fruit', 'You found it!', 'It was here. Watch once more!', 'You found them all!', 'Falling durian', 'Easy: a few durian', 'Medium: more, and faster', 'Hard: durian everywhere', 'Hop out of the shadows!', 'Pick up the durian on the ground!', 'Ouch! Watch for the shadow!', 'Try once more!', 'You made it!', '%1$d s', 'Points: %1$d', 'en', 'My kampung', '\u2713 Built', 'Collect these to build:', 'Build this: %1$s?', 'Build', '%1$s: ready!', 'Your kampung is complete!', 'Fruit trees', 'Pangkin', 'Garden', 'Well', 'Oil lamps', 'Wakaf', 'House', 'Shop'];
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    MALAY = [null, null, null, 'Main', 'Kawan haiwan', 'Kedai buah', 'Tetapan', 'Keluar', 'Mod %1$s', 'Terbaik %1$d', 'Kanak-kanak', 'Cabaran', 'SKOR', '%1$d', null, 'Gerbang Kampung', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'Sampai di %1$s!', 'Hutan', 'Rimba tebal', 'Sawah & Kebun', 'Bendang dan dusun', 'Kampung', 'Halaman kita', 'Pekan', 'Bandar kecil', 'Kebun Getah', 'Ladang pokok getah', 'Langgar pokok getah untuk kutip susu getah', '%1$d cawan susu getah: +%2$d buah!', 'Kuala', 'Muara sungai', 'Pantai', 'Tepi laut', 'Mercu tanda %1$d/%2$d \xB7 Terbaik %3$d', 'Sampai: %1$s', 'Tekan arah atau OK untuk mula', 'Rehat sekejap', 'Sambung', 'Mula semula', 'Menu utama', 'Dilanggar kenderaan!', 'Plup! Jatuh ke sungai.', 'Plup! Lalu atas papan titian.', 'Hanyut dibawa arus!', 'Awan hujan dah sampai!', 'Ngap! Sang Buaya lapar.', 'Ngaum! Sang Harimau menerkam.', 'Moo! Dirempuh kawanan kerbau.', 'Alamak! Dilanggar orang berjoging.', 'Plup! Terjatuh dari batas ke dalam sawah.', 'Kring kring! Dilanggar basikal.', 'Dilanggar beca berhias. Dengar lagunya!', 'Skor %1$d', 'Skor terbaik %1$d', 'Skor terbaik baharu!', 'Buah dikutip:', 'Tiada buah kali ini', 'Main lagi', 'Menu utama', 'Kawan haiwan', 'Kedai buah', 'Kumpul ini dahulu:', 'Saya mahu satu:', 'Anda ada %1$d', 'Bayar dengan:', 'Pilih buah untuk dibeli, kemudian tekan bawah untuk bayar', 'Perlu %1$d lagi', 'Lebih mahal', 'Epal', 'Pisang', 'Manggis', 'Buah naga', 'Durian', 'Dipilih', 'Pilih', 'Kumpul ini untuk membuka:', 'Buka %1$s?', 'Ini menggunakan', 'Buka', 'Tidak sekarang', '%1$s sudah menyertai anda!', 'Kancil', 'Kucing', 'Itik', 'Penyu', 'Orang utan', 'Kerbau', 'Enggang', 'Kambing', 'Rusa', 'Harimau Malaya', 'Tetapan', 'Mod permainan: %1$s', 'Bahasa: %1$s', 'Grafik: %1$s', 'Selesai', 'Bunyi: %1$s', 'Masa skrin: %1$s', 'Muzik dan kesan bunyi', 'Kesan bunyi sahaja', 'Tutup', 'Kawalan: %1$s', 'Leret', 'Anak panah, kanan', 'Anak panah, kiri', 'Muzik: %1$s', 'Kompang', 'Kampung damai', 'Hutan hujan', '%1$s \u2022 Baki %2$s', 'Masa sudah tamat!', 'Pilih jawapan yang betul untuk terus bermain.', '%1$d + %2$d = ?', 'Belum tepat. Cuba yang ini!', 'Bagus!', 'Berapa lama lagi?', '%1$d minit', '1 jam', 'Ikut TV', null, null, 'Lancar (720p)', 'Tajam (1080p)', 'Piksel', 'Semak kemas kini (versi %1$s)', 'Kemas kini permainan', 'Dipasang: versi %1$s', 'Menyemak versi baharu\u2026', 'Belum ada versi yang diterbitkan.', 'Anda sudah ada versi terbaharu.', 'Versi %1$s sedia untuk dimuat turun.', 'Muat turun dan pasang', 'Memuat turun dan menyemak kemas kini\u2026', 'Kemas kini sudah dimuat turun dan disemak.', 'Pasang kemas kini', 'Benarkan pemasangan daripada permainan ini di skrin yang dibuka, kemudian kembali ke sini.', 'TV ini tidak dapat membuka skrin kebenaran pemasangan.', 'TV ini tiada pemasang aplikasi.', 'Tidak dapat mengemas kini: %1$s', 'Cuba lagi', 'Kembali', 'Kemajuan anda sudah dipindahkan dari Kancil lama. Anda boleh nyahpasang yang lama sekarang.', 'Buku %1$d/%2$d', 'Buku Penemuan', 'Penemuan %1$d/%2$d', 'Cerita Sang Kancil %1$d/%2$d', '? ? ?', 'Belum ditemui', 'Cerita akan datang', 'Selesai', 'Baharu dalam buku: %1$s', 'Cerita baharu dalam buku: %1$s', 'Dapatkan skor %1$d dalam satu larian untuk membuka cerita ini.', 'Sampai di %1$d mercu tanda berlainan untuk membuka cerita ini.', 'Buat %1$d penemuan untuk membuka cerita ini.', 'Penyu bertelur', 'Pada malam yang sunyi, penyu kembali ke pantai. Ia mengorek lubang dengan sirip belakangnya, mengeluarkan kira-kira seratus biji telur, menimbusnya dengan pasir, lalu pulang ke laut. Jangan bising, jangan pasang lampu, dan biarkan telurnya di situ supaya anak-anaknya dapat menetas.', 'Berjalan perlahan di pantai pada waktu malam.', 'Anak penyu', 'Selepas kira-kira dua bulan di dalam pasir, telur menetas dan anak-anak penyu memanjat keluar bersama-sama. Mereka bergegas ke tempat yang paling terang: langit di atas laut. Biarkan mereka berjalan sendiri. Apabila besar nanti, mungkin mereka kembali bertelur di pantai berdekatan.', 'Cari penyu bertelur dahulu. Kemudian, pergi ke pantai pada waktu subuh.', 'Kelip-kelip', 'Kelip-kelip ialah kumbang kecil yang ada lampu di hujung badannya. Cahayanya sejuk, tidak panas seperti api. Mereka berkelip untuk mencari satu sama lain dalam gelap. Mereka suka sungai yang bersih dan pokok di tebingnya. Jika ada kelip-kelip, tandanya sungai itu dijaga.', 'Lihat di celah pokok di Hutan atau Kuala pada waktu malam.', 'Padi masak', 'Padi muda berwarna hijau dan tegak. Selepas kira-kira empat bulan, padi menjadi kuning keemasan dan tunduk kerana bijinya berat. Kata orang tua: ikut resmi padi, makin berisi makin tunduk. Maksudnya, makin banyak ilmu kita, makin rendah diri kita.', 'Redah padi yang tinggi dan keemasan di Sawah.', 'Titi balak', 'Apabila pokok besar tumbang merentasi anak sungai, jadilah jambatan yang tidak perlu dibina. Di kampung, jambatan kecil seperti ini dipanggil titi. Berjalan perlahan-lahan, selangkah demi selangkah, dan jangan berlari: batang yang basah itu licin!', 'Seberangi anak sungai di Hutan melalui pokok tumbang.', 'Rombongan kenduri', 'Hari ini ada kenduri kahwin! Bunga manggar berjalan di hadapan, bunga kertas berwarna-warni di atas galah. Kompang dipalu supaya semua orang tahu pengantin sudah tiba. Tetamu membawa hantaran di atas dulang. Satu kampung bergotong-royong memasak, dan semua dijemput makan.', 'Dengar bunyi kompang di Kampung pada waktu siang.', 'Kancil menghitung buaya', 'Kancil teringin buah yang ranum di seberang sungai, tetapi sungai itu penuh dengan buaya. \u201CSang Buaya!\u201D serunya. \u201CRaja mahu mengadakan jamuan. Berbarislah, biar aku hitung!\u201D Buaya pun berbaris dari tebing ke tebing. Lompat! Satu. Lompat! Dua. Lompat! Tiga. Kancil melompat hingga ke seberang. \u201CTerima kasih atas jambatan ini!\u201D katanya sambil ketawa, lalu pergi makan.', 'Kancil jatuh ke dalam lubang', 'Kancil terjatuh ke dalam lubang yang dalam dan tidak dapat naik. Kemudian Sang Gajah lalu di situ. \u201CCepat, masuk!\u201D jerit Kancil. \u201CLangit hendak runtuh. Di bawah ini selamat!\u201D Sang Gajah takut lalu turun juga. Lompat! Kancil naik ke belakang Gajah yang lebar dan terus keluar. Dia memanggil gajah-gajah lain, dan bersama-sama mereka menarik kawan mereka keluar.', 'Gong Raja', 'Sang Harimau yang lapar terserempak dengan Kancil di bawah pokok. \u201CAku tidak boleh pergi,\u201D kata Kancil. \u201CAku sedang menjaga gong Raja.\u201D Dia menunjuk ke arah sarang tebuan yang besar dan bulat. \u201CBoleh aku palu?\u201D tanya Sang Harimau. \u201CTunggu sampai aku jauh,\u201D kata Kancil lalu berlari. Bong! Keluarlah tebuan, dan Sang Harimau lari sampai ke sungai.', 'Lumba lari dengan Sang Siput', 'Kancil bercakap besar bahawa tiada siapa dapat mengalahkannya. \u201CMari berlumba di tepi sungai,\u201D kata Sang Siput yang kecil. Kancil berlari sambil memanggil, \u201CSiput, di mana kamu?\u201D \u201CDi sini, di hadapan!\u201D sahut satu suara dari air. Makin laju dia berlari, siput tetap menyahut dari hadapan. Rupa-rupanya keluarga Siput menunggu di sepanjang tebing! Kancil kepenatan dan tidak lagi bercakap besar.', 'Budi Sang Kerbau', 'Sang Buaya dihempap pokok tumbang. Sang Kerbau yang baik hati mengangkat pokok itu dan membawanya ke sungai. Tetapi Buaya memegang kaki Kerbau pula! \u201CAdilkah begini?\u201D tanya mereka kepada Kancil. \u201CAku tidak faham,\u201D kata Kancil. \u201CTunjukkan keadaan asalnya.\u201D Kerbau pun meletakkan Buaya semula di bawah pokok. \u201CSekarang aku faham,\u201D kata Kancil. \u201CKerbau, mari kita pulang!\u201D Budi baik dibalas baik.', 'Kancil dan timun', 'Setiap malam Kancil masuk ke kebun untuk makan timun. Pak Tani pun membuat orang-orang dan menyapunya dengan getah yang melekit. \u201CSelamat malam!\u201D kata Kancil, tetapi tiada jawapan. Dia menolaknya, lalu kakinya terlekat! Pagi esoknya Pak Tani menemuinya. \u201CMaaf, Pak Tani,\u201D kata Kancil. \u201CSepatutnya saya minta dahulu.\u201D Pak Tani ketawa, melepaskannya dan memberinya sebiji timun.', 'Tenuk', 'Tenuk berwarna hitam di depan dan di belakang, dan putih di tengah. Dalam gelap, rupanya seperti batu besar, jadi harimau tidak perasan. Tenuk pemalu dan keluar pada waktu malam, memetik daun dengan hidungnya yang lentur. Anaknya berbintik dan berbelang seperti tembikai!', 'Lihat di lantai Hutan pada waktu malam.', 'Bunga pakma', 'Bunga pakma, atau Rafflesia, ialah bunga paling besar di dunia. Ada yang selebar tayar kereta! Bunga ini tiada daun dan tiada batang. Baunya seperti daging busuk, dan lalat suka baunya. Ia mengambil masa berbulan-bulan untuk kembang dan tahan kira-kira seminggu sahaja, jadi jangan petik atau pijak.', 'Lihat di celah pokok di Hutan pada waktu siang.', 'Sepasang enggang', 'Selalunya kita dengar enggang dahulu sebelum nampak: sayapnya yang besar berbunyi wus, wus. Sepasang enggang hidup bersama bertahun-tahun. Ibunya mengeram di dalam lubang pokok, dan bapanya membawa buah. Biji yang jatuh semasa mereka terbang tumbuh menjadi pokok baharu. Merekalah petani hutan.', 'Pandang ke atas di Hutan pada waktu siang.', 'Bajak kerbau', 'Sebelum ada traktor, petani dan kerbau bekerja bersama-sama di sawah. Kerbau menarik bajak kayu, dan petani berjalan di belakang sambil menekannya. Lumpur dibalikkan supaya lembut untuk ditanam padi. Selepas bekerja, kerbau dimandikan di sungai.', 'Lihat di tepi bendang di Sawah pada waktu siang.', 'Burung hantu jelapang', 'Burung hantu ini mempunyai muka putih berbentuk hati. Bulunya lembut, jadi ia terbang tanpa bunyi. Sekeluarga burung hantu boleh menangkap beratus-ratus ekor tikus setahun. Tikus makan padi, jadi petani memasang kotak sarang untuk mereka. Burung hantu ialah kawan petani.', 'Cari kotak di atas tiang di Sawah pada waktu malam.', 'Juara gasing', 'Gasing besar boleh seberat lima bungkus gula! Juara melilit tali yang panjang pada gasing, melemparnya dengan kuat, lalu mengangkatnya perlahan-lahan ke atas tapak kecil. Gasing yang baik boleh berpusing lebih sejam. Pemenangnya ialah gasing yang masih berpusing apabila yang lain sudah berhenti.', 'Cari orang ramai yang bertepuk tangan di Kampung pada waktu siang.', 'Musang di bumbung', 'Ada sesuatu berlari di atas bumbung malam tadi? Mungkin itu musang. Ia tidur pada waktu siang dan keluar pada waktu malam untuk makan buah dan menangkap tikus. Ekornya yang panjang membantu ia mengimbang badan. Ada musang yang berbau seperti daun pandan! Jika ternampak, ucapkan selamat malam sahaja.', 'Lihat bumbung rumah di Kampung pada waktu malam.', 'Beca berhias', 'Beca ada tiga roda, dan penariknya mengayuh seperti basikal. Sebelum ada banyak kereta, orang naik beca ke pasar. Sekarang ada penarik beca yang menghias becanya dengan bunga kertas dan lampu berwarna-warni sambil memasang lagu. Pelawat suka menaikinya. Pada waktu senja, kita dengar lagunya dahulu sebelum nampak becanya.', 'Dengar bunyi lagu di jalan Pekan pada waktu senja atau malam.', 'Kereta api lama', 'Dahulu, kereta api bergerak dengan wap. Api mendidihkan air di dalam dandang yang bulat, dan wapnya memusingkan roda yang besar. Pemandu membunyikan wisel untuk memberitahu: kami datang! Kereta api begini membawa getah, bijih timah dan orang dari pekan ke pekan. Berhenti, lihat dan dengar dahulu sebelum melintas.', 'Tunggu di tepi landasan di Pekan pada waktu siang.', 'Ular sawa tidur', 'Ular sawa ialah antara ular yang paling panjang di dunia. Ia tidak berbisa. Selepas makan kenyang, ia boleh tidur berhari-hari. Ia makan tikus, jadi ia membantu petani. Jika ternampak ular, jangan sentuh. Undur, lalu jauh sedikit perlahan-lahan, dan beritahu orang dewasa.', 'Lihat baik-baik tempat berpijak di Kebun getah pada waktu siang.', 'Keluarga landak', 'Landak ada beribu-ribu duri yang tajam. Sebenarnya duri itu ialah bulu yang sangat keras! Landak tidak boleh menembak durinya. Apabila takut, ia menggoyangkan duri sehingga berbunyi, maksudnya: tolong jangan dekat. Anak landak lahir dengan duri yang lembut, dan duri itu keras selepas beberapa hari. Pada waktu malam mereka mengikut ibu mencari akar dan buah yang gugur.', 'Dengar bunyi berderik di Kebun getah pada waktu malam.', 'Keluarga memerang', 'Memerang tinggal di tepi sungai dalam keluarga yang besar dan bising. Mereka berdecit sesama sendiri sepanjang hari. Bulunya yang tebal menghalang air, dan sekali goncang badannya hampir kering. Mereka menangkap ikan bersama-sama dan suka bermain. Kalau ada memerang, tandanya sungai itu bersih.', 'Perhatikan tebing sungai di Kuala pada waktu subuh atau senja.', 'Lumba-lumba di Kuala', 'Lumba-lumba tinggal di laut, tetapi ia bukan ikan. Ia bernafas dengan udara macam kita, jadi ia perlu naik ke permukaan. Lumba-lumba di muara sungai berwarna kelabu semasa kecil dan menjadi merah jambu apabila besar. Mereka bercakap dengan bunyi klik dan siulan. Jangan buang plastik ke dalam air, supaya mereka selamat.', 'Perhatikan air yang luas di Kuala pada waktu siang.', 'Mercu tanda %1$d/%2$d', 'Belum sampai', 'Letaknya di hujung %1$s.', 'Siang', 'Malam', 'Cap matahari: kamu datang waktu siang!', 'Cap bulan: kamu datang waktu malam!', 'Gerbang kayu ini bertulis \u201CSelamat Datang\u201D. Di sinilah hutan berakhir dan kawasan lapang bermula. Orang memberi salam dan melambai semasa masuk.', 'Dewan milik semua orang. Di sini penduduk bermesyuarat, memasak untuk kenduri, dan berlindung apabila banjir.', 'Setiap pagi bendera dinaikkan dan murid-murid menyanyi. Selepas itu belajar, dan berlari-lari pada waktu rehat!', 'Pasar yang dibuka pada waktu malam. Gerainya menjual sate, apam balik dan air sejuk, terang dengan lampu.', 'Kepingan getah digantung di dalamnya dan diasap beberapa hari, sehingga kering dan berwarna perang keemasan.', 'Di sinilah bot pulang. Nelayan mengangkat bakul ikan dan udang, dan burung laut menunggu bahagiannya.', 'Lampunya berputar sepanjang malam dan memberitahu bot di mana letaknya pantai, supaya semua selamat pulang.', '%1$d cerita baharu dalam buku', 'Cerita baharu untuk buku anda!', 'Anda bertemu Sang Buaya!', 'Anda bertemu Sang Gajah!', 'Anda bertemu Sang Harimau!', 'Anda bertemu Sang Kerbau!', 'Hadiah untuk anda:', 'Tekan OK untuk teruskan', 'Ketik untuk teruskan', 'Anda jumpa tenuk!', 'Anda jumpa bunga pakma!', 'Anda jumpa sepasang enggang!', 'Anda jumpa kerbau membajak sawah!', 'Anda jumpa burung hantu!', 'Anda jumpa juara gasing!', 'Anda jumpa musang di bumbung!', 'Anda jumpa beca berhias!', 'Anda jumpa kereta api lama!', 'Anda jumpa ular sawa yang sedang tidur!', 'Anda jumpa keluarga landak!', 'Anda jumpa keluarga memerang!', 'Anda jumpa dua ekor lumba-lumba!', 'Anda jumpa penyu bertelur!', 'Anda jumpa anak penyu!', 'Anda jumpa kelip-kelip!', 'Anda jumpa padi masak!', 'Anda jumpa titi balak!', 'Anda jumpa rombongan kenduri!', 'Misi hari ini', 'Semua selesai! Esok ada misi baharu.', '%1$d/%2$d', 'Lompat %1$d langkah ke depan', 'Lompat %1$d langkah ke depan waktu malam', 'Lintas %1$d lorong jalan', 'Naik %1$d batang kayu, perahu atau buaya', 'Kutip %1$d biji buah', 'Kutip %1$d pisang', 'Kutip %1$d manggis', 'Gugurkan buah dari %1$d pokok', 'Sampai ke %1$d mercu tanda', 'Sampai ke %1$d mercu tanda', 'Misi selesai: %1$s', 'Misi hari ini: %1$d/%2$d', 'Permainan mini', 'Hitung buaya', 'Mudah: 1 hingga 10', 'Sederhana: dua-dua, lima-lima, undur', 'Sukar: nombor yang hilang', 'Menang kali pertama hari ini dapat buah.', 'Buah hari ini sudah dapat. Main lagi untuk suka-suka!', 'Dapatkan skor %1$d dalam satu larian untuk membuka permainan ini.', 'Kiri atau kanan untuk pilih, atas untuk lompat', 'Ketik buaya dengan nombor yang betul', 'Bukan yang itu. Cuba lagi!', 'Berjaya menyeberang!', 'Tahap seterusnya', 'Bintang permainan mini: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Cari buah bawah tempurung', 'Mudah: 3 tempurung, perlahan', 'Sederhana: 3 tempurung, lebih laju', 'Sukar: 4 tempurung', 'Tengok tempurung yang ada buah!', 'Di mana buahnya? Kiri atau kanan, kemudian OK', 'Ketik tempurung yang ada buah', 'Dapat! Itu buahnya!', 'Buahnya di sini. Tengok sekali lagi!', 'Semua buah dijumpai!', 'Durian runtuh', 'Mudah: sedikit durian', 'Sederhana: lebih banyak dan laju', 'Sukar: durian di mana-mana', 'Lari dari bayang durian!', 'Kutip durian di atas tanah!', 'Aduh! Tengok bayang itu!', 'Cuba sekali lagi!', 'Berjaya bertahan!', '%1$d s', 'Mata: %1$d', 'ms', 'Kampungku', '\u2713 Siap', 'Kumpul ini untuk membina:', 'Bina %1$s?', 'Bina', '%1$s sudah siap!', 'Kampung anda sudah lengkap!', 'Pokok buah', 'Pangkin', 'Kebun sayur', 'Perigi', 'Pelita', 'Wakaf', 'Rumah', 'Kedai'];
+    MALAY = [null, null, null, 'Main', 'Kawan haiwan', 'Kedai buah', 'Tetapan', 'Keluar', 'Mod %1$s', 'Terbaik %1$d', 'Kanak-kanak', 'Cabaran', 'SKOR', '%1$d', null, 'Gerbang Kampung', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'Sampai di %1$s!', 'Hutan', 'Rimba tebal', 'Sawah & Kebun', 'Bendang dan dusun', 'Kampung', 'Halaman kita', 'Pekan', 'Bandar kecil', 'Kebun Getah', 'Ladang pokok getah', 'Langgar pokok getah untuk kutip susu getah', '%1$d cawan susu getah: +%2$d buah!', 'Kuala', 'Muara sungai', 'Pantai', 'Tepi laut', 'Mercu tanda %1$d/%2$d \xB7 Terbaik %3$d', 'Sampai: %1$s', 'Tekan arah atau OK untuk mula', 'Rehat sekejap', 'Sambung', 'Mula semula', 'Menu utama', 'Dilanggar kenderaan!', 'Plup! Jatuh ke sungai.', 'Plup! Lalu atas papan titian.', 'Hanyut dibawa arus!', 'Awan hujan dah sampai!', 'Ngap! Sang Buaya lapar.', 'Ngaum! Sang Harimau menerkam.', 'Moo! Dirempuh kawanan kerbau.', 'Alamak! Dilanggar orang berjoging.', 'Plup! Terjatuh dari batas ke dalam sawah.', 'Kring kring! Dilanggar basikal.', 'Dilanggar beca berhias. Dengar lagunya!', 'Skor %1$d', 'Skor terbaik %1$d', 'Skor terbaik baharu!', 'Buah dikutip:', 'Tiada buah kali ini', 'Main lagi', 'Menu utama', 'Kawan haiwan', 'Kedai buah', 'Kumpul ini dahulu:', 'Saya mahu satu:', 'Anda ada %1$d', 'Bayar dengan:', 'Pilih buah untuk dibeli, kemudian tekan bawah untuk bayar', 'Perlu %1$d lagi', 'Lebih mahal', 'Epal', 'Pisang', 'Manggis', 'Buah naga', 'Durian', 'Dipilih', 'Pilih', 'Kumpul ini untuk membuka:', 'Buka %1$s?', 'Ini menggunakan', 'Buka', 'Tidak sekarang', '%1$s sudah menyertai anda!', 'Kancil', 'Kucing', 'Itik', 'Penyu', 'Orang utan', 'Kerbau', 'Enggang', 'Kambing', 'Rusa', 'Harimau Malaya', 'Tetapan', 'Mod permainan: %1$s', 'Bahasa: %1$s', 'Grafik: %1$s', 'Selesai', 'Bunyi: %1$s', 'Masa skrin: %1$s', 'Muzik dan kesan bunyi', 'Kesan bunyi sahaja', 'Tutup', 'Kawalan: %1$s', 'Leret', 'Anak panah, kanan', 'Anak panah, kiri', 'Muzik: %1$s', 'Kompang', 'Kampung damai', 'Hutan hujan', '%1$s \u2022 Baki %2$s', 'Masa sudah tamat!', 'Pilih jawapan yang betul untuk terus bermain.', '%1$d + %2$d = ?', 'Belum tepat. Cuba yang ini!', 'Bagus!', 'Berapa lama lagi?', '%1$d minit', '1 jam', 'Ikut TV', null, null, 'Lancar (720p)', 'Tajam (1080p)', 'Piksel', 'Semak kemas kini (versi %1$s)', 'Kemas kini permainan', 'Dipasang: versi %1$s', 'Menyemak versi baharu\u2026', 'Belum ada versi yang diterbitkan.', 'Anda sudah ada versi terbaharu.', 'Versi %1$s sedia untuk dimuat turun.', 'Muat turun dan pasang', 'Memuat turun dan menyemak kemas kini\u2026', 'Kemas kini sudah dimuat turun dan disemak.', 'Pasang kemas kini', 'Benarkan pemasangan daripada permainan ini di skrin yang dibuka, kemudian kembali ke sini.', 'TV ini tidak dapat membuka skrin kebenaran pemasangan.', 'TV ini tiada pemasang aplikasi.', 'Tidak dapat mengemas kini: %1$s', 'Cuba lagi', 'Main juga: %1$s', 'Permainan ini sudah dipasang.', 'Buka permainan', 'Memuat turun dan menyemak permainan\u2026', 'Permainan sudah dimuat turun dan disemak.', 'Pasang permainan', 'Tidak dapat memuat turun: %1$s', 'Kembali', 'Kemajuan anda sudah dipindahkan dari Kancil lama. Anda boleh nyahpasang yang lama sekarang.', 'Buku %1$d/%2$d', 'Buku Penemuan', 'Penemuan %1$d/%2$d', 'Cerita Sang Kancil %1$d/%2$d', '? ? ?', 'Belum ditemui', 'Cerita akan datang', 'Selesai', 'Baharu dalam buku: %1$s', 'Cerita baharu dalam buku: %1$s', 'Dapatkan skor %1$d dalam satu larian untuk membuka cerita ini.', 'Sampai di %1$d mercu tanda berlainan untuk membuka cerita ini.', 'Buat %1$d penemuan untuk membuka cerita ini.', 'Penyu bertelur', 'Pada malam yang sunyi, penyu kembali ke pantai. Ia mengorek lubang dengan sirip belakangnya, mengeluarkan kira-kira seratus biji telur, menimbusnya dengan pasir, lalu pulang ke laut. Jangan bising, jangan pasang lampu, dan biarkan telurnya di situ supaya anak-anaknya dapat menetas.', 'Berjalan perlahan di pantai pada waktu malam.', 'Anak penyu', 'Selepas kira-kira dua bulan di dalam pasir, telur menetas dan anak-anak penyu memanjat keluar bersama-sama. Mereka bergegas ke tempat yang paling terang: langit di atas laut. Biarkan mereka berjalan sendiri. Apabila besar nanti, mungkin mereka kembali bertelur di pantai berdekatan.', 'Cari penyu bertelur dahulu. Kemudian, pergi ke pantai pada waktu subuh.', 'Kelip-kelip', 'Kelip-kelip ialah kumbang kecil yang ada lampu di hujung badannya. Cahayanya sejuk, tidak panas seperti api. Mereka berkelip untuk mencari satu sama lain dalam gelap. Mereka suka sungai yang bersih dan pokok di tebingnya. Jika ada kelip-kelip, tandanya sungai itu dijaga.', 'Lihat di celah pokok di Hutan atau Kuala pada waktu malam.', 'Padi masak', 'Padi muda berwarna hijau dan tegak. Selepas kira-kira empat bulan, padi menjadi kuning keemasan dan tunduk kerana bijinya berat. Kata orang tua: ikut resmi padi, makin berisi makin tunduk. Maksudnya, makin banyak ilmu kita, makin rendah diri kita.', 'Redah padi yang tinggi dan keemasan di Sawah.', 'Titi balak', 'Apabila pokok besar tumbang merentasi anak sungai, jadilah jambatan yang tidak perlu dibina. Di kampung, jambatan kecil seperti ini dipanggil titi. Berjalan perlahan-lahan, selangkah demi selangkah, dan jangan berlari: batang yang basah itu licin!', 'Seberangi anak sungai di Hutan melalui pokok tumbang.', 'Rombongan kenduri', 'Hari ini ada kenduri kahwin! Bunga manggar berjalan di hadapan, bunga kertas berwarna-warni di atas galah. Kompang dipalu supaya semua orang tahu pengantin sudah tiba. Tetamu membawa hantaran di atas dulang. Satu kampung bergotong-royong memasak, dan semua dijemput makan.', 'Dengar bunyi kompang di Kampung pada waktu siang.', 'Kancil menghitung buaya', 'Kancil teringin buah yang ranum di seberang sungai, tetapi sungai itu penuh dengan buaya. \u201CSang Buaya!\u201D serunya. \u201CRaja mahu mengadakan jamuan. Berbarislah, biar aku hitung!\u201D Buaya pun berbaris dari tebing ke tebing. Lompat! Satu. Lompat! Dua. Lompat! Tiga. Kancil melompat hingga ke seberang. \u201CTerima kasih atas jambatan ini!\u201D katanya sambil ketawa, lalu pergi makan.', 'Kancil jatuh ke dalam lubang', 'Kancil terjatuh ke dalam lubang yang dalam dan tidak dapat naik. Kemudian Sang Gajah lalu di situ. \u201CCepat, masuk!\u201D jerit Kancil. \u201CLangit hendak runtuh. Di bawah ini selamat!\u201D Sang Gajah takut lalu turun juga. Lompat! Kancil naik ke belakang Gajah yang lebar dan terus keluar. Dia memanggil gajah-gajah lain, dan bersama-sama mereka menarik kawan mereka keluar.', 'Gong Raja', 'Sang Harimau yang lapar terserempak dengan Kancil di bawah pokok. \u201CAku tidak boleh pergi,\u201D kata Kancil. \u201CAku sedang menjaga gong Raja.\u201D Dia menunjuk ke arah sarang tebuan yang besar dan bulat. \u201CBoleh aku palu?\u201D tanya Sang Harimau. \u201CTunggu sampai aku jauh,\u201D kata Kancil lalu berlari. Bong! Keluarlah tebuan, dan Sang Harimau lari sampai ke sungai.', 'Lumba lari dengan Sang Siput', 'Kancil bercakap besar bahawa tiada siapa dapat mengalahkannya. \u201CMari berlumba di tepi sungai,\u201D kata Sang Siput yang kecil. Kancil berlari sambil memanggil, \u201CSiput, di mana kamu?\u201D \u201CDi sini, di hadapan!\u201D sahut satu suara dari air. Makin laju dia berlari, siput tetap menyahut dari hadapan. Rupa-rupanya keluarga Siput menunggu di sepanjang tebing! Kancil kepenatan dan tidak lagi bercakap besar.', 'Budi Sang Kerbau', 'Sang Buaya dihempap pokok tumbang. Sang Kerbau yang baik hati mengangkat pokok itu dan membawanya ke sungai. Tetapi Buaya memegang kaki Kerbau pula! \u201CAdilkah begini?\u201D tanya mereka kepada Kancil. \u201CAku tidak faham,\u201D kata Kancil. \u201CTunjukkan keadaan asalnya.\u201D Kerbau pun meletakkan Buaya semula di bawah pokok. \u201CSekarang aku faham,\u201D kata Kancil. \u201CKerbau, mari kita pulang!\u201D Budi baik dibalas baik.', 'Kancil dan timun', 'Setiap malam Kancil masuk ke kebun untuk makan timun. Pak Tani pun membuat orang-orang dan menyapunya dengan getah yang melekit. \u201CSelamat malam!\u201D kata Kancil, tetapi tiada jawapan. Dia menolaknya, lalu kakinya terlekat! Pagi esoknya Pak Tani menemuinya. \u201CMaaf, Pak Tani,\u201D kata Kancil. \u201CSepatutnya saya minta dahulu.\u201D Pak Tani ketawa, melepaskannya dan memberinya sebiji timun.', 'Tenuk', 'Tenuk berwarna hitam di depan dan di belakang, dan putih di tengah. Dalam gelap, rupanya seperti batu besar, jadi harimau tidak perasan. Tenuk pemalu dan keluar pada waktu malam, memetik daun dengan hidungnya yang lentur. Anaknya berbintik dan berbelang seperti tembikai!', 'Lihat di lantai Hutan pada waktu malam.', 'Bunga pakma', 'Bunga pakma, atau Rafflesia, ialah bunga paling besar di dunia. Ada yang selebar tayar kereta! Bunga ini tiada daun dan tiada batang. Baunya seperti daging busuk, dan lalat suka baunya. Ia mengambil masa berbulan-bulan untuk kembang dan tahan kira-kira seminggu sahaja, jadi jangan petik atau pijak.', 'Lihat di celah pokok di Hutan pada waktu siang.', 'Sepasang enggang', 'Selalunya kita dengar enggang dahulu sebelum nampak: sayapnya yang besar berbunyi wus, wus. Sepasang enggang hidup bersama bertahun-tahun. Ibunya mengeram di dalam lubang pokok, dan bapanya membawa buah. Biji yang jatuh semasa mereka terbang tumbuh menjadi pokok baharu. Merekalah petani hutan.', 'Pandang ke atas di Hutan pada waktu siang.', 'Bajak kerbau', 'Sebelum ada traktor, petani dan kerbau bekerja bersama-sama di sawah. Kerbau menarik bajak kayu, dan petani berjalan di belakang sambil menekannya. Lumpur dibalikkan supaya lembut untuk ditanam padi. Selepas bekerja, kerbau dimandikan di sungai.', 'Lihat di tepi bendang di Sawah pada waktu siang.', 'Burung hantu jelapang', 'Burung hantu ini mempunyai muka putih berbentuk hati. Bulunya lembut, jadi ia terbang tanpa bunyi. Sekeluarga burung hantu boleh menangkap beratus-ratus ekor tikus setahun. Tikus makan padi, jadi petani memasang kotak sarang untuk mereka. Burung hantu ialah kawan petani.', 'Cari kotak di atas tiang di Sawah pada waktu malam.', 'Juara gasing', 'Gasing besar boleh seberat lima bungkus gula! Juara melilit tali yang panjang pada gasing, melemparnya dengan kuat, lalu mengangkatnya perlahan-lahan ke atas tapak kecil. Gasing yang baik boleh berpusing lebih sejam. Pemenangnya ialah gasing yang masih berpusing apabila yang lain sudah berhenti.', 'Cari orang ramai yang bertepuk tangan di Kampung pada waktu siang.', 'Musang di bumbung', 'Ada sesuatu berlari di atas bumbung malam tadi? Mungkin itu musang. Ia tidur pada waktu siang dan keluar pada waktu malam untuk makan buah dan menangkap tikus. Ekornya yang panjang membantu ia mengimbang badan. Ada musang yang berbau seperti daun pandan! Jika ternampak, ucapkan selamat malam sahaja.', 'Lihat bumbung rumah di Kampung pada waktu malam.', 'Beca berhias', 'Beca ada tiga roda, dan penariknya mengayuh seperti basikal. Sebelum ada banyak kereta, orang naik beca ke pasar. Sekarang ada penarik beca yang menghias becanya dengan bunga kertas dan lampu berwarna-warni sambil memasang lagu. Pelawat suka menaikinya. Pada waktu senja, kita dengar lagunya dahulu sebelum nampak becanya.', 'Dengar bunyi lagu di jalan Pekan pada waktu senja atau malam.', 'Kereta api lama', 'Dahulu, kereta api bergerak dengan wap. Api mendidihkan air di dalam dandang yang bulat, dan wapnya memusingkan roda yang besar. Pemandu membunyikan wisel untuk memberitahu: kami datang! Kereta api begini membawa getah, bijih timah dan orang dari pekan ke pekan. Berhenti, lihat dan dengar dahulu sebelum melintas.', 'Tunggu di tepi landasan di Pekan pada waktu siang.', 'Ular sawa tidur', 'Ular sawa ialah antara ular yang paling panjang di dunia. Ia tidak berbisa. Selepas makan kenyang, ia boleh tidur berhari-hari. Ia makan tikus, jadi ia membantu petani. Jika ternampak ular, jangan sentuh. Undur, lalu jauh sedikit perlahan-lahan, dan beritahu orang dewasa.', 'Lihat baik-baik tempat berpijak di Kebun getah pada waktu siang.', 'Keluarga landak', 'Landak ada beribu-ribu duri yang tajam. Sebenarnya duri itu ialah bulu yang sangat keras! Landak tidak boleh menembak durinya. Apabila takut, ia menggoyangkan duri sehingga berbunyi, maksudnya: tolong jangan dekat. Anak landak lahir dengan duri yang lembut, dan duri itu keras selepas beberapa hari. Pada waktu malam mereka mengikut ibu mencari akar dan buah yang gugur.', 'Dengar bunyi berderik di Kebun getah pada waktu malam.', 'Keluarga memerang', 'Memerang tinggal di tepi sungai dalam keluarga yang besar dan bising. Mereka berdecit sesama sendiri sepanjang hari. Bulunya yang tebal menghalang air, dan sekali goncang badannya hampir kering. Mereka menangkap ikan bersama-sama dan suka bermain. Kalau ada memerang, tandanya sungai itu bersih.', 'Perhatikan tebing sungai di Kuala pada waktu subuh atau senja.', 'Lumba-lumba di Kuala', 'Lumba-lumba tinggal di laut, tetapi ia bukan ikan. Ia bernafas dengan udara macam kita, jadi ia perlu naik ke permukaan. Lumba-lumba di muara sungai berwarna kelabu semasa kecil dan menjadi merah jambu apabila besar. Mereka bercakap dengan bunyi klik dan siulan. Jangan buang plastik ke dalam air, supaya mereka selamat.', 'Perhatikan air yang luas di Kuala pada waktu siang.', 'Mercu tanda %1$d/%2$d', 'Belum sampai', 'Letaknya di hujung %1$s.', 'Siang', 'Malam', 'Cap matahari: kamu datang waktu siang!', 'Cap bulan: kamu datang waktu malam!', 'Gerbang kayu ini bertulis \u201CSelamat Datang\u201D. Di sinilah hutan berakhir dan kawasan lapang bermula. Orang memberi salam dan melambai semasa masuk.', 'Dewan milik semua orang. Di sini penduduk bermesyuarat, memasak untuk kenduri, dan berlindung apabila banjir.', 'Setiap pagi bendera dinaikkan dan murid-murid menyanyi. Selepas itu belajar, dan berlari-lari pada waktu rehat!', 'Pasar yang dibuka pada waktu malam. Gerainya menjual sate, apam balik dan air sejuk, terang dengan lampu.', 'Kepingan getah digantung di dalamnya dan diasap beberapa hari, sehingga kering dan berwarna perang keemasan.', 'Di sinilah bot pulang. Nelayan mengangkat bakul ikan dan udang, dan burung laut menunggu bahagiannya.', 'Lampunya berputar sepanjang malam dan memberitahu bot di mana letaknya pantai, supaya semua selamat pulang.', '%1$d cerita baharu dalam buku', 'Cerita baharu untuk buku anda!', 'Anda bertemu Sang Buaya!', 'Anda bertemu Sang Gajah!', 'Anda bertemu Sang Harimau!', 'Anda bertemu Sang Kerbau!', 'Hadiah untuk anda:', 'Tekan OK untuk teruskan', 'Ketik untuk teruskan', 'Anda jumpa tenuk!', 'Anda jumpa bunga pakma!', 'Anda jumpa sepasang enggang!', 'Anda jumpa kerbau membajak sawah!', 'Anda jumpa burung hantu!', 'Anda jumpa juara gasing!', 'Anda jumpa musang di bumbung!', 'Anda jumpa beca berhias!', 'Anda jumpa kereta api lama!', 'Anda jumpa ular sawa yang sedang tidur!', 'Anda jumpa keluarga landak!', 'Anda jumpa keluarga memerang!', 'Anda jumpa dua ekor lumba-lumba!', 'Anda jumpa penyu bertelur!', 'Anda jumpa anak penyu!', 'Anda jumpa kelip-kelip!', 'Anda jumpa padi masak!', 'Anda jumpa titi balak!', 'Anda jumpa rombongan kenduri!', 'Misi hari ini', 'Semua selesai! Esok ada misi baharu.', '%1$d/%2$d', 'Lompat %1$d langkah ke depan', 'Lompat %1$d langkah ke depan waktu malam', 'Lintas %1$d lorong jalan', 'Naik %1$d batang kayu, perahu atau buaya', 'Kutip %1$d biji buah', 'Kutip %1$d pisang', 'Kutip %1$d manggis', 'Gugurkan buah dari %1$d pokok', 'Sampai ke %1$d mercu tanda', 'Sampai ke %1$d mercu tanda', 'Misi selesai: %1$s', 'Misi hari ini: %1$d/%2$d', 'Permainan mini', 'Hitung buaya', 'Mudah: 1 hingga 10', 'Sederhana: dua-dua, lima-lima, undur', 'Sukar: nombor yang hilang', 'Menang kali pertama hari ini dapat buah.', 'Buah hari ini sudah dapat. Main lagi untuk suka-suka!', 'Dapatkan skor %1$d dalam satu larian untuk membuka permainan ini.', 'Kiri atau kanan untuk pilih, atas untuk lompat', 'Ketik buaya dengan nombor yang betul', 'Bukan yang itu. Cuba lagi!', 'Berjaya menyeberang!', 'Tahap seterusnya', 'Bintang permainan mini: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Cari buah bawah tempurung', 'Mudah: 3 tempurung, perlahan', 'Sederhana: 3 tempurung, lebih laju', 'Sukar: 4 tempurung', 'Tengok tempurung yang ada buah!', 'Di mana buahnya? Kiri atau kanan, kemudian OK', 'Ketik tempurung yang ada buah', 'Dapat! Itu buahnya!', 'Buahnya di sini. Tengok sekali lagi!', 'Semua buah dijumpai!', 'Durian runtuh', 'Mudah: sedikit durian', 'Sederhana: lebih banyak dan laju', 'Sukar: durian di mana-mana', 'Lari dari bayang durian!', 'Kutip durian di atas tanah!', 'Aduh! Tengok bayang itu!', 'Cuba sekali lagi!', 'Berjaya bertahan!', '%1$d s', 'Mata: %1$d', 'ms', 'Kampungku', '\u2713 Siap', 'Kumpul ini untuk membina:', 'Bina %1$s?', 'Bina', '%1$s sudah siap!', 'Kampung anda sudah lengkap!', 'Pokok buah', 'Pangkin', 'Kebun sayur', 'Perigi', 'Pelita', 'Wakaf', 'Rumah', 'Kedai'];
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
@@ -40517,7 +40517,7 @@ protoOf(WebArrowPad).c3i = function (playing, controls) {
 function countMark($this, tale) {
   // Inline function 'kotlin.let' call
   var stars = $this.f3i_1.x3a_1.p(MiniGame_COUNT_getInstance().j1_1).d3a();
-  return !tale.equals(Tale_BUAYA_getInstance()) || stars === 0 ? '' : '\n\n' + $this.d3i_1.q3i(301, [stars, Companion_getInstance_60().a3a_1]);
+  return !tale.equals(Tale_BUAYA_getInstance()) || stars === 0 ? '' : '\n\n' + $this.d3i_1.q3i(308, [stars, Companion_getInstance_60().a3a_1]);
 }
 function heading($this, label) {
   // Inline function 'kotlin.js.unsafeCast' call
@@ -40533,7 +40533,7 @@ function entry($this, entry, open, unknown, hint, landmark, mark) {
   // Inline function 'kotlin.arrayOf' call
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
-  var tmp$ret$0 = [open ? name : $this.d3i_1.q3i(153, [])];
+  var tmp$ret$0 = [open ? name : $this.d3i_1.q3i(160, [])];
   tab._v = $this.e3i_1.n3g('entry', false, true, turn, turn, tmp$ret$0);
   $this.l3i_1.append(tab._v);
   if ($this.m3i_1 == null) {
@@ -40551,7 +40551,7 @@ function turnTo($this, entry, open, name, words, landmark) {
     var _iterator__ex2g4s = listOf_0([false, true]).i();
     while (_iterator__ex2g4s.j()) {
       var night = _iterator__ex2g4s.k();
-      var label = $this.d3i_1.q3i(night ? 235 : 234, []);
+      var label = $this.d3i_1.q3i(night ? 242 : 241, []);
       var stamped = $this.f3i_1.u3a_1.q(new Stamp(landmark, night));
       $this.j3i_1.append(element('div', stamped ? '' : 'unstamped', [picture(night ? 34 : 35), label]));
     }
@@ -40588,26 +40588,26 @@ function WebBook(words, buttons, data, onDone) {
   this.l3i_1 = element('div', 'chapters group', []);
   this.m3i_1 = null;
   this.n3i_1 = null;
-  heading(this, this.d3i_1.q3i(151, [this.f3i_1.t3a_1.m(), get_entries_2().m()]));
+  heading(this, this.d3i_1.q3i(158, [this.f3i_1.t3a_1.m(), get_entries_2().m()]));
   var _iterator__ex2g4s = get_entries_2().i();
   while (_iterator__ex2g4s.j()) {
     var d = _iterator__ex2g4s.k();
-    entry(this, BookPages_instance.y3e(d), this.f3i_1.t3a_1.q(d), this.d3i_1.q3i(154, []), this.d3i_1.q3i(BookPages_instance.b3f(d), []));
+    entry(this, BookPages_instance.y3e(d), this.f3i_1.t3a_1.q(d), this.d3i_1.q3i(161, []), this.d3i_1.q3i(BookPages_instance.b3f(d), []));
   }
-  heading(this, this.d3i_1.q3i(231, [this.f3i_1.r3a_1.m(), get_entries_1().m()]));
+  heading(this, this.d3i_1.q3i(238, [this.f3i_1.r3a_1.m(), get_entries_1().m()]));
   var _iterator__ex2g4s_0 = get_entries_0().i();
   while (_iterator__ex2g4s_0.j()) {
     var area = _iterator__ex2g4s_0.k();
-    var hint = this.d3i_1.q3i(233, [this.d3i_1.r3i(area)]);
-    entry(this, BookPages_instance.c3f(area.nj()), this.f3i_1.r3a_1.q(area.nj()), this.d3i_1.q3i(232, []), hint, area.nj());
+    var hint = this.d3i_1.q3i(240, [this.d3i_1.r3i(area)]);
+    entry(this, BookPages_instance.c3f(area.nj()), this.f3i_1.r3a_1.q(area.nj()), this.d3i_1.q3i(239, []), hint, area.nj());
   }
-  heading(this, this.d3i_1.q3i(152, [Companion_instance_63.d3e(this.f3i_1).m(), get_entries_20().m()]));
+  heading(this, this.d3i_1.q3i(159, [Companion_instance_63.d3e(this.f3i_1).m(), get_entries_20().m()]));
   var _iterator__ex2g4s_1 = get_entries_20().i();
   while (_iterator__ex2g4s_1.j()) {
     var t = _iterator__ex2g4s_1.k();
-    entry(this, BookPages_instance.d3f(t), t.p3b(this.f3i_1), this.d3i_1.q3i(155, []), this.d3i_1.q3i(BookPages_instance.e3f(t), [t.n3b_1]), VOID, countMark(this, t));
+    entry(this, BookPages_instance.d3f(t), t.p3b(this.f3i_1), this.d3i_1.q3i(162, []), this.d3i_1.q3i(BookPages_instance.e3f(t), [t.n3b_1]), VOID, countMark(this, t));
   }
-  this.o3i_1 = element('div', 'card full book', [element('h2', '', [this.d3i_1.q3i(150, [])]), element('div', 'spread', [this.l3i_1, this.k3i_1]), this.e3i_1.l3g(this.d3i_1.q3i(156, []), onDone)]);
+  this.o3i_1 = element('div', 'card full book', [element('h2', '', [this.d3i_1.q3i(157, [])]), element('div', 'spread', [this.l3i_1, this.k3i_1]), this.e3i_1.l3g(this.d3i_1.q3i(163, []), onDone)]);
 }
 function _set_screen__2uas45($this, value) {
   $this.i3h_1 = value;
@@ -41366,7 +41366,7 @@ protoOf(WebGame).l3m = function (building) {
     this.g3h_1 = true;
     this.z3g_1.m3m(building);
   } else {
-    openVillage(this, this.z3g_1.h3m(327, this.q3g_1.g3a_1.qx(building.d1j_1)));
+    openVillage(this, this.z3g_1.h3m(334, this.q3g_1.g3a_1.qx(building.d1j_1)));
   }
 };
 protoOf(WebGame).n3m = function (building) {
@@ -41381,7 +41381,7 @@ protoOf(WebGame).n3m = function (building) {
   this.t3g_1.gd(Sfx_NEW_BEST_getInstance());
   var done = this.q3g_1.y3a_1.m() === get_entries_10().m();
   var name = this.z3g_1.o3k_1.q3i(VillageWords_instance.r3f(building), []);
-  openVillage(this, done ? this.z3g_1.o3k_1.q3i(331, []) : this.z3g_1.o3k_1.q3i(330, [name]), true);
+  openVillage(this, done ? this.z3g_1.o3k_1.q3i(338, []) : this.z3g_1.o3k_1.q3i(337, [name]), true);
 };
 protoOf(WebGame).o3m = function () {
   _set_screen__2uas45(this, Screen_SHOP_getInstance());
@@ -41574,7 +41574,7 @@ function announceLandmark($this, hud) {
   var stamp = lastOrNull(drop(hud.h28_1, $this.n3j_1));
   $this.b3j_1.replaceChildren(element('div', '', [$this.s3i_1.q3i(23, [$this.s3i_1.m3n(landmark)])]));
   if (!(stamp == null)) {
-    $this.b3j_1.append(element('div', 'new-stamp', [picture(stamp.f1i_1 ? 34 : 35), element('span', '', [$this.s3i_1.q3i(stamp.f1i_1 ? 237 : 236, [])])]));
+    $this.b3j_1.append(element('div', 'new-stamp', [picture(stamp.f1i_1 ? 34 : 35), element('span', '', [$this.s3i_1.q3i(stamp.f1i_1 ? 244 : 243, [])])]));
   }
   var tmp0_safe_receiver = hud.e28_1;
   var tmp;
@@ -41758,7 +41758,7 @@ protoOf(WebHud).b3k = function (hud) {
   }
   if (hud.g28_1.m() > this.m3j_1) {
     this.m3j_1 = hud.g28_1.m();
-    this.c3j_1.textContent = this.s3i_1.q3i(157, [this.s3i_1.q3i(BookPages_instance.y3e(last_0(hud.g28_1)).v3e_1, [])]);
+    this.c3j_1.textContent = this.s3i_1.q3i(164, [this.s3i_1.q3i(BookPages_instance.y3e(last_0(hud.g28_1)).v3e_1, [])]);
     replay(this.c3j_1, 'announce');
   }
   if (hud.k28_1.m() > this.o3j_1) {
@@ -41767,7 +41767,7 @@ protoOf(WebHud).b3k = function (hud) {
     while (_iterator__ex2g4s_0.j()) {
       var mission = _iterator__ex2g4s_0.k();
       var name = this.s3i_1.q3i(MissionWords_instance.l3f(mission), [mission.p12_1]);
-      this.d3j_1.append(element('div', '', [this.s3i_1.q3i(286, [name]) + '  ', basketLabel(mission.q12_1)]));
+      this.d3j_1.append(element('div', '', [this.s3i_1.q3i(293, [name]) + '  ', basketLabel(mission.q12_1)]));
     }
     this.o3j_1 = hud.k28_1.m();
     replay(this.d3j_1, 'announce');
@@ -41831,7 +41831,7 @@ function button($this, label, onClick) {
   return $this.p3k_1.l3g(label, onClick);
 }
 function missionsPanel($this, missions) {
-  var panel = element('div', 'missions', [element('h3', '', [$this.o3k_1.q3i(273, [])])]);
+  var panel = element('div', 'missions', [element('h3', '', [$this.o3k_1.q3i(280, [])])]);
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
   var _iterator__ex2g4s = missions.m12().i();
@@ -41841,11 +41841,11 @@ function missionsPanel($this, missions) {
     index = _unary__edvuaz + 1 | 0;
     var i = checkIndexOverflow(_unary__edvuaz);
     var done = missions.n12(i);
-    var count = done ? '\u2713' : $this.o3k_1.q3i(275, [missions.k12_1.p(i), item.p12_1]);
+    var count = done ? '\u2713' : $this.o3k_1.q3i(282, [missions.k12_1.p(i), item.p12_1]);
     panel.append(element('div', done ? 'mission good' : 'mission', [element('span', '', [$this.o3k_1.q3i(MissionWords_instance.l3f(item), [item.p12_1])]), element('span', 'tally', [count, basketLabel(item.q12_1)])]));
   }
   if (missions.d1c() === 3) {
-    panel.append(element('p', 'note', [$this.o3k_1.q3i(274, [])]));
+    panel.append(element('p', 'note', [$this.o3k_1.q3i(281, [])]));
   }
   return panel;
 }
@@ -42140,15 +42140,15 @@ protoOf(WebMenus).d3m = function (data) {
   var tmp_1 = element('p', 'note', [this.o3k_1.q3i(9, [this.o3k_1.z3n(data.j3a_1)]) + '  \xB7  ' + this.o3k_1.q3i(10, [Progress_instance.f3b(data, data.j3a_1)])]);
   var tmp_2 = element('p', '', [basketLabel(data.g3a_1, true)]);
   var tmp_3 = element('p', 'note', [this.o3k_1.q3i(40, [data.r3a_1.m(), get_entries_1().m(), data.s3a_1])]);
-  var tmp_4 = this.o3k_1.q3i(325, []);
+  var tmp_4 = this.o3k_1.q3i(332, []);
   var tmp_5 = button(this, tmp_4, MenuChoices$openVillage$ref(this.q3k_1));
   var tmp_6 = this.o3k_1.q3i(5, []);
   var tmp_7 = button(this, tmp_6, MenuChoices$openFriends$ref(this.q3k_1));
   var tmp_8 = this.o3k_1.q3i(6, []);
   var tmp_9 = element('div', 'pair', [tmp_7, button(this, tmp_8, MenuChoices$openShop$ref(this.q3k_1))]);
-  var tmp_10 = this.o3k_1.q3i(149, [pages, allPages]);
+  var tmp_10 = this.o3k_1.q3i(156, [pages, allPages]);
   var tmp_11 = button(this, tmp_10, MenuChoices$openBook$ref(this.q3k_1));
-  var tmp_12 = this.o3k_1.q3i(288, []);
+  var tmp_12 = this.o3k_1.q3i(295, []);
   var tmp_13 = element('div', 'pair', [tmp_11, button(this, tmp_12, MenuChoices$openMiniGames$ref(this.q3k_1))]);
   var tmp_14 = this.o3k_1.q3i(7, []);
   var card = element('div', 'card', [tmp_0, tmp_1, tmp_2, tmp_3, play, tmp_5, tmp_9, tmp_13, button(this, tmp_14, MenuChoices$openSettings$ref(this.q3k_1))]);
@@ -42162,20 +42162,20 @@ protoOf(WebMenus).d3m = function (data) {
   }
 };
 protoOf(WebMenus).s3m = function (data, focus) {
-  var card = element('div', 'card wide mini', [element('h2', '', [this.o3k_1.q3i(288, [])])]);
+  var card = element('div', 'card wide mini', [element('h2', '', [this.o3k_1.q3i(295, [])])]);
   var focused = null;
   var _iterator__ex2g4s = get_entries_7().i();
   while (_iterator__ex2g4s.j()) {
     var game = _iterator__ex2g4s.k();
     var tmp = this.o3k_1.q3i(MiniWords_instance.f3f(game), []);
     var button_0 = button(this, tmp, WebMenus$showMiniGames$lambda(this, game));
-    button_0.append(element('span', 'stars', [this.o3k_1.q3i(302, [data.x3a_1.p(game.j1_1).d3a(), Companion_getInstance_60().a3a_1])]));
+    button_0.append(element('span', 'stars', [this.o3k_1.q3i(309, [data.x3a_1.p(game.j1_1).d3a(), Companion_getInstance_60().a3a_1])]));
     button_0.classList.add('level');
     card.append(button_0);
     if (game.equals(focus))
       focused = button_0;
   }
-  var tmp_0 = this.o3k_1.q3i(156, []);
+  var tmp_0 = this.o3k_1.q3i(163, []);
   var back = button(this, tmp_0, MenuChoices$goHome$ref(this.q3k_1));
   card.append(back);
   var tmp0_elvis_lhs = focused;
@@ -42185,7 +42185,7 @@ protoOf(WebMenus).t3m = function (data, game, pays, focus) {
   var card = element('div', 'card wide mini', [element('h2', '', [this.o3k_1.q3i(MiniWords_instance.f3f(game), [])])]);
   var focused = null;
   if (Progress_instance.i3b(data, game)) {
-    card.append(element('p', 'note', [this.o3k_1.q3i(pays ? 293 : 294, [])]));
+    card.append(element('p', 'note', [this.o3k_1.q3i(pays ? 300 : 301, [])]));
     var _iterator__ex2g4s = get_entries_8().i();
     while (_iterator__ex2g4s.j()) {
       var level = _iterator__ex2g4s.k();
@@ -42205,9 +42205,9 @@ protoOf(WebMenus).t3m = function (data, game, pays, focus) {
     var tmp_0 = this.o3k_1;
     var tmp0_safe_receiver = Progress_instance.j3b(game);
     var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.n3b_1;
-    card.append(element('p', '', [tmp_0.q3i(295, [tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs])]));
+    card.append(element('p', '', [tmp_0.q3i(302, [tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs])]));
   }
-  var tmp_1 = this.o3k_1.q3i(156, []);
+  var tmp_1 = this.o3k_1.q3i(163, []);
   var back = button(this, tmp_1, MenuChoices$openMiniGames$ref(this.q3k_1));
   card.append(back);
   var tmp2_elvis_lhs = focused;
@@ -42216,7 +42216,7 @@ protoOf(WebMenus).t3m = function (data, game, pays, focus) {
 protoOf(WebMenus).s3k = function (choice, stars, points, reward) {
   var card = element('div', 'card', [element('h2', '', [this.o3k_1.q3i(MiniWords_instance.h3f(choice.p1b_1), [])]), element('p', 'won-stars', [MiniWords_instance.k3f(stars)])]);
   if (!(points == null)) {
-    card.append(element('p', 'points', [this.o3k_1.q3i(323, [points])]));
+    card.append(element('p', 'points', [this.o3k_1.q3i(330, [points])]));
   }
   if (!(reward == null)) {
     card.append(element('p', 'good', [this.o3k_1.q3i(62, []) + ' ', basketLabel(reward)]));
@@ -42227,13 +42227,13 @@ protoOf(WebMenus).s3k = function (choice, stars, points, reward) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    var tmp_0 = this.o3k_1.q3i(300, []);
+    var tmp_0 = this.o3k_1.q3i(307, []);
     tmp = button(this, tmp_0, WebMenus$showMiniWon$lambda(this, choice, tmp0_safe_receiver));
   }
   var tmp_1 = tmp;
   var tmp_2 = this.o3k_1.q3i(64, []);
   var tmp_3 = button(this, tmp_2, WebMenus$showMiniWon$lambda_0(this, choice));
-  var tmp_4 = this.o3k_1.q3i(288, []);
+  var tmp_4 = this.o3k_1.q3i(295, []);
   var buttons = listOfNotNull_0([tmp_1, tmp_3, button(this, tmp_4, MenuChoices$openMiniGames$ref(this.q3k_1))]);
   var _iterator__ex2g4s = buttons.i();
   while (_iterator__ex2g4s.j()) {
@@ -42354,17 +42354,17 @@ protoOf(WebMenus).s3l = function (run) {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp_0 = this.o3k_1.q3i(158, [this.o3k_1.q3i(BookPages_instance.d3f(tmp0_safe_receiver).v3e_1, [])]);
+      tmp_0 = this.o3k_1.q3i(165, [this.o3k_1.q3i(BookPages_instance.d3f(tmp0_safe_receiver).v3e_1, [])]);
     }
     var line = tmp_0;
-    card.append(element('p', 'gold-text', [line == null ? this.o3k_1.q3i(245, [run.x3n_1.m()]) : line]));
+    card.append(element('p', 'gold-text', [line == null ? this.o3k_1.q3i(252, [run.x3n_1.m()]) : line]));
   }
   var tmp2_safe_receiver = run.y3n_1;
   if (tmp2_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    card.append(element('p', 'good', [this.o3k_1.q3i(287, [tmp2_safe_receiver.d1c(), 3])]));
+    card.append(element('p', 'good', [this.o3k_1.q3i(294, [tmp2_safe_receiver.d1c(), 3])]));
   }
   var tmp_1 = this.o3k_1.q3i(64, []);
   var again = button(this, tmp_1, MenuChoices$play$ref(this.q3k_1));
@@ -42396,7 +42396,7 @@ protoOf(WebMenus).w3l = function (data, focus, message) {
   }
   var tmp_2 = element('h2', '', [this.o3k_1.q3i(66, [])]);
   var tmp_3 = element('p', 'note', [message == null ? basketLabel(data.g3a_1, true) : message]);
-  var tmp_4 = this.o3k_1.q3i(156, []);
+  var tmp_4 = this.o3k_1.q3i(163, []);
   var card = element('div', 'card full', [tmp_2, tmp_3, row, button(this, tmp_4, MenuChoices$goHome$ref(this.q3k_1))]);
   open_0(this, card, 'high', focused);
 };
@@ -42424,21 +42424,21 @@ protoOf(WebMenus).x3l = function (data, focus, message) {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    var tmp$ret$0 = [element('strong', '', [this.o3k_1.q3i(VillageWords_instance.r3f(building), [])]), built ? element('span', '', [this.o3k_1.q3i(326, [])]) : basketLabel(building.d1j_1)];
+    var tmp$ret$0 = [element('strong', '', [this.o3k_1.q3i(VillageWords_instance.r3f(building), [])]), built ? element('span', '', [this.o3k_1.q3i(333, [])]) : basketLabel(building.d1j_1)];
     var button_0 = this.p3k_1.m3g(tmp, true, VOID, tmp_0, tmp_1, tmp$ret$0);
     row.append(button_0);
     if (building.equals(focus))
       focused = button_0;
   }
-  var tmp_2 = element('h2', '', [this.o3k_1.q3i(325, [])]);
-  var tmp_3 = this.o3k_1.q3i(156, []);
+  var tmp_2 = element('h2', '', [this.o3k_1.q3i(332, [])]);
+  var tmp_3 = this.o3k_1.q3i(163, []);
   var card = element('div', 'card full village', [element('div', 'heading', [tmp_2, line, button(this, tmp_3, MenuChoices$goHome$ref(this.q3k_1))]), row]);
   open_0(this, card, 'high', focused);
 };
 protoOf(WebMenus).m3m = function (building) {
-  var tmp = this.o3k_1.q3i(329, []);
+  var tmp = this.o3k_1.q3i(336, []);
   var yes = button(this, tmp, WebMenus$showBuild$lambda(this, building));
-  var tmp_0 = element('h2', '', [this.o3k_1.q3i(328, [this.o3k_1.q3i(VillageWords_instance.r3f(building), [])])]);
+  var tmp_0 = element('h2', '', [this.o3k_1.q3i(335, [this.o3k_1.q3i(VillageWords_instance.r3f(building), [])])]);
   var tmp_1 = element('p', 'note', [this.o3k_1.q3i(84, []) + ' ', basketLabel(building.d1j_1)]);
   var tmp_2 = this.o3k_1.q3i(86, []);
   var card = element('div', 'card', [tmp_0, tmp_1, yes, button(this, tmp_2, WebMenus$showBuild$lambda_0(this))]);
@@ -42471,7 +42471,7 @@ protoOf(WebMenus).r3m = function (data, want, pay, message) {
   var tmp = element('h2', '', [this.o3k_1.q3i(67, [])]);
   var tmp_0 = element('p', 'note', [this.o3k_1.q3i(69, [])]);
   var tmp_1 = element('p', 'note', [this.o3k_1.q3i(71, [])]);
-  var tmp_2 = this.o3k_1.q3i(156, []);
+  var tmp_2 = this.o3k_1.q3i(163, []);
   var card = element('div', 'card full', [tmp, tmp_0, wantRow, tmp_1, payRow, hint, button(this, tmp_2, MenuChoices$goHome$ref(this.q3k_1))]);
   var tmp1_elvis_lhs = payFocus._v;
   var focus = tmp1_elvis_lhs == null ? wantTiles.e1(want) : tmp1_elvis_lhs;
@@ -42522,7 +42522,7 @@ function Setting_CONTROLS_getInstance() {
   return Setting_CONTROLS_instance;
 }
 function showShells($this, shells) {
-  $this.d3k_1.textContent = $this.c3k_1.q3i(275, [shells.a29_1, 5]);
+  $this.d3k_1.textContent = $this.c3k_1.q3i(282, [shells.a29_1, 5]);
   show($this.e3k_1, false);
   $this.i3k_1.classList.remove('announce');
   $this.j3k_1.textContent = $this.c3k_1.q3i(MiniWords_instance.i3f(shells.z28_1, get_touchScreen()), []);
@@ -42531,7 +42531,7 @@ function showShells($this, shells) {
 function showDurian($this, durian) {
   var hearts = element('span', '', []);
   fillHearts(hearts, durian.g29_1, 3);
-  $this.d3k_1.replaceChildren(hearts, element('span', 'left', [$this.c3k_1.q3i(322, [durian.h29_1])]));
+  $this.d3k_1.replaceChildren(hearts, element('span', 'left', [$this.c3k_1.q3i(329, [durian.h29_1])]));
   if (durian.i29_1 > 0) {
     $this.d3k_1.append(basketLabel(Companion_getInstance_24().vw([to(Fruit_DURIAN_getInstance(), durian.i29_1)])));
   }
@@ -42547,7 +42547,7 @@ function showDurian($this, durian) {
   show($this.j3k_1, !(durian.f29_1 == null));
 }
 function showCount($this, count, before) {
-  $this.d3k_1.textContent = $this.c3k_1.q3i(275, [count.s28_1, count.t28_1]);
+  $this.d3k_1.textContent = $this.c3k_1.q3i(282, [count.s28_1, count.t28_1]);
   if (!equals(count.r28_1, before == null ? null : before.r28_1)) {
     $this.e3k_1.replaceChildren();
     var _iterator__ex2g4s = count.r28_1.i();
@@ -42570,14 +42570,14 @@ function showCount($this, count, before) {
   }
   if (tmp_0) {
     $this.g3k_1.textContent = number.toString();
-    $this.h3k_1.textContent = NumberWords_getInstance().p3f(number, $this.c3k_1.q3i(324, []));
+    $this.h3k_1.textContent = NumberWords_getInstance().p3f(number, $this.c3k_1.q3i(331, []));
     replay($this.i3k_1, 'announce');
   } else {
     if (before == null) {
       $this.i3k_1.classList.remove('announce');
     }
   }
-  $this.j3k_1.textContent = $this.c3k_1.q3i(count.v28_1 ? 298 : get_touchScreen() ? 297 : 296, []);
+  $this.j3k_1.textContent = $this.c3k_1.q3i(count.v28_1 ? 305 : get_touchScreen() ? 304 : 303, []);
   show($this.j3k_1, count.q28_1.equals(State_READY_getInstance()) || count.v28_1);
 }
 function WebMiniHud$lambda($onPause) {
@@ -42665,7 +42665,7 @@ function write_0($this, page) {
   var line = _destruct__k2r9zo.p9();
   var shown = element('div', 'shown', [picture(entry.x3e_1)]);
   if (page instanceof Find) {
-    shown.append(element('p', 'gift', [$this.t3k_1.q3i(251, []), element('span', 'amount', [fruitPicture(page.g1f_1), '1'])]));
+    shown.append(element('p', 'gift', [$this.t3k_1.q3i(258, []), element('span', 'amount', [fruitPicture(page.g1f_1), '1'])]));
   }
   return element('div', 'written', [element('h2', '', [$this.t3k_1.q3i(line, [])]), element('div', 'telling', [shown, element('div', '', [element('h3', '', [$this.t3k_1.q3i(entry.v3e_1, [])]), element('p', 'story', [$this.t3k_1.q3i(entry.w3e_1, [])])])]), element('p', 'go-on', [$this.t3k_1.h3o()])]);
 }
@@ -43083,7 +43083,7 @@ protoOf(Words).q3n = function (swipe) {
   return swipe ? this.p3i_1 ? 'Leret atau ketik untuk mula' : 'Swipe or tap to start' : this.p3i_1 ? 'Tekan anak panah untuk mula' : 'Press an arrow to start';
 };
 protoOf(Words).h3o = function () {
-  return get_touchScreen() ? this.q3i(253, []) : this.p3i_1 ? 'Tekan Enter untuk teruskan' : 'Press Enter to go on';
+  return get_touchScreen() ? this.q3i(260, []) : this.p3i_1 ? 'Tekan Enter untuk teruskan' : 'Press Enter to go on';
 };
 protoOf(Words).o3o = function () {
   return this.p3i_1 ? 'Jumpa lagi nanti!' : 'See you later!';
