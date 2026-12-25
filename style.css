@@ -153,6 +153,7 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 .pair .choice { flex: 1 1 0; margin-top: 0; padding-inline: .3rem; font-size: 1.2rem; }
 
 .layer .card.mini { width: min(29rem, 100%); }
+.layer .card.mini:has(.minis) { width: min(31rem, 100%); }
 /* A mini game plays itself beside the card that offers it, or above it. */
 @media (orientation: portrait) { .layer.picking { justify-content: flex-end; } .layer.picking .card { max-height: 62%; } }
 
@@ -189,10 +190,18 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 .divider { display: none; position: absolute; left: 0; right: 0; top: calc(50% - 2px); height: 4px; background: #fff; }
 .two .divider { display: block; }
 .cry { position: absolute; translate: -50% calc(-100% - .7rem); padding: .35rem 1.2rem .5rem; border-radius: 1.2rem; background: #fff; color: var(--ink); font-size: 1.6rem; font-weight: 700; white-space: nowrap; }
+/* Said out of sight below, it is read at the bottom, but above the hint there on a screen held upright. */
+.race { --lowest: calc(100% - .4rem); }
+@media (orientation: portrait) { .race { --lowest: calc(100% - 11rem); } }
+.race.only-words > :not(.cry) { display: none; }
 .cry::after { content: ""; position: absolute; left: 50%; top: 99%; margin-left: -.6rem; border: .6rem solid transparent; border-top-color: #fff; border-bottom: 0; }
 @media (orientation: portrait) { .two .owner.of-0, .race:not(.two) .track { top: var(--edge-top); } .two .track { top: calc(var(--edge-top) + 3.6rem); } }
 .counting.for-two .hint { top: calc(var(--edge-top) + 4.6rem); bottom: auto; }
 @media (orientation: portrait) { .counting.for-two .hint { top: calc(var(--edge-top) + 8rem); } }
+/* The mini games, two to a row; an odd one out has a row to itself. */
+.minis { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem .5rem; width: 100%; flex: none; margin-top: .5rem; }
+.minis .choice { margin-top: 0; padding: .35rem .3rem .4rem; font-size: 1.05rem; line-height: 1.25; flex-direction: column; flex-wrap: nowrap; }
+.minis .choice:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .level { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .1rem .9rem; }
 .stars { letter-spacing: .1em; white-space: nowrap; }
 .won-stars { font-size: 3.4rem; line-height: 1.2; letter-spacing: .1em; color: var(--focus); }

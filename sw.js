@@ -49,8 +49,8 @@ const FILES = {
  "img/ic_tale_kerbau.svg": "3c3c116b35bde2a52d54650ae8e926ca3e439ac30089f735d8bdc4dfeb1ee011",
  "img/ic_tale_siput.svg": "b6a928d0aab3f710c57749d235dc5ef74d1620c6b28396077528659ea5ee5b04",
  "img/ic_tale_timun.svg": "3221519ba1c51b99420dd8f3fa3f2174556ac41d38914a0ff7905ea3cdc59a49",
- "index.html": "b270c8c00ad82eaad67d597c10ca1643411f2fcb0a4a94904834825ff76a7664",
- "kancil.mjs": "a786798378edc77f90fc1eee8b07cc6c7cd7159a7a221e537bd0bd46bd52a8bc",
+ "index.html": "47ea9adb09296eafcf9f15cd1c42cf0df0c9fd447c8a512256f52ad61a1cd416",
+ "kancil.mjs": "ac856da88303fecf1d0f300e22d80fb925e495e0685fe02d74d3db336f5f179a",
  "kancil.webmanifest": "03245c16fa0cfdaba106de609f23b422fae98f43e5a16284d96ea8dca0259960",
  "sound/amb_crickets.wav": "093d2cf713618150143ada2ae62fa99fbd9a25a8fb2a052ef7d2f3c0b0dae08a",
  "sound/amb_forest.wav": "0c378e10430319b30b1f07bec8269ab11e7c9ed7f8f4b639d83f8336a1163bf4",
@@ -71,8 +71,10 @@ const FILES = {
  "sound/sfx_discovery.wav": "2ee097559dc1ea69b625343d2fcf5d8ba63b9f0a86dc7943849862814c57401e",
  "sound/sfx_fruit.wav": "28f8920e7088b40226e2a7f2461de1eb8444e1d08a688617ca440586b635abda",
  "sound/sfx_game_over.wav": "bcf64fec3cb311e4ed276a5cdeadaacb6f6a2ec59a194de77f612ae1199d3ed6",
+ "sound/sfx_gong.wav": "67793f5c31ff0075e2eadc7e7292f6e6e706dbcfb04a137238c3f5e946f79efc",
  "sound/sfx_honk.wav": "969c74b5e3e0cfa611c0ea1acf423e470393c6bf14e3e025597be16ae95fa31a",
  "sound/sfx_hop.wav": "3f69d998d4661892cc48a0a5714ed7a914711e705c87d40991b11dbe9246c3e5",
+ "sound/sfx_hornets.wav": "de1ad0847ed2ff1116315ef44914e2a761733711e493a60ef820869544750184",
  "sound/sfx_ice_cream.wav": "7febb22a247892bce07a96b15b61fa159a7ce8a193d2e26155317c82415e2942",
  "sound/sfx_kera.wav": "233195090af5866c06c4ea4e273e0d706fefa202389e2ea4337e709445c9771b",
  "sound/sfx_kompang.wav": "a202dcf3c7c3a975555f407619cedc2113509a4c5414ef43da14843e70345ec3",
@@ -93,7 +95,7 @@ const FILES = {
  "sound/sfx_ui_select.wav": "8bec276eb62eb4c15d98069ec53f051287ccb93dbbeb0930189a8c7b58e2f517",
  "sound/sfx_whistle.wav": "7585504724abfe74ac225a5d3d079b1dc5d3078c780f9d01794bbad1569aacf3",
  "sound/sfx_wings.wav": "bd4bb848a5a78b572302211b3b407da5ef87359da03ccf47cec61130701b2d8b",
- "style.css": "aff6956b40bd73fc1db9124c1917a6d741f8996a91f3542750bd04ef629d7394"
+ "style.css": "cad83ea063bd46fec0ff4912decbfa3204c1db3fca08e991f6f6ba80a366717c"
 };
 
 const PREFIX = "kancil-";
