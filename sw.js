@@ -1,6 +1,7 @@
 // Keeps the game on the device, so that it opens fast and without internet. The browser runs this
-// beside the page, and looks for a newer copy of it each time the game is opened. A new version is
-// fetched while the old one is played, and is there the next time the game is opened.
+// beside the page, and looks for a newer copy of it each time the game is opened, and every hour. A new version is
+// fetched while the old one is played. The page then asks whether to open it (see Main.kt), and it is
+// there the next time in any case.
 
 // Every file of this version and its SHA-256, written here by tools/web.sh.
 const FILES = {
@@ -49,8 +50,8 @@ const FILES = {
  "img/ic_tale_kerbau.svg": "3c3c116b35bde2a52d54650ae8e926ca3e439ac30089f735d8bdc4dfeb1ee011",
  "img/ic_tale_siput.svg": "b6a928d0aab3f710c57749d235dc5ef74d1620c6b28396077528659ea5ee5b04",
  "img/ic_tale_timun.svg": "3221519ba1c51b99420dd8f3fa3f2174556ac41d38914a0ff7905ea3cdc59a49",
- "index.html": "47ea9adb09296eafcf9f15cd1c42cf0df0c9fd447c8a512256f52ad61a1cd416",
- "kancil.mjs": "ac856da88303fecf1d0f300e22d80fb925e495e0685fe02d74d3db336f5f179a",
+ "index.html": "22ec91220edd5e3de84d731d4ea4d134e77f1f263f9499917919a468a644e6d6",
+ "kancil.mjs": "61f73eb55b7fe373eaa2b41c60fa6722649e9f53f07e764c749cc6cffd09cb1a",
  "kancil.webmanifest": "03245c16fa0cfdaba106de609f23b422fae98f43e5a16284d96ea8dca0259960",
  "sound/amb_crickets.wav": "093d2cf713618150143ada2ae62fa99fbd9a25a8fb2a052ef7d2f3c0b0dae08a",
  "sound/amb_forest.wav": "0c378e10430319b30b1f07bec8269ab11e7c9ed7f8f4b639d83f8336a1163bf4",

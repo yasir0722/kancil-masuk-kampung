@@ -113,19 +113,19 @@ initMetadataForInterface(RandomAccess, 'RandomAccess');
 initMetadataForClass(SubList, 'SubList', VOID, AbstractMutableList, [RandomAccess]);
 initMetadataForClass(AbstractMap, 'AbstractMap', VOID, VOID, [KtMap]);
 initMetadataForClass(AbstractMutableMap, 'AbstractMutableMap', VOID, AbstractMap, [KtMap]);
-initMetadataForClass(AbstractMutableSet, 'AbstractMutableSet', VOID, AbstractMutableCollection, [MutableCollection, KtSet]);
+initMetadataForClass(AbstractMutableSet, 'AbstractMutableSet', VOID, AbstractMutableCollection, [KtSet, MutableCollection]);
 initMetadataForCompanion(Companion_1);
 initMetadataForClass(ArrayList, 'ArrayList', ArrayList_init_$Create$, AbstractMutableList, [KtList, MutableCollection, RandomAccess]);
 initMetadataForClass(HashMap, 'HashMap', HashMap_init_$Create$, AbstractMutableMap, [KtMap]);
-initMetadataForClass(HashMapKeys, 'HashMapKeys', VOID, AbstractMutableSet, [MutableCollection, KtSet]);
+initMetadataForClass(HashMapKeys, 'HashMapKeys', VOID, AbstractMutableSet, [KtSet, MutableCollection]);
 initMetadataForClass(HashMapValues, 'HashMapValues', VOID, AbstractMutableCollection, [MutableCollection]);
-initMetadataForClass(HashMapEntrySetBase, 'HashMapEntrySetBase', VOID, AbstractMutableSet, [MutableCollection, KtSet]);
+initMetadataForClass(HashMapEntrySetBase, 'HashMapEntrySetBase', VOID, AbstractMutableSet, [KtSet, MutableCollection]);
 initMetadataForClass(HashMapEntrySet, 'HashMapEntrySet', VOID, HashMapEntrySetBase);
 initMetadataForClass(HashMapKeysDefault$iterator$1);
 initMetadataForClass(HashMapKeysDefault, 'HashMapKeysDefault', VOID, AbstractMutableSet);
 initMetadataForClass(HashMapValuesDefault$iterator$1);
 initMetadataForClass(HashMapValuesDefault, 'HashMapValuesDefault', VOID, AbstractMutableCollection);
-initMetadataForClass(HashSet, 'HashSet', HashSet_init_$Create$, AbstractMutableSet, [MutableCollection, KtSet]);
+initMetadataForClass(HashSet, 'HashSet', HashSet_init_$Create$, AbstractMutableSet, [KtSet, MutableCollection]);
 initMetadataForCompanion(Companion_2);
 initMetadataForClass(Itr, 'Itr');
 initMetadataForClass(KeysItr, 'KeysItr', VOID, Itr);
@@ -170,7 +170,7 @@ function containsAllEntries(m) {
 initMetadataForInterface(InternalMap, 'InternalMap');
 initMetadataForClass(InternalHashMap, 'InternalHashMap', InternalHashMap_init_$Create$, VOID, [InternalMap]);
 initMetadataForClass(LinkedHashMap, 'LinkedHashMap', LinkedHashMap_init_$Create$, HashMap, [KtMap]);
-initMetadataForClass(LinkedHashSet, 'LinkedHashSet', LinkedHashSet_init_$Create$, HashSet, [MutableCollection, KtSet]);
+initMetadataForClass(LinkedHashSet, 'LinkedHashSet', LinkedHashSet_init_$Create$, HashSet, [KtSet, MutableCollection]);
 initMetadataForClass(Exception, 'Exception', Exception_init_$Create$, Error);
 initMetadataForClass(RuntimeException, 'RuntimeException', RuntimeException_init_$Create$, Exception);
 initMetadataForClass(UnsupportedOperationException, 'UnsupportedOperationException', UnsupportedOperationException_init_$Create$, RuntimeException);
@@ -47331,61 +47331,61 @@ protoOf(BookPages).c46 = function (discovery) {
   var tmp;
   switch (discovery.k1_1) {
     case 0:
-      tmp = new BookPage(199, 200, 18);
+      tmp = new BookPage(205, 206, 18);
       break;
     case 1:
-      tmp = new BookPage(202, 203, 5);
+      tmp = new BookPage(208, 209, 5);
       break;
     case 2:
-      tmp = new BookPage(205, 206, 7);
+      tmp = new BookPage(211, 212, 7);
       break;
     case 5:
-      tmp = new BookPage(208, 209, 3);
+      tmp = new BookPage(214, 215, 3);
       break;
     case 6:
-      tmp = new BookPage(211, 212, 6);
+      tmp = new BookPage(217, 218, 6);
       break;
     case 8:
-      tmp = new BookPage(214, 215, 8);
+      tmp = new BookPage(220, 221, 8);
       break;
     case 9:
-      tmp = new BookPage(217, 218, 15);
+      tmp = new BookPage(223, 224, 15);
       break;
     case 11:
-      tmp = new BookPage(220, 221, 4);
+      tmp = new BookPage(226, 227, 4);
       break;
     case 12:
-      tmp = new BookPage(223, 224, 11);
+      tmp = new BookPage(229, 230, 11);
       break;
     case 13:
-      tmp = new BookPage(226, 227, 20);
+      tmp = new BookPage(232, 233, 20);
       break;
     case 14:
-      tmp = new BookPage(229, 230, 12);
+      tmp = new BookPage(235, 236, 12);
       break;
     case 15:
-      tmp = new BookPage(232, 233, 14);
+      tmp = new BookPage(238, 239, 14);
       break;
     case 16:
-      tmp = new BookPage(235, 236, 13);
+      tmp = new BookPage(241, 242, 13);
       break;
     case 17:
-      tmp = new BookPage(169, 170, 17);
+      tmp = new BookPage(175, 176, 17);
       break;
     case 18:
-      tmp = new BookPage(172, 173, 2);
+      tmp = new BookPage(178, 179, 2);
       break;
     case 4:
-      tmp = new BookPage(175, 176, 9);
+      tmp = new BookPage(181, 182, 9);
       break;
     case 7:
-      tmp = new BookPage(178, 179, 16);
+      tmp = new BookPage(184, 185, 16);
       break;
     case 3:
-      tmp = new BookPage(181, 182, 19);
+      tmp = new BookPage(187, 188, 19);
       break;
     case 10:
-      tmp = new BookPage(184, 185, 10);
+      tmp = new BookPage(190, 191, 10);
       break;
     default:
       noWhenBranchMatchedException();
@@ -47398,19 +47398,19 @@ protoOf(BookPages).d46 = function (tale) {
   var tmp;
   switch (tmp0_subject == null ? -1 : tmp0_subject.k1_1) {
     case 0:
-      tmp = 254;
+      tmp = 260;
       break;
     case 1:
-      tmp = 255;
+      tmp = 261;
       break;
     case 2:
-      tmp = 256;
+      tmp = 262;
       break;
     case 3:
-      tmp = 257;
+      tmp = 263;
       break;
     case -1:
-      tmp = 253;
+      tmp = 259;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47422,61 +47422,61 @@ protoOf(BookPages).e46 = function (discovery) {
   var tmp;
   switch (discovery.k1_1) {
     case 0:
-      tmp = 261;
-      break;
-    case 1:
-      tmp = 262;
-      break;
-    case 2:
-      tmp = 263;
-      break;
-    case 5:
-      tmp = 264;
-      break;
-    case 6:
-      tmp = 265;
-      break;
-    case 8:
-      tmp = 266;
-      break;
-    case 9:
       tmp = 267;
       break;
-    case 11:
+    case 1:
       tmp = 268;
       break;
-    case 12:
+    case 2:
       tmp = 269;
       break;
-    case 13:
+    case 5:
       tmp = 270;
       break;
-    case 14:
+    case 6:
       tmp = 271;
       break;
-    case 15:
+    case 8:
       tmp = 272;
       break;
-    case 16:
+    case 9:
       tmp = 273;
       break;
-    case 17:
+    case 11:
       tmp = 274;
       break;
-    case 18:
+    case 12:
       tmp = 275;
       break;
-    case 4:
+    case 13:
       tmp = 276;
       break;
-    case 7:
+    case 14:
       tmp = 277;
       break;
-    case 3:
+    case 15:
       tmp = 278;
       break;
-    case 10:
+    case 16:
       tmp = 279;
+      break;
+    case 17:
+      tmp = 280;
+      break;
+    case 18:
+      tmp = 281;
+      break;
+    case 4:
+      tmp = 282;
+      break;
+    case 7:
+      tmp = 283;
+      break;
+    case 3:
+      tmp = 284;
+      break;
+    case 10:
+      tmp = 285;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47488,61 +47488,61 @@ protoOf(BookPages).f46 = function (discovery) {
   var tmp;
   switch (discovery.k1_1) {
     case 0:
-      tmp = 201;
-      break;
-    case 1:
-      tmp = 204;
-      break;
-    case 2:
       tmp = 207;
       break;
-    case 5:
+    case 1:
       tmp = 210;
       break;
-    case 6:
+    case 2:
       tmp = 213;
       break;
-    case 8:
+    case 5:
       tmp = 216;
       break;
-    case 9:
+    case 6:
       tmp = 219;
       break;
-    case 11:
+    case 8:
       tmp = 222;
       break;
-    case 12:
+    case 9:
       tmp = 225;
       break;
-    case 13:
+    case 11:
       tmp = 228;
       break;
-    case 14:
+    case 12:
       tmp = 231;
       break;
-    case 15:
+    case 13:
       tmp = 234;
       break;
-    case 16:
+    case 14:
       tmp = 237;
       break;
+    case 15:
+      tmp = 240;
+      break;
+    case 16:
+      tmp = 243;
+      break;
     case 17:
-      tmp = 171;
-      break;
-    case 18:
-      tmp = 174;
-      break;
-    case 4:
       tmp = 177;
       break;
-    case 7:
+    case 18:
       tmp = 180;
       break;
-    case 3:
+    case 4:
       tmp = 183;
       break;
-    case 10:
+    case 7:
       tmp = 186;
+      break;
+    case 3:
+      tmp = 189;
+      break;
+    case 10:
+      tmp = 192;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47554,25 +47554,25 @@ protoOf(BookPages).g46 = function (landmark) {
   var tmp;
   switch (landmark.k1_1) {
     case 0:
-      tmp = new BookPage(16, 245, 27);
+      tmp = new BookPage(16, 251, 27);
       break;
     case 1:
-      tmp = new BookPage(17, 246, 26);
+      tmp = new BookPage(17, 252, 26);
       break;
     case 2:
-      tmp = new BookPage(18, 247, 32);
+      tmp = new BookPage(18, 253, 32);
       break;
     case 3:
-      tmp = new BookPage(19, 248, 29);
+      tmp = new BookPage(19, 254, 29);
       break;
     case 4:
-      tmp = new BookPage(20, 249, 31);
+      tmp = new BookPage(20, 255, 31);
       break;
     case 5:
-      tmp = new BookPage(21, 250, 28);
+      tmp = new BookPage(21, 256, 28);
       break;
     case 6:
-      tmp = new BookPage(22, 251, 30);
+      tmp = new BookPage(22, 257, 30);
       break;
     default:
       noWhenBranchMatchedException();
@@ -47584,22 +47584,22 @@ protoOf(BookPages).h46 = function (tale) {
   var tmp;
   switch (tale.k1_1) {
     case 0:
-      tmp = new BookPage(187, 188, 36);
+      tmp = new BookPage(193, 194, 36);
       break;
     case 1:
-      tmp = new BookPage(189, 190, 37);
+      tmp = new BookPage(195, 196, 37);
       break;
     case 2:
-      tmp = new BookPage(191, 192, 38);
+      tmp = new BookPage(197, 198, 38);
       break;
     case 3:
-      tmp = new BookPage(193, 194, 40);
+      tmp = new BookPage(199, 200, 40);
       break;
     case 4:
-      tmp = new BookPage(195, 196, 39);
+      tmp = new BookPage(201, 202, 39);
       break;
     case 5:
-      tmp = new BookPage(197, 198, 41);
+      tmp = new BookPage(203, 204, 41);
       break;
     default:
       noWhenBranchMatchedException();
@@ -47611,13 +47611,13 @@ protoOf(BookPages).i46 = function (tale) {
   var tmp;
   switch (tale.r42_1.k1_1) {
     case 0:
-      tmp = 166;
+      tmp = 172;
       break;
     case 1:
-      tmp = 167;
+      tmp = 173;
       break;
     case 2:
-      tmp = 168;
+      tmp = 174;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47635,31 +47635,31 @@ protoOf(MiniWords).j46 = function (game) {
   var tmp;
   switch (game.k1_1) {
     case 0:
-      tmp = 296;
+      tmp = 302;
       break;
     case 1:
-      tmp = 310;
+      tmp = 316;
       break;
     case 2:
-      tmp = 320;
+      tmp = 326;
       break;
     case 3:
-      tmp = 331;
+      tmp = 337;
       break;
     case 4:
-      tmp = 341;
+      tmp = 347;
       break;
     case 5:
-      tmp = 357;
+      tmp = 363;
       break;
     case 6:
-      tmp = 366;
+      tmp = 372;
       break;
     case 7:
-      tmp = 391;
+      tmp = 397;
       break;
     case 8:
-      tmp = 407;
+      tmp = 413;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47674,13 +47674,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_0;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_0 = 297;
+          tmp_0 = 303;
           break;
         case 1:
-          tmp_0 = 298;
+          tmp_0 = 304;
           break;
         case 2:
-          tmp_0 = 299;
+          tmp_0 = 305;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47693,13 +47693,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_1;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_1 = 311;
+          tmp_1 = 317;
           break;
         case 1:
-          tmp_1 = 312;
+          tmp_1 = 318;
           break;
         case 2:
-          tmp_1 = 313;
+          tmp_1 = 319;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47712,13 +47712,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_2;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_2 = 321;
+          tmp_2 = 327;
           break;
         case 1:
-          tmp_2 = 322;
+          tmp_2 = 328;
           break;
         case 2:
-          tmp_2 = 323;
+          tmp_2 = 329;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47731,13 +47731,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_3;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_3 = 332;
+          tmp_3 = 338;
           break;
         case 1:
-          tmp_3 = 333;
+          tmp_3 = 339;
           break;
         case 2:
-          tmp_3 = 334;
+          tmp_3 = 340;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47750,13 +47750,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_4;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_4 = 342;
+          tmp_4 = 348;
           break;
         case 1:
-          tmp_4 = 343;
+          tmp_4 = 349;
           break;
         case 2:
-          tmp_4 = 344;
+          tmp_4 = 350;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47769,13 +47769,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_5;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_5 = 358;
+          tmp_5 = 364;
           break;
         case 1:
-          tmp_5 = 359;
+          tmp_5 = 365;
           break;
         case 2:
-          tmp_5 = 360;
+          tmp_5 = 366;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47788,13 +47788,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_6;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_6 = 367;
+          tmp_6 = 373;
           break;
         case 1:
-          tmp_6 = 368;
+          tmp_6 = 374;
           break;
         case 2:
-          tmp_6 = 369;
+          tmp_6 = 375;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47807,13 +47807,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_7;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_7 = 392;
+          tmp_7 = 398;
           break;
         case 1:
-          tmp_7 = 393;
+          tmp_7 = 399;
           break;
         case 2:
-          tmp_7 = 394;
+          tmp_7 = 400;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47826,13 +47826,13 @@ protoOf(MiniWords).k46 = function (choice) {
       var tmp_8;
       switch (choice.g1p_1.k1_1) {
         case 0:
-          tmp_8 = 408;
+          tmp_8 = 414;
           break;
         case 1:
-          tmp_8 = 409;
+          tmp_8 = 415;
           break;
         case 2:
-          tmp_8 = 410;
+          tmp_8 = 416;
           break;
         default:
           noWhenBranchMatchedException();
@@ -47851,31 +47851,31 @@ protoOf(MiniWords).l46 = function (game) {
   var tmp;
   switch (game.k1_1) {
     case 0:
-      tmp = 306;
+      tmp = 312;
       break;
     case 1:
-      tmp = 319;
+      tmp = 325;
       break;
     case 2:
-      tmp = 328;
+      tmp = 334;
       break;
     case 3:
-      tmp = 339;
+      tmp = 345;
       break;
     case 4:
-      tmp = 355;
+      tmp = 361;
       break;
     case 5:
-      tmp = 365;
+      tmp = 371;
       break;
     case 6:
-      tmp = 379;
+      tmp = 385;
       break;
     case 7:
-      tmp = 401;
+      tmp = 407;
       break;
     case 8:
-      tmp = 415;
+      tmp = 421;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47888,17 +47888,17 @@ protoOf(MiniWords).m46 = function (state, touch) {
   switch (state.k1_1) {
     case 0:
     case 1:
-      tmp = 314;
+      tmp = 320;
       break;
     case 2:
-      tmp = touch ? 316 : 315;
+      tmp = touch ? 322 : 321;
       break;
     case 3:
     case 5:
-      tmp = 317;
+      tmp = 323;
       break;
     case 4:
-      tmp = 318;
+      tmp = 324;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47910,19 +47910,19 @@ protoOf(MiniWords).n46 = function (hint) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = 324;
+      tmp = 330;
       break;
     case 1:
-      tmp = 325;
+      tmp = 331;
       break;
     case 2:
-      tmp = 326;
+      tmp = 332;
       break;
     case 3:
-      tmp = 327;
+      tmp = 333;
       break;
     case 4:
-      tmp = 328;
+      tmp = 334;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47934,19 +47934,19 @@ protoOf(MiniWords).o46 = function (hint) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = 335;
+      tmp = 341;
       break;
     case 1:
-      tmp = 336;
+      tmp = 342;
       break;
     case 2:
-      tmp = 337;
+      tmp = 343;
       break;
     case 3:
-      tmp = 338;
+      tmp = 344;
       break;
     case 4:
-      tmp = 339;
+      tmp = 345;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47958,19 +47958,19 @@ protoOf(MiniWords).p46 = function (hint) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = 361;
+      tmp = 367;
       break;
     case 1:
-      tmp = 362;
+      tmp = 368;
       break;
     case 2:
-      tmp = 363;
+      tmp = 369;
       break;
     case 3:
-      tmp = 364;
+      tmp = 370;
       break;
     case 4:
-      tmp = 365;
+      tmp = 371;
       break;
     default:
       noWhenBranchMatchedException();
@@ -47982,19 +47982,19 @@ protoOf(MiniWords).q46 = function (hint) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = 411;
+      tmp = 417;
       break;
     case 1:
-      tmp = 412;
+      tmp = 418;
       break;
     case 2:
-      tmp = 413;
+      tmp = 419;
       break;
     case 3:
-      tmp = 414;
+      tmp = 420;
       break;
     case 4:
-      tmp = 415;
+      tmp = 421;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48006,28 +48006,28 @@ protoOf(MiniWords).r46 = function (hint, touch) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = touch ? 347 : 346;
+      tmp = touch ? 353 : 352;
       break;
     case 1:
-      tmp = 348;
+      tmp = 354;
       break;
     case 2:
-      tmp = 349;
+      tmp = 355;
       break;
     case 3:
-      tmp = 350;
+      tmp = 356;
       break;
     case 4:
-      tmp = 351;
+      tmp = 357;
       break;
     case 5:
-      tmp = 352;
+      tmp = 358;
       break;
     case 6:
-      tmp = 353;
+      tmp = 359;
       break;
     case 7:
-      tmp = 354;
+      tmp = 360;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48039,25 +48039,25 @@ protoOf(MiniWords).s46 = function (hint, together, touch) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = 370;
+      tmp = 376;
       break;
     case 1:
-      tmp = together ? 373 : touch ? 372 : 371;
+      tmp = together ? 379 : touch ? 378 : 377;
       break;
     case 2:
-      tmp = 374;
+      tmp = 380;
       break;
     case 3:
-      tmp = together ? 376 : 375;
+      tmp = together ? 382 : 381;
       break;
     case 4:
-      tmp = 377;
+      tmp = 383;
       break;
     case 5:
-      tmp = together ? 353 : 379;
+      tmp = together ? 359 : 385;
       break;
     case 6:
-      tmp = 378;
+      tmp = 384;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48069,34 +48069,34 @@ protoOf(MiniWords).r35 = function (kuih) {
   var tmp;
   switch (kuih.k1_1) {
     case 0:
-      tmp = 381;
-      break;
-    case 1:
-      tmp = 382;
-      break;
-    case 2:
-      tmp = 383;
-      break;
-    case 3:
-      tmp = 384;
-      break;
-    case 4:
-      tmp = 385;
-      break;
-    case 5:
-      tmp = 386;
-      break;
-    case 6:
       tmp = 387;
       break;
-    case 7:
+    case 1:
       tmp = 388;
       break;
-    case 8:
+    case 2:
       tmp = 389;
       break;
-    case 9:
+    case 3:
       tmp = 390;
+      break;
+    case 4:
+      tmp = 391;
+      break;
+    case 5:
+      tmp = 392;
+      break;
+    case 6:
+      tmp = 393;
+      break;
+    case 7:
+      tmp = 394;
+      break;
+    case 8:
+      tmp = 395;
+      break;
+    case 9:
+      tmp = 396;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48105,22 +48105,22 @@ protoOf(MiniWords).r35 = function (kuih) {
   return tmp;
 };
 protoOf(MiniWords).t46 = function (game) {
-  return game.equals(MiniGame_SIPUT_getInstance()) ? 397 : 345;
+  return game.equals(MiniGame_SIPUT_getInstance()) ? 403 : 351;
 };
 protoOf(MiniWords).u46 = function (hint, together, touch) {
   var tmp;
   switch (hint.k1_1) {
     case 0:
-      tmp = together ? touch ? 399 : 398 : touch ? 396 : 395;
+      tmp = together ? touch ? 405 : 404 : touch ? 402 : 401;
       break;
     case 1:
-      tmp = 400;
+      tmp = 406;
       break;
     case 2:
-      tmp = together ? 353 : 401;
+      tmp = together ? 359 : 407;
       break;
     case 3:
-      tmp = 402;
+      tmp = 408;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48131,25 +48131,25 @@ protoOf(MiniWords).u46 = function (hint, together, touch) {
 protoOf(MiniWords).v46 = function (cry) {
   var tmp;
   if (equals(cry, Cry_CALL_getInstance())) {
-    tmp = 404;
+    tmp = 410;
   } else if (equals(cry, Cry_HERE_getInstance())) {
-    tmp = 405;
+    tmp = 411;
   } else if (equals(cry, Cry_ALAMAK_getInstance())) {
-    tmp = 406;
+    tmp = 412;
   } else if (equals(cry, Cry_ASK_getInstance())) {
-    tmp = 417;
-  } else if (equals(cry, Cry_WAIT_getInstance())) {
-    tmp = 418;
-  } else if (equals(cry, Cry_NOW_getInstance())) {
-    tmp = 419;
-  } else if (equals(cry, Cry_BONG_getInstance())) {
-    tmp = 420;
-  } else if (equals(cry, Cry_HORNETS_getInstance())) {
-    tmp = 421;
-  } else if (equals(cry, Cry_OUCH_getInstance())) {
-    tmp = 422;
-  } else if (equals(cry, Cry_FINE_getInstance())) {
     tmp = 423;
+  } else if (equals(cry, Cry_WAIT_getInstance())) {
+    tmp = 424;
+  } else if (equals(cry, Cry_NOW_getInstance())) {
+    tmp = 425;
+  } else if (equals(cry, Cry_BONG_getInstance())) {
+    tmp = 426;
+  } else if (equals(cry, Cry_HORNETS_getInstance())) {
+    tmp = 427;
+  } else if (equals(cry, Cry_OUCH_getInstance())) {
+    tmp = 428;
+  } else if (equals(cry, Cry_FINE_getInstance())) {
+    tmp = 429;
   } else {
     noWhenBranchMatchedException();
   }
@@ -48158,26 +48158,26 @@ protoOf(MiniWords).v46 = function (cry) {
 protoOf(MiniWords).w46 = function (pair) {
   var tmp;
   if (pair instanceof SiputSnapshot) {
-    tmp = 403;
+    tmp = 409;
   } else {
-    tmp = 356;
+    tmp = 362;
   }
   return tmp;
 };
 protoOf(MiniWords).x46 = function (pair) {
   var tmp;
   if (!(pair.tm() == null)) {
-    tmp = 353;
+    tmp = 359;
   } else {
     var tmp_0;
     if (pair instanceof CongkakSnapshot) {
-      tmp_0 = 354;
+      tmp_0 = 360;
     } else {
       if (pair instanceof KuihSnapshot) {
-        tmp_0 = 378;
+        tmp_0 = 384;
       } else {
         if (pair instanceof SiputSnapshot) {
-          tmp_0 = 402;
+          tmp_0 = 408;
         } else {
           noWhenBranchMatchedException();
         }
@@ -48239,31 +48239,31 @@ protoOf(MissionWords).z46 = function (mission) {
   var tmp;
   switch (mission.o17_1.k1_1) {
     case 0:
-      tmp = 283;
-      break;
-    case 1:
-      tmp = 284;
-      break;
-    case 2:
-      tmp = 285;
-      break;
-    case 3:
-      tmp = 286;
-      break;
-    case 4:
-      tmp = 287;
-      break;
-    case 5:
-      tmp = 288;
-      break;
-    case 6:
       tmp = 289;
       break;
-    case 7:
+    case 1:
       tmp = 290;
       break;
+    case 2:
+      tmp = 291;
+      break;
+    case 3:
+      tmp = 292;
+      break;
+    case 4:
+      tmp = 293;
+      break;
+    case 5:
+      tmp = 294;
+      break;
+    case 6:
+      tmp = 295;
+      break;
+    case 7:
+      tmp = 296;
+      break;
     case 8:
-      tmp = mission.p17_1 === 1 ? 291 : 292;
+      tmp = mission.p17_1 === 1 ? 297 : 298;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48446,28 +48446,28 @@ protoOf(VillageWords).i47 = function (building) {
   var tmp;
   switch (building.k1_1) {
     case 0:
-      tmp = 432;
-      break;
-    case 1:
-      tmp = 433;
-      break;
-    case 2:
-      tmp = 434;
-      break;
-    case 3:
-      tmp = 435;
-      break;
-    case 4:
-      tmp = 436;
-      break;
-    case 5:
-      tmp = 437;
-      break;
-    case 6:
       tmp = 438;
       break;
-    case 7:
+    case 1:
       tmp = 439;
+      break;
+    case 2:
+      tmp = 440;
+      break;
+    case 3:
+      tmp = 441;
+      break;
+    case 4:
+      tmp = 442;
+      break;
+    case 5:
+      tmp = 443;
+      break;
+    case 6:
+      tmp = 444;
+      break;
+    case 7:
+      tmp = 445;
       break;
     default:
       noWhenBranchMatchedException();
@@ -48506,11 +48506,11 @@ function _init_properties_R_kt__wkoby8() {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    ENGLISH = ['Kancil Masuk Kampung', 'Kancil', 'Masuk Kampung', 'Play', 'Animal friends', 'Fruit shop', 'Settings', 'Exit', '%1$s mode', 'Best %1$d', 'Kids', 'Challenge', 'SCORE', '%1$d', '+%1$d', 'Kampung Gate', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'You reached the %1$s!', 'Hutan', 'The rainforest', 'Sawah & Kebun', 'Rice fields and orchards', 'Kampung', 'The village', 'Pekan', 'The town', 'Kebun Getah', 'The rubber estate', 'Bump the rubber trees to collect latex', '%1$d cups of latex: +%2$d fruit!', 'Kuala', 'The river mouth', 'Pantai', 'The beach', 'Landmarks %1$d/%2$d \xB7 Best run %3$d', 'Reached: %1$s', 'Press a direction or OK to start', 'Paused', 'Resume', 'Restart', 'Home', 'Bumped by traffic!', 'Splash! Into the river.', 'Splash! Cross on the planks.', 'Drifted away down the river!', 'The rain cloud caught up!', 'Snap! Sang Buaya was hungry.', 'Grr! Sang Harimau caught you.', 'Moo! The kerbau herd bumped you.', 'Oops! A jogger ran into you.', 'Splash! Off the batas and into the muddy sawah.', 'Kring kring! Too late, the bicycle got you.', 'The beca rolled right into you. Listen for its tune!', 'Score %1$d', 'Best score %1$d', 'New best score!', 'Fruit collected:', 'No fruit this time', 'Play again', 'Home', 'Animal friends', 'Fruit shop', 'Collect these first:', 'I want one:', 'You have %1$d', 'Pay with:', 'Pick a fruit to buy, then press down to pay', 'Need %1$d more', 'Worth more', 'Apple', 'Banana', 'Manggis', 'Dragon fruit', 'Durian', 'Chosen', 'Choose', 'Collect these to unlock:', 'Unlock %1$s?', 'This uses', 'Unlock', 'Not now', '%1$s has joined you!', 'Kancil', 'Cat', 'Duck', 'Turtle', 'Orang-utan', 'Buffalo', 'Hornbill', 'Goat', 'Deer', 'Malayan tiger', 'Settings', 'Game mode: %1$s', 'Language: %1$s', 'Graphics: %1$s', 'Done', 'Sound: %1$s', 'Screen time: %1$s', 'Music and effects', 'Effects only', 'Off', 'Controls: %1$s', 'Swipe', 'Arrow buttons, right', 'Arrow buttons, left', 'Music: %1$s', 'Kompang', 'Peaceful kampung', 'Rainforest', '%1$s \u2022 %2$s left', 'Time is up!', 'Choose the correct answer to keep playing.', '%1$d + %2$d = ?', 'Not quite. Try this one!', 'Well done!', 'How much more time?', '%1$d minutes', '1 hour', 'Same as TV', 'Bahasa Melayu', 'English', 'Smooth (720p)', 'Sharp (1080p)', 'Pixel', 'Check for updates (version %1$s)', 'Game updates', 'Installed: version %1$s', 'Checking for a new version\u2026', 'No version has been published yet.', 'You have the newest version.', 'Version %1$s is ready to download.', 'Download and install', 'Downloading and checking the update\u2026', 'The update is downloaded and checked.', 'Install update', 'Allow installs from this game on the screen that opened, then come back here.', "This TV can't open the install permission screen.", 'This TV has no app installer.', "Couldn't update: %1$s", 'Try again', 'Other game: %1$s', 'This game is installed.', 'Open game', 'Downloading and checking the game\u2026', 'The game is downloaded and checked.', 'Install game', "Couldn't download: %1$s", 'Back', 'Your progress moved over from the old Kancil. You can uninstall the old one now.', 'Book %1$d/%2$d', 'Book of discoveries', 'Discoveries %1$d/%2$d', 'Tales of Sang Kancil %1$d/%2$d', '? ? ?', 'Not found yet', 'A tale still to come', 'Done', 'New in your book: %1$s', 'New tale in your book: %1$s', 'Score %1$d in one run to open this tale.', 'Reach %1$d different landmarks to open this tale.', 'Make %1$d discoveries to open this tale.', 'Penyu laying eggs', 'On a quiet night the penyu comes back to the beach. She digs a deep hollow with her back flippers, lays about a hundred round white eggs, covers them with sand and goes home to the sea. Keep still, keep the lights off, and leave the eggs where they are, so the babies can hatch.', 'Walk softly on the beach at night.', 'Baby penyu', 'After about two months under the sand, the eggs hatch and the babies climb out together. They hurry towards the brightest place they can see: the sky over the sea. Let them walk by themselves. Those that grow up may come back to a beach near here to lay their own eggs.', 'First find a penyu laying eggs. Then be on the beach at dawn.', 'Kelip-kelip', 'Kelip-kelip are tiny beetles with a lamp in their tails. The light is cool, not hot like a fire. They blink to find one another in the dark. They like clean rivers and riverside trees, so where kelip-kelip shine, the river is being looked after.', 'Look among the trees of the Hutan or the Kuala at night.', 'Ripe padi', 'Young padi is green and stands up straight. After about four months it turns gold, and the heavy grains make it bow its head. Old people say: be like the padi, the fuller it is, the lower it bows. It means that the more you know, the more humble you should be.', 'Push through the tall golden padi in the Sawah.', 'Titi balak', 'When a big tree falls across a stream, it makes a bridge that nobody had to build. In the kampung a small bridge like this is called a titi. Walk slowly, one step at a time, and do not run: a wet trunk is slippery!', 'Cross a stream in the Hutan on a fallen tree.', 'Rombongan kenduri', 'There is a wedding today! The bunga manggar go first, bright paper flowers on tall poles. The kompang players beat their drums so that everyone knows the bridal couple are coming. Guests carry gifts on trays. The whole kampung helps to cook, and everyone is welcome to eat.', 'Listen for the kompang in the Kampung by day.', 'Kancil counts the crocodiles', 'Kancil wanted the sweet fruit across the river, but the river was full of crocodiles. \u201CSang Buaya!\u201D he called. \u201CThe King is giving a feast. Line up, so I can count you!\u201D The crocodiles lined up from bank to bank. Hop! One. Hop! Two. Hop! Three. Kancil hopped all the way over. \u201CThank you for the bridge!\u201D he laughed, and ran off to eat.', 'Kancil in the pit', 'Kancil fell into a deep pit and could not climb out. Then Sang Gajah came by. \u201CQuick, jump in!\u201D cried Kancil. \u201CThe sky is about to fall. It is safe down here!\u201D Sang Gajah was frightened and climbed in too. Hop! Kancil jumped onto his broad back and out of the pit. He called the other elephants, and together they pulled their friend out.', 'The King\u2019s gong', 'Sang Harimau was hungry and caught Kancil under a tree. \u201CI cannot come with you,\u201D said Kancil. \u201CI am guarding the King\u2019s gong.\u201D He pointed up at a big round wasps\u2019 nest. \u201CMay I strike it?\u201D asked Sang Harimau. \u201CWait until I am far away,\u201D said Kancil, and off he ran. Bong! Out came the wasps, and Sang Harimau ran all the way to the river.', 'The race with Sang Siput', 'Kancil boasted that nobody could beat him. \u201CRace me along the river,\u201D said Sang Siput, the little snail. Kancil ran and called, \u201CSiput, where are you?\u201D \u201CHere, in front!\u201D said a voice from the water. He ran faster and faster, but a snail always answered from ahead. All of Siput\u2019s family were waiting along the bank! Kancil was tired out, and never boasted about running again.', 'Kerbau\u2019s kindness', 'A tree had fallen on Sang Buaya. Kind Sang Kerbau lifted it off and carried him to the river. But then Buaya held on to Kerbau\u2019s leg! \u201CIs that fair?\u201D they asked Kancil. \u201CI do not understand,\u201D said Kancil. \u201CShow me how it was before.\u201D So Kerbau put Buaya back under the tree. \u201CNow I understand,\u201D said Kancil. \u201CKerbau, let us go home!\u201D Always repay kindness with kindness.', 'Kancil and the cucumbers', 'Every night Kancil crept into the farm to eat cucumbers. So Pak Tani made a scarecrow and covered it with sticky sap. \u201CGood evening!\u201D said Kancil, but it did not answer. He gave it a push, and his foot stuck fast! In the morning Pak Tani found him. \u201CSorry, Pak Tani,\u201D said Kancil. \u201CI should have asked first.\u201D Pak Tani laughed, set him free and gave him one cucumber.', 'Tenuk (tapir)', 'The tenuk is black in front and behind and white in the middle. In the dark it looks like a big stone, so tigers do not notice it. It is shy and walks at night, picking leaves with its bendy nose. Its babies have spots and stripes, like a little watermelon!', 'Look on the forest floor of the Hutan at night.', 'Bunga pakma', 'The bunga pakma, or Rafflesia, is the biggest flower in the world. Some grow as wide as a car tyre! It has no leaves and no stem. It smells like bad meat, and flies love that. It takes many months to open and lasts only about a week, so never pick or step on one.', 'Look among the trees of the Hutan by day.', 'A pair of enggang', 'You often hear enggang before you see them: their big wings go whoosh, whoosh. A pair stays together for years. The mother sits on her egg inside a hollow tree, and the father brings her fruit. They drop seeds as they fly, and new trees grow. They are the farmers of the forest.', 'Look up in the Hutan by day.', 'Ploughing with a kerbau', 'Before there were tractors, a farmer and a kerbau worked the sawah together. The kerbau pulled the wooden plough, and the farmer walked behind and held it down. It turned the mud over and made it soft for planting. After work, the kerbau had a bath in the river.', 'Look beside the fields of the Sawah by day.', 'Burung hantu jelapang', 'This owl has a white face shaped like a heart. Its soft feathers make no sound when it flies. One family of owls can catch hundreds of rats in a year. Rats eat the padi, so farmers put up nest boxes and welcome the owls. They are the farmer\u2019s friend.', 'Look for a box on a post in the Sawah at night.', 'The gasing champion', 'A big gasing can weigh as much as five bags of sugar! The champion winds a long rope round it, throws it hard, then lifts it gently onto a small stand. A good gasing can spin for more than an hour. The winner is the one still spinning when all the others have stopped.', 'Look for a clapping crowd in the Kampung by day.', 'Musang on the roof', 'Did something run across the roof last night? It may be a musang. It sleeps by day and comes out at night to eat fruit and catch rats. Its long tail helps it balance. Some musang smell like pandan leaves! If you see one, just say goodnight and let it pass.', 'Look at the rooftops of the Kampung at night.', 'The beca berhias', 'A beca has three wheels, and the rider pedals it like a bicycle. Before there were many cars, people rode a beca to the market. Now some riders cover theirs with paper flowers and coloured lights and play music, and visitors love to ride along. At dusk you can hear one coming before you see it.', 'Listen for a tune on the roads of the Pekan at dusk or at night.', 'The old steam train', 'Long ago, trains ran on steam. A fire boiled water inside the round boiler, and the steam pushed the big wheels round. The driver blew the whistle to say: we are coming! Trains like this carried rubber, tin and people from town to town. Always stop, look and listen before you cross.', 'Wait by the railway in the Pekan by day.', 'A sleeping ular sawa', 'The ular sawa, or python, is one of the longest snakes in the world. It has no venom. After a big meal it may sleep for many days. It eats rats, and that helps farmers. If you see a snake, do not touch it. Step back, walk around it slowly, and tell a grown-up.', 'Watch where you step in the Kebun getah by day.', 'The porcupine family', 'A landak has thousands of sharp quills. They are really very stiff hairs! It cannot shoot them. When it is afraid, it shakes them so that they rattle, to say: please keep away. Babies are born with soft quills that harden after a few days. They walk behind their mother at night to look for roots and fallen fruit.', 'Listen for a rattle in the Kebun getah at night.', 'The otter family', 'Memerang live by the river in big, noisy families. They squeak to one another all day long. Their thick fur keeps the water out, and one good shake makes them almost dry. They hunt fish together and like to play. Where there are otters, the river is clean.', 'Watch the river bank in the Kuala at dawn or at dusk.', 'Dolphins at the Kuala', 'A lumba-lumba lives in the sea, but it is not a fish. It breathes air, just like you, so it has to come up to the top. Dolphins near the river mouth are grey when they are young and turn pink as they grow up. They talk with clicks and whistles. Keep plastic out of the water, so they stay safe.', 'Watch the wide water of the Kuala by day.', 'Landmarks %1$d/%2$d', 'Not reached yet', 'It stands where the %1$s ends.', 'By day', 'At night', 'Sun stamp: you came by day!', 'Moon stamp: you came at night!', 'The wooden gate says \u201CSelamat Datang\u201D: welcome! The forest ends here and the open country begins. People say salam and wave as they come in.', 'The hall that belongs to everyone. People meet here, cook here for a kenduri, and shelter here when the river floods.', 'Every morning the flag goes up and the children sing. Then come lessons, and running about at rehat!', 'The market that comes at night. Stalls sell satay, apam balik and cold drinks, all lit up with bright lamps.', 'Sheets of rubber hang inside in warm smoke for a few days, until they are dry and golden brown.', 'The boats come home here. The fishermen lift out baskets of fish and prawns, and the seabirds wait for a share.', 'Its lamp turns all night and tells the boats where the shore is, so that everyone gets home safely.', '%1$d new tales in your book', 'A new tale for your book!', 'You met Sang Buaya, the crocodile!', 'You met Sang Gajah, the elephant!', 'You met Sang Harimau, the tiger!', 'You met Sang Kerbau, the buffalo!', 'A gift for you:', 'Press OK to go on', 'Tap to go on', 'You found a tenuk!', 'You found a bunga pakma!', 'You found a pair of enggang!', 'You found a kerbau ploughing the sawah!', 'You found a burung hantu!', 'You found the gasing champion!', 'You found a musang on the roof!', 'You found the beca berhias!', 'You found the old steam train!', 'You found a sleeping ular sawa!', 'You found a porcupine family!', 'You found an otter family!', 'You found two dolphins!', 'You found a penyu laying her eggs!', 'You found baby penyu!', 'You found kelip-kelip!', 'You found ripe padi!', 'You found a titi balak!', 'You found a rombongan kenduri!', "Today's missions", 'All done! New ones tomorrow.', '%1$d/%2$d', 'Hop %1$d steps forward', 'Hop %1$d steps forward at night', 'Cross %1$d lanes of road', 'Ride %1$d logs, boats or crocodiles', 'Collect %1$d fruit', 'Collect %1$d bananas', 'Collect %1$d manggis', 'Shake fruit from %1$d trees', 'Reach %1$d landmark', 'Reach %1$d landmarks', 'Mission done: %1$s', "Today's missions: %1$d/%2$d", 'Mini games', 'Count the crocodiles', 'Easy: 1 to 10', 'Medium: twos, fives, backwards', 'Hard: the missing number', 'Your first win today gives fruit.', "You have today's fruit. Play on for fun!", 'Score %1$d in one run to open this game.', 'Left or right to choose, up to hop', 'Tap the crocodile with the right number', 'Not that one. Try again!', 'You made it across!', 'Next level', 'Mini game stars: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Find the fruit', 'Easy: 3 shells, slow', 'Medium: 3 shells, faster', 'Hard: 4 shells', 'Watch the shell with the fruit!', 'Where is the fruit? Left or right, then OK', 'Tap the shell with the fruit', 'You found it!', 'It was here. Watch once more!', 'You found them all!', 'Falling durian', 'Easy: a few durian', 'Medium: more, and faster', 'Hard: durian everywhere', 'Hop out of the shadows!', 'Pick up the durian on the ground!', 'Ouch! Watch for the shadow!', 'Try once more!', 'You made it!', '%1$d s', 'Points: %1$d', 'Moon kite', 'Easy: a gentle breeze', 'Medium: more birds', 'Hard: a strong wind', 'Up or down to steer the kite!', 'Catch the stars!', 'Ouch! Watch for birds and trees!', 'Try once more!', 'What a flight!', '\u2605 %1$d', 'Congkak', 'Easy: a short board', 'Medium: a long board', 'Hard: a clever player', '2 players: take turns', '%1$s: left or right, then OK', '%1$s: tap a house on your side', '%1$s is thinking\u2026', 'One seed in each house', '%1$s goes again!', 'Tembak! %1$s wins %2$d seeds!', '%1$s has more seeds. Try once more!', '%1$s wins!', 'A draw: the same number of seeds!', 'Well played!', '%1$s %2$d \u2022 %3$s %4$d', 'Cucumber patch', 'Easy: a slow look round', 'Medium: quicker, with tricks', 'Hard: a sharp-eyed farmer', 'Pick the cucumbers while Pak Tani hoes!', 'Stop! Keep still!', 'Pak Tani saw you move!', 'Try once more!', 'You picked them all!', 'Matching kuih', 'Easy: 3 pairs', 'Medium: 6 pairs', 'Hard: 10 pairs', 'Look and remember!', 'Press OK to turn a card', 'Tap a card to turn it', '%1$s: turn a card', '%1$s! Find the other one', '%1$s! A pair!', '%1$s! %2$s goes again!', 'Not the same. Remember them!', 'A draw: the same number of pairs!', 'You found them all!', 'Pairs %1$d/%2$d', 'Karipap', 'Onde-onde', 'Kuih lapis', 'Seri muka', 'Kuih kosui', 'Apam', 'Kuih keria', 'Pulut inti', 'Bahulu', 'Kuih angku', 'Race with Sang Siput', 'Easy: a short race', 'Medium: more to jump over', 'Hard: fast snails', 'Press OK to jump!', 'Tap to jump!', '2 players: race each other', '\u25C0 %1$s \u2022 %2$s \u25B6', 'Tap your own half to jump!', 'The snails won! Try again!', 'You beat the snails!', 'A draw: both got there together!', 'Knocks: %1$s %2$d \u2022 %3$s %4$d', 'Siput!', "I'm here!", 'Uh-oh!', 'The King\u2019s gong', 'Easy: sleepy wasps', 'Medium: more trees', 'Hard: angry wasps', 'Run to the river before he strikes!', 'The wasps are coming! Into the river!', 'Stung! Keep running!', 'Try once more!', 'Safe in the river!', 'River: %1$d', 'May I strike it?', 'Wait until I am far away!', 'Far enough yet?', 'BONG!', 'Wasps! Help!', 'Ouch!', 'What a fine gong!', 'en', 'My kampung', '\u2713 Built', 'Collect these to build:', 'Build this: %1$s?', 'Build', '%1$s: ready!', 'Your kampung is complete!', 'Fruit trees', 'Pangkin', 'Garden', 'Well', 'Oil lamps', 'Wakaf', 'House', 'Shop'];
+    ENGLISH = ['Kancil Masuk Kampung', 'Kancil', 'Masuk Kampung', 'Play', 'Animal friends', 'Fruit shop', 'Settings', 'Exit', '%1$s mode', 'Best %1$d', 'Kids', 'Challenge', 'SCORE', '%1$d', '+%1$d', 'Kampung Gate', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'You reached the %1$s!', 'Hutan', 'The rainforest', 'Sawah & Kebun', 'Rice fields and orchards', 'Kampung', 'The village', 'Pekan', 'The town', 'Kebun Getah', 'The rubber estate', 'Bump the rubber trees to collect latex', '%1$d cups of latex: +%2$d fruit!', 'Kuala', 'The river mouth', 'Pantai', 'The beach', 'Landmarks %1$d/%2$d \xB7 Best run %3$d', 'Reached: %1$s', 'Press a direction or OK to start', 'Paused', 'Resume', 'Restart', 'Home', 'Bumped by traffic!', 'Splash! Into the river.', 'Splash! Cross on the planks.', 'Drifted away down the river!', 'The rain cloud caught up!', 'Snap! Sang Buaya was hungry.', 'Grr! Sang Harimau caught you.', 'Moo! The kerbau herd bumped you.', 'Oops! A jogger ran into you.', 'Splash! Off the batas and into the muddy sawah.', 'Kring kring! Too late, the bicycle got you.', 'The beca rolled right into you. Listen for its tune!', 'Score %1$d', 'Best score %1$d', 'New best score!', 'Fruit collected:', 'No fruit this time', 'Play again', 'Home', 'Animal friends', 'Fruit shop', 'Collect these first:', 'I want one:', 'You have %1$d', 'Pay with:', 'Pick a fruit to buy, then press down to pay', 'Need %1$d more', 'Worth more', 'Apple', 'Banana', 'Manggis', 'Dragon fruit', 'Durian', 'Chosen', 'Choose', 'Collect these to unlock:', 'Unlock %1$s?', 'This uses', 'Unlock', 'Not now', '%1$s has joined you!', 'Kancil', 'Cat', 'Duck', 'Turtle', 'Orang-utan', 'Buffalo', 'Hornbill', 'Goat', 'Deer', 'Malayan tiger', 'Settings', 'Game mode: %1$s', 'Language: %1$s', 'Graphics: %1$s', 'Done', 'Sound: %1$s', 'Screen time: %1$s', 'Music and effects', 'Effects only', 'Off', 'Controls: %1$s', 'Swipe', 'Arrow buttons, right', 'Arrow buttons, left', 'Music: %1$s', 'Kompang', 'Peaceful kampung', 'Rainforest', '%1$s \u2022 %2$s left', 'Time is up!', 'Choose the correct answer to keep playing.', '%1$d + %2$d = ?', 'Not quite. Try this one!', 'Well done!', 'How much more time?', '%1$d minutes', '1 hour', 'Same as TV', 'Bahasa Melayu', 'English', 'Smooth (720p)', 'Sharp (1080p)', 'Pixel', 'Check for updates (version %1$s)', 'A new version is here!', 'Version %1$s is ready. Your progress is kept. Update now?', 'Update now', 'Later', 'Your progress is kept. Open it now?', 'Open it', 'Game updates', 'Installed: version %1$s', 'Checking for a new version\u2026', 'No version has been published yet.', 'You have the newest version.', 'Version %1$s is ready to download.', 'Download and install', 'Downloading and checking the update\u2026', 'The update is downloaded and checked.', 'Install update', 'Allow installs from this game on the screen that opened, then come back here.', "This TV can't open the install permission screen.", 'This TV has no app installer.', "Couldn't update: %1$s", 'Try again', 'Other game: %1$s', 'This game is installed.', 'Open game', 'Downloading and checking the game\u2026', 'The game is downloaded and checked.', 'Install game', "Couldn't download: %1$s", 'Back', 'Your progress moved over from the old Kancil. You can uninstall the old one now.', 'Book %1$d/%2$d', 'Book of discoveries', 'Discoveries %1$d/%2$d', 'Tales of Sang Kancil %1$d/%2$d', '? ? ?', 'Not found yet', 'A tale still to come', 'Done', 'New in your book: %1$s', 'New tale in your book: %1$s', 'Score %1$d in one run to open this tale.', 'Reach %1$d different landmarks to open this tale.', 'Make %1$d discoveries to open this tale.', 'Penyu laying eggs', 'On a quiet night the penyu comes back to the beach. She digs a deep hollow with her back flippers, lays about a hundred round white eggs, covers them with sand and goes home to the sea. Keep still, keep the lights off, and leave the eggs where they are, so the babies can hatch.', 'Walk softly on the beach at night.', 'Baby penyu', 'After about two months under the sand, the eggs hatch and the babies climb out together. They hurry towards the brightest place they can see: the sky over the sea. Let them walk by themselves. Those that grow up may come back to a beach near here to lay their own eggs.', 'First find a penyu laying eggs. Then be on the beach at dawn.', 'Kelip-kelip', 'Kelip-kelip are tiny beetles with a lamp in their tails. The light is cool, not hot like a fire. They blink to find one another in the dark. They like clean rivers and riverside trees, so where kelip-kelip shine, the river is being looked after.', 'Look among the trees of the Hutan or the Kuala at night.', 'Ripe padi', 'Young padi is green and stands up straight. After about four months it turns gold, and the heavy grains make it bow its head. Old people say: be like the padi, the fuller it is, the lower it bows. It means that the more you know, the more humble you should be.', 'Push through the tall golden padi in the Sawah.', 'Titi balak', 'When a big tree falls across a stream, it makes a bridge that nobody had to build. In the kampung a small bridge like this is called a titi. Walk slowly, one step at a time, and do not run: a wet trunk is slippery!', 'Cross a stream in the Hutan on a fallen tree.', 'Rombongan kenduri', 'There is a wedding today! The bunga manggar go first, bright paper flowers on tall poles. The kompang players beat their drums so that everyone knows the bridal couple are coming. Guests carry gifts on trays. The whole kampung helps to cook, and everyone is welcome to eat.', 'Listen for the kompang in the Kampung by day.', 'Kancil counts the crocodiles', 'Kancil wanted the sweet fruit across the river, but the river was full of crocodiles. \u201CSang Buaya!\u201D he called. \u201CThe King is giving a feast. Line up, so I can count you!\u201D The crocodiles lined up from bank to bank. Hop! One. Hop! Two. Hop! Three. Kancil hopped all the way over. \u201CThank you for the bridge!\u201D he laughed, and ran off to eat.', 'Kancil in the pit', 'Kancil fell into a deep pit and could not climb out. Then Sang Gajah came by. \u201CQuick, jump in!\u201D cried Kancil. \u201CThe sky is about to fall. It is safe down here!\u201D Sang Gajah was frightened and climbed in too. Hop! Kancil jumped onto his broad back and out of the pit. He called the other elephants, and together they pulled their friend out.', 'The King\u2019s gong', 'Sang Harimau was hungry and caught Kancil under a tree. \u201CI cannot come with you,\u201D said Kancil. \u201CI am guarding the King\u2019s gong.\u201D He pointed up at a big round wasps\u2019 nest. \u201CMay I strike it?\u201D asked Sang Harimau. \u201CWait until I am far away,\u201D said Kancil, and off he ran. Bong! Out came the wasps, and Sang Harimau ran all the way to the river.', 'The race with Sang Siput', 'Kancil boasted that nobody could beat him. \u201CRace me along the river,\u201D said Sang Siput, the little snail. Kancil ran and called, \u201CSiput, where are you?\u201D \u201CHere, in front!\u201D said a voice from the water. He ran faster and faster, but a snail always answered from ahead. All of Siput\u2019s family were waiting along the bank! Kancil was tired out, and never boasted about running again.', 'Kerbau\u2019s kindness', 'A tree had fallen on Sang Buaya. Kind Sang Kerbau lifted it off and carried him to the river. But then Buaya held on to Kerbau\u2019s leg! \u201CIs that fair?\u201D they asked Kancil. \u201CI do not understand,\u201D said Kancil. \u201CShow me how it was before.\u201D So Kerbau put Buaya back under the tree. \u201CNow I understand,\u201D said Kancil. \u201CKerbau, let us go home!\u201D Always repay kindness with kindness.', 'Kancil and the cucumbers', 'Every night Kancil crept into the farm to eat cucumbers. So Pak Tani made a scarecrow and covered it with sticky sap. \u201CGood evening!\u201D said Kancil, but it did not answer. He gave it a push, and his foot stuck fast! In the morning Pak Tani found him. \u201CSorry, Pak Tani,\u201D said Kancil. \u201CI should have asked first.\u201D Pak Tani laughed, set him free and gave him one cucumber.', 'Tenuk (tapir)', 'The tenuk is black in front and behind and white in the middle. In the dark it looks like a big stone, so tigers do not notice it. It is shy and walks at night, picking leaves with its bendy nose. Its babies have spots and stripes, like a little watermelon!', 'Look on the forest floor of the Hutan at night.', 'Bunga pakma', 'The bunga pakma, or Rafflesia, is the biggest flower in the world. Some grow as wide as a car tyre! It has no leaves and no stem. It smells like bad meat, and flies love that. It takes many months to open and lasts only about a week, so never pick or step on one.', 'Look among the trees of the Hutan by day.', 'A pair of enggang', 'You often hear enggang before you see them: their big wings go whoosh, whoosh. A pair stays together for years. The mother sits on her egg inside a hollow tree, and the father brings her fruit. They drop seeds as they fly, and new trees grow. They are the farmers of the forest.', 'Look up in the Hutan by day.', 'Ploughing with a kerbau', 'Before there were tractors, a farmer and a kerbau worked the sawah together. The kerbau pulled the wooden plough, and the farmer walked behind and held it down. It turned the mud over and made it soft for planting. After work, the kerbau had a bath in the river.', 'Look beside the fields of the Sawah by day.', 'Burung hantu jelapang', 'This owl has a white face shaped like a heart. Its soft feathers make no sound when it flies. One family of owls can catch hundreds of rats in a year. Rats eat the padi, so farmers put up nest boxes and welcome the owls. They are the farmer\u2019s friend.', 'Look for a box on a post in the Sawah at night.', 'The gasing champion', 'A big gasing can weigh as much as five bags of sugar! The champion winds a long rope round it, throws it hard, then lifts it gently onto a small stand. A good gasing can spin for more than an hour. The winner is the one still spinning when all the others have stopped.', 'Look for a clapping crowd in the Kampung by day.', 'Musang on the roof', 'Did something run across the roof last night? It may be a musang. It sleeps by day and comes out at night to eat fruit and catch rats. Its long tail helps it balance. Some musang smell like pandan leaves! If you see one, just say goodnight and let it pass.', 'Look at the rooftops of the Kampung at night.', 'The beca berhias', 'A beca has three wheels, and the rider pedals it like a bicycle. Before there were many cars, people rode a beca to the market. Now some riders cover theirs with paper flowers and coloured lights and play music, and visitors love to ride along. At dusk you can hear one coming before you see it.', 'Listen for a tune on the roads of the Pekan at dusk or at night.', 'The old steam train', 'Long ago, trains ran on steam. A fire boiled water inside the round boiler, and the steam pushed the big wheels round. The driver blew the whistle to say: we are coming! Trains like this carried rubber, tin and people from town to town. Always stop, look and listen before you cross.', 'Wait by the railway in the Pekan by day.', 'A sleeping ular sawa', 'The ular sawa, or python, is one of the longest snakes in the world. It has no venom. After a big meal it may sleep for many days. It eats rats, and that helps farmers. If you see a snake, do not touch it. Step back, walk around it slowly, and tell a grown-up.', 'Watch where you step in the Kebun getah by day.', 'The porcupine family', 'A landak has thousands of sharp quills. They are really very stiff hairs! It cannot shoot them. When it is afraid, it shakes them so that they rattle, to say: please keep away. Babies are born with soft quills that harden after a few days. They walk behind their mother at night to look for roots and fallen fruit.', 'Listen for a rattle in the Kebun getah at night.', 'The otter family', 'Memerang live by the river in big, noisy families. They squeak to one another all day long. Their thick fur keeps the water out, and one good shake makes them almost dry. They hunt fish together and like to play. Where there are otters, the river is clean.', 'Watch the river bank in the Kuala at dawn or at dusk.', 'Dolphins at the Kuala', 'A lumba-lumba lives in the sea, but it is not a fish. It breathes air, just like you, so it has to come up to the top. Dolphins near the river mouth are grey when they are young and turn pink as they grow up. They talk with clicks and whistles. Keep plastic out of the water, so they stay safe.', 'Watch the wide water of the Kuala by day.', 'Landmarks %1$d/%2$d', 'Not reached yet', 'It stands where the %1$s ends.', 'By day', 'At night', 'Sun stamp: you came by day!', 'Moon stamp: you came at night!', 'The wooden gate says \u201CSelamat Datang\u201D: welcome! The forest ends here and the open country begins. People say salam and wave as they come in.', 'The hall that belongs to everyone. People meet here, cook here for a kenduri, and shelter here when the river floods.', 'Every morning the flag goes up and the children sing. Then come lessons, and running about at rehat!', 'The market that comes at night. Stalls sell satay, apam balik and cold drinks, all lit up with bright lamps.', 'Sheets of rubber hang inside in warm smoke for a few days, until they are dry and golden brown.', 'The boats come home here. The fishermen lift out baskets of fish and prawns, and the seabirds wait for a share.', 'Its lamp turns all night and tells the boats where the shore is, so that everyone gets home safely.', '%1$d new tales in your book', 'A new tale for your book!', 'You met Sang Buaya, the crocodile!', 'You met Sang Gajah, the elephant!', 'You met Sang Harimau, the tiger!', 'You met Sang Kerbau, the buffalo!', 'A gift for you:', 'Press OK to go on', 'Tap to go on', 'You found a tenuk!', 'You found a bunga pakma!', 'You found a pair of enggang!', 'You found a kerbau ploughing the sawah!', 'You found a burung hantu!', 'You found the gasing champion!', 'You found a musang on the roof!', 'You found the beca berhias!', 'You found the old steam train!', 'You found a sleeping ular sawa!', 'You found a porcupine family!', 'You found an otter family!', 'You found two dolphins!', 'You found a penyu laying her eggs!', 'You found baby penyu!', 'You found kelip-kelip!', 'You found ripe padi!', 'You found a titi balak!', 'You found a rombongan kenduri!', "Today's missions", 'All done! New ones tomorrow.', '%1$d/%2$d', 'Hop %1$d steps forward', 'Hop %1$d steps forward at night', 'Cross %1$d lanes of road', 'Ride %1$d logs, boats or crocodiles', 'Collect %1$d fruit', 'Collect %1$d bananas', 'Collect %1$d manggis', 'Shake fruit from %1$d trees', 'Reach %1$d landmark', 'Reach %1$d landmarks', 'Mission done: %1$s', "Today's missions: %1$d/%2$d", 'Mini games', 'Count the crocodiles', 'Easy: 1 to 10', 'Medium: twos, fives, backwards', 'Hard: the missing number', 'Your first win today gives fruit.', "You have today's fruit. Play on for fun!", 'Score %1$d in one run to open this game.', 'Left or right to choose, up to hop', 'Tap the crocodile with the right number', 'Not that one. Try again!', 'You made it across!', 'Next level', 'Mini game stars: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Find the fruit', 'Easy: 3 shells, slow', 'Medium: 3 shells, faster', 'Hard: 4 shells', 'Watch the shell with the fruit!', 'Where is the fruit? Left or right, then OK', 'Tap the shell with the fruit', 'You found it!', 'It was here. Watch once more!', 'You found them all!', 'Falling durian', 'Easy: a few durian', 'Medium: more, and faster', 'Hard: durian everywhere', 'Hop out of the shadows!', 'Pick up the durian on the ground!', 'Ouch! Watch for the shadow!', 'Try once more!', 'You made it!', '%1$d s', 'Points: %1$d', 'Moon kite', 'Easy: a gentle breeze', 'Medium: more birds', 'Hard: a strong wind', 'Up or down to steer the kite!', 'Catch the stars!', 'Ouch! Watch for birds and trees!', 'Try once more!', 'What a flight!', '\u2605 %1$d', 'Congkak', 'Easy: a short board', 'Medium: a long board', 'Hard: a clever player', '2 players: take turns', '%1$s: left or right, then OK', '%1$s: tap a house on your side', '%1$s is thinking\u2026', 'One seed in each house', '%1$s goes again!', 'Tembak! %1$s wins %2$d seeds!', '%1$s has more seeds. Try once more!', '%1$s wins!', 'A draw: the same number of seeds!', 'Well played!', '%1$s %2$d \u2022 %3$s %4$d', 'Cucumber patch', 'Easy: a slow look round', 'Medium: quicker, with tricks', 'Hard: a sharp-eyed farmer', 'Pick the cucumbers while Pak Tani hoes!', 'Stop! Keep still!', 'Pak Tani saw you move!', 'Try once more!', 'You picked them all!', 'Matching kuih', 'Easy: 3 pairs', 'Medium: 6 pairs', 'Hard: 10 pairs', 'Look and remember!', 'Press OK to turn a card', 'Tap a card to turn it', '%1$s: turn a card', '%1$s! Find the other one', '%1$s! A pair!', '%1$s! %2$s goes again!', 'Not the same. Remember them!', 'A draw: the same number of pairs!', 'You found them all!', 'Pairs %1$d/%2$d', 'Karipap', 'Onde-onde', 'Kuih lapis', 'Seri muka', 'Kuih kosui', 'Apam', 'Kuih keria', 'Pulut inti', 'Bahulu', 'Kuih angku', 'Race with Sang Siput', 'Easy: a short race', 'Medium: more to jump over', 'Hard: fast snails', 'Press OK to jump!', 'Tap to jump!', '2 players: race each other', '\u25C0 %1$s \u2022 %2$s \u25B6', 'Tap your own half to jump!', 'The snails won! Try again!', 'You beat the snails!', 'A draw: both got there together!', 'Knocks: %1$s %2$d \u2022 %3$s %4$d', 'Siput!', "I'm here!", 'Uh-oh!', 'The King\u2019s gong', 'Easy: sleepy wasps', 'Medium: more trees', 'Hard: angry wasps', 'Run to the river before he strikes!', 'The wasps are coming! Into the river!', 'Stung! Keep running!', 'Try once more!', 'Safe in the river!', 'River: %1$d', 'May I strike it?', 'Wait until I am far away!', 'Far enough yet?', 'BONG!', 'Wasps! Help!', 'Ouch!', 'What a fine gong!', 'en', 'My kampung', '\u2713 Built', 'Collect these to build:', 'Build this: %1$s?', 'Build', '%1$s: ready!', 'Your kampung is complete!', 'Fruit trees', 'Pangkin', 'Garden', 'Well', 'Oil lamps', 'Wakaf', 'House', 'Shop'];
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    MALAY = [null, null, null, 'Main', 'Kawan haiwan', 'Kedai buah', 'Tetapan', 'Keluar', 'Mod %1$s', 'Terbaik %1$d', 'Kanak-kanak', 'Cabaran', 'SKOR', '%1$d', null, 'Gerbang Kampung', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'Sampai di %1$s!', 'Hutan', 'Rimba tebal', 'Sawah & Kebun', 'Bendang dan dusun', 'Kampung', 'Halaman kita', 'Pekan', 'Bandar kecil', 'Kebun Getah', 'Ladang pokok getah', 'Langgar pokok getah untuk kutip susu getah', '%1$d cawan susu getah: +%2$d buah!', 'Kuala', 'Muara sungai', 'Pantai', 'Tepi laut', 'Mercu tanda %1$d/%2$d \xB7 Terbaik %3$d', 'Sampai: %1$s', 'Tekan arah atau OK untuk mula', 'Rehat sekejap', 'Sambung', 'Mula semula', 'Menu utama', 'Dilanggar kenderaan!', 'Plup! Jatuh ke sungai.', 'Plup! Lalu atas papan titian.', 'Hanyut dibawa arus!', 'Awan hujan dah sampai!', 'Ngap! Sang Buaya lapar.', 'Ngaum! Sang Harimau menerkam.', 'Moo! Dirempuh kawanan kerbau.', 'Alamak! Dilanggar orang berjoging.', 'Plup! Terjatuh dari batas ke dalam sawah.', 'Kring kring! Dilanggar basikal.', 'Dilanggar beca berhias. Dengar lagunya!', 'Skor %1$d', 'Skor terbaik %1$d', 'Skor terbaik baharu!', 'Buah dikutip:', 'Tiada buah kali ini', 'Main lagi', 'Menu utama', 'Kawan haiwan', 'Kedai buah', 'Kumpul ini dahulu:', 'Saya mahu satu:', 'Anda ada %1$d', 'Bayar dengan:', 'Pilih buah untuk dibeli, kemudian tekan bawah untuk bayar', 'Perlu %1$d lagi', 'Lebih mahal', 'Epal', 'Pisang', 'Manggis', 'Buah naga', 'Durian', 'Dipilih', 'Pilih', 'Kumpul ini untuk membuka:', 'Buka %1$s?', 'Ini menggunakan', 'Buka', 'Tidak sekarang', '%1$s sudah menyertai anda!', 'Kancil', 'Kucing', 'Itik', 'Penyu', 'Orang utan', 'Kerbau', 'Enggang', 'Kambing', 'Rusa', 'Harimau Malaya', 'Tetapan', 'Mod permainan: %1$s', 'Bahasa: %1$s', 'Grafik: %1$s', 'Selesai', 'Bunyi: %1$s', 'Masa skrin: %1$s', 'Muzik dan kesan bunyi', 'Kesan bunyi sahaja', 'Tutup', 'Kawalan: %1$s', 'Leret', 'Anak panah, kanan', 'Anak panah, kiri', 'Muzik: %1$s', 'Kompang', 'Kampung damai', 'Hutan hujan', '%1$s \u2022 Baki %2$s', 'Masa sudah tamat!', 'Pilih jawapan yang betul untuk terus bermain.', '%1$d + %2$d = ?', 'Belum tepat. Cuba yang ini!', 'Bagus!', 'Berapa lama lagi?', '%1$d minit', '1 jam', 'Ikut TV', null, null, 'Lancar (720p)', 'Tajam (1080p)', 'Piksel', 'Semak kemas kini (versi %1$s)', 'Kemas kini permainan', 'Dipasang: versi %1$s', 'Menyemak versi baharu\u2026', 'Belum ada versi yang diterbitkan.', 'Anda sudah ada versi terbaharu.', 'Versi %1$s sedia untuk dimuat turun.', 'Muat turun dan pasang', 'Memuat turun dan menyemak kemas kini\u2026', 'Kemas kini sudah dimuat turun dan disemak.', 'Pasang kemas kini', 'Benarkan pemasangan daripada permainan ini di skrin yang dibuka, kemudian kembali ke sini.', 'TV ini tidak dapat membuka skrin kebenaran pemasangan.', 'TV ini tiada pemasang aplikasi.', 'Tidak dapat mengemas kini: %1$s', 'Cuba lagi', 'Main juga: %1$s', 'Permainan ini sudah dipasang.', 'Buka permainan', 'Memuat turun dan menyemak permainan\u2026', 'Permainan sudah dimuat turun dan disemak.', 'Pasang permainan', 'Tidak dapat memuat turun: %1$s', 'Kembali', 'Kemajuan anda sudah dipindahkan dari Kancil lama. Anda boleh nyahpasang yang lama sekarang.', 'Buku %1$d/%2$d', 'Buku Penemuan', 'Penemuan %1$d/%2$d', 'Cerita Sang Kancil %1$d/%2$d', '? ? ?', 'Belum ditemui', 'Cerita akan datang', 'Selesai', 'Baharu dalam buku: %1$s', 'Cerita baharu dalam buku: %1$s', 'Dapatkan skor %1$d dalam satu larian untuk membuka cerita ini.', 'Sampai di %1$d mercu tanda berlainan untuk membuka cerita ini.', 'Buat %1$d penemuan untuk membuka cerita ini.', 'Penyu bertelur', 'Pada malam yang sunyi, penyu kembali ke pantai. Ia mengorek lubang dengan sirip belakangnya, mengeluarkan kira-kira seratus biji telur, menimbusnya dengan pasir, lalu pulang ke laut. Jangan bising, jangan pasang lampu, dan biarkan telurnya di situ supaya anak-anaknya dapat menetas.', 'Berjalan perlahan di pantai pada waktu malam.', 'Anak penyu', 'Selepas kira-kira dua bulan di dalam pasir, telur menetas dan anak-anak penyu memanjat keluar bersama-sama. Mereka bergegas ke tempat yang paling terang: langit di atas laut. Biarkan mereka berjalan sendiri. Apabila besar nanti, mungkin mereka kembali bertelur di pantai berdekatan.', 'Cari penyu bertelur dahulu. Kemudian, pergi ke pantai pada waktu subuh.', 'Kelip-kelip', 'Kelip-kelip ialah kumbang kecil yang ada lampu di hujung badannya. Cahayanya sejuk, tidak panas seperti api. Mereka berkelip untuk mencari satu sama lain dalam gelap. Mereka suka sungai yang bersih dan pokok di tebingnya. Jika ada kelip-kelip, tandanya sungai itu dijaga.', 'Lihat di celah pokok di Hutan atau Kuala pada waktu malam.', 'Padi masak', 'Padi muda berwarna hijau dan tegak. Selepas kira-kira empat bulan, padi menjadi kuning keemasan dan tunduk kerana bijinya berat. Kata orang tua: ikut resmi padi, makin berisi makin tunduk. Maksudnya, makin banyak ilmu kita, makin rendah diri kita.', 'Redah padi yang tinggi dan keemasan di Sawah.', 'Titi balak', 'Apabila pokok besar tumbang merentasi anak sungai, jadilah jambatan yang tidak perlu dibina. Di kampung, jambatan kecil seperti ini dipanggil titi. Berjalan perlahan-lahan, selangkah demi selangkah, dan jangan berlari: batang yang basah itu licin!', 'Seberangi anak sungai di Hutan melalui pokok tumbang.', 'Rombongan kenduri', 'Hari ini ada kenduri kahwin! Bunga manggar berjalan di hadapan, bunga kertas berwarna-warni di atas galah. Kompang dipalu supaya semua orang tahu pengantin sudah tiba. Tetamu membawa hantaran di atas dulang. Satu kampung bergotong-royong memasak, dan semua dijemput makan.', 'Dengar bunyi kompang di Kampung pada waktu siang.', 'Kancil menghitung buaya', 'Kancil teringin buah yang ranum di seberang sungai, tetapi sungai itu penuh dengan buaya. \u201CSang Buaya!\u201D serunya. \u201CRaja mahu mengadakan jamuan. Berbarislah, biar aku hitung!\u201D Buaya pun berbaris dari tebing ke tebing. Lompat! Satu. Lompat! Dua. Lompat! Tiga. Kancil melompat hingga ke seberang. \u201CTerima kasih atas jambatan ini!\u201D katanya sambil ketawa, lalu pergi makan.', 'Kancil jatuh ke dalam lubang', 'Kancil terjatuh ke dalam lubang yang dalam dan tidak dapat naik. Kemudian Sang Gajah lalu di situ. \u201CCepat, masuk!\u201D jerit Kancil. \u201CLangit hendak runtuh. Di bawah ini selamat!\u201D Sang Gajah takut lalu turun juga. Lompat! Kancil naik ke belakang Gajah yang lebar dan terus keluar. Dia memanggil gajah-gajah lain, dan bersama-sama mereka menarik kawan mereka keluar.', 'Gong Raja', 'Sang Harimau yang lapar terserempak dengan Kancil di bawah pokok. \u201CAku tidak boleh pergi,\u201D kata Kancil. \u201CAku sedang menjaga gong Raja.\u201D Dia menunjuk ke arah sarang tebuan yang besar dan bulat. \u201CBoleh aku palu?\u201D tanya Sang Harimau. \u201CTunggu sampai aku jauh,\u201D kata Kancil lalu berlari. Bong! Keluarlah tebuan, dan Sang Harimau lari sampai ke sungai.', 'Lumba lari dengan Sang Siput', 'Kancil bercakap besar bahawa tiada siapa dapat mengalahkannya. \u201CMari berlumba di tepi sungai,\u201D kata Sang Siput yang kecil. Kancil berlari sambil memanggil, \u201CSiput, di mana kamu?\u201D \u201CDi sini, di hadapan!\u201D sahut satu suara dari air. Makin laju dia berlari, siput tetap menyahut dari hadapan. Rupa-rupanya keluarga Siput menunggu di sepanjang tebing! Kancil kepenatan dan tidak lagi bercakap besar.', 'Budi Sang Kerbau', 'Sang Buaya dihempap pokok tumbang. Sang Kerbau yang baik hati mengangkat pokok itu dan membawanya ke sungai. Tetapi Buaya memegang kaki Kerbau pula! \u201CAdilkah begini?\u201D tanya mereka kepada Kancil. \u201CAku tidak faham,\u201D kata Kancil. \u201CTunjukkan keadaan asalnya.\u201D Kerbau pun meletakkan Buaya semula di bawah pokok. \u201CSekarang aku faham,\u201D kata Kancil. \u201CKerbau, mari kita pulang!\u201D Budi baik dibalas baik.', 'Kancil dan timun', 'Setiap malam Kancil masuk ke kebun untuk makan timun. Pak Tani pun membuat orang-orang dan menyapunya dengan getah yang melekit. \u201CSelamat malam!\u201D kata Kancil, tetapi tiada jawapan. Dia menolaknya, lalu kakinya terlekat! Pagi esoknya Pak Tani menemuinya. \u201CMaaf, Pak Tani,\u201D kata Kancil. \u201CSepatutnya saya minta dahulu.\u201D Pak Tani ketawa, melepaskannya dan memberinya sebiji timun.', 'Tenuk', 'Tenuk berwarna hitam di depan dan di belakang, dan putih di tengah. Dalam gelap, rupanya seperti batu besar, jadi harimau tidak perasan. Tenuk pemalu dan keluar pada waktu malam, memetik daun dengan hidungnya yang lentur. Anaknya berbintik dan berbelang seperti tembikai!', 'Lihat di lantai Hutan pada waktu malam.', 'Bunga pakma', 'Bunga pakma, atau Rafflesia, ialah bunga paling besar di dunia. Ada yang selebar tayar kereta! Bunga ini tiada daun dan tiada batang. Baunya seperti daging busuk, dan lalat suka baunya. Ia mengambil masa berbulan-bulan untuk kembang dan tahan kira-kira seminggu sahaja, jadi jangan petik atau pijak.', 'Lihat di celah pokok di Hutan pada waktu siang.', 'Sepasang enggang', 'Selalunya kita dengar enggang dahulu sebelum nampak: sayapnya yang besar berbunyi wus, wus. Sepasang enggang hidup bersama bertahun-tahun. Ibunya mengeram di dalam lubang pokok, dan bapanya membawa buah. Biji yang jatuh semasa mereka terbang tumbuh menjadi pokok baharu. Merekalah petani hutan.', 'Pandang ke atas di Hutan pada waktu siang.', 'Bajak kerbau', 'Sebelum ada traktor, petani dan kerbau bekerja bersama-sama di sawah. Kerbau menarik bajak kayu, dan petani berjalan di belakang sambil menekannya. Lumpur dibalikkan supaya lembut untuk ditanam padi. Selepas bekerja, kerbau dimandikan di sungai.', 'Lihat di tepi bendang di Sawah pada waktu siang.', 'Burung hantu jelapang', 'Burung hantu ini mempunyai muka putih berbentuk hati. Bulunya lembut, jadi ia terbang tanpa bunyi. Sekeluarga burung hantu boleh menangkap beratus-ratus ekor tikus setahun. Tikus makan padi, jadi petani memasang kotak sarang untuk mereka. Burung hantu ialah kawan petani.', 'Cari kotak di atas tiang di Sawah pada waktu malam.', 'Juara gasing', 'Gasing besar boleh seberat lima bungkus gula! Juara melilit tali yang panjang pada gasing, melemparnya dengan kuat, lalu mengangkatnya perlahan-lahan ke atas tapak kecil. Gasing yang baik boleh berpusing lebih sejam. Pemenangnya ialah gasing yang masih berpusing apabila yang lain sudah berhenti.', 'Cari orang ramai yang bertepuk tangan di Kampung pada waktu siang.', 'Musang di bumbung', 'Ada sesuatu berlari di atas bumbung malam tadi? Mungkin itu musang. Ia tidur pada waktu siang dan keluar pada waktu malam untuk makan buah dan menangkap tikus. Ekornya yang panjang membantu ia mengimbang badan. Ada musang yang berbau seperti daun pandan! Jika ternampak, ucapkan selamat malam sahaja.', 'Lihat bumbung rumah di Kampung pada waktu malam.', 'Beca berhias', 'Beca ada tiga roda, dan penariknya mengayuh seperti basikal. Sebelum ada banyak kereta, orang naik beca ke pasar. Sekarang ada penarik beca yang menghias becanya dengan bunga kertas dan lampu berwarna-warni sambil memasang lagu. Pelawat suka menaikinya. Pada waktu senja, kita dengar lagunya dahulu sebelum nampak becanya.', 'Dengar bunyi lagu di jalan Pekan pada waktu senja atau malam.', 'Kereta api lama', 'Dahulu, kereta api bergerak dengan wap. Api mendidihkan air di dalam dandang yang bulat, dan wapnya memusingkan roda yang besar. Pemandu membunyikan wisel untuk memberitahu: kami datang! Kereta api begini membawa getah, bijih timah dan orang dari pekan ke pekan. Berhenti, lihat dan dengar dahulu sebelum melintas.', 'Tunggu di tepi landasan di Pekan pada waktu siang.', 'Ular sawa tidur', 'Ular sawa ialah antara ular yang paling panjang di dunia. Ia tidak berbisa. Selepas makan kenyang, ia boleh tidur berhari-hari. Ia makan tikus, jadi ia membantu petani. Jika ternampak ular, jangan sentuh. Undur, lalu jauh sedikit perlahan-lahan, dan beritahu orang dewasa.', 'Lihat baik-baik tempat berpijak di Kebun getah pada waktu siang.', 'Keluarga landak', 'Landak ada beribu-ribu duri yang tajam. Sebenarnya duri itu ialah bulu yang sangat keras! Landak tidak boleh menembak durinya. Apabila takut, ia menggoyangkan duri sehingga berbunyi, maksudnya: tolong jangan dekat. Anak landak lahir dengan duri yang lembut, dan duri itu keras selepas beberapa hari. Pada waktu malam mereka mengikut ibu mencari akar dan buah yang gugur.', 'Dengar bunyi berderik di Kebun getah pada waktu malam.', 'Keluarga memerang', 'Memerang tinggal di tepi sungai dalam keluarga yang besar dan bising. Mereka berdecit sesama sendiri sepanjang hari. Bulunya yang tebal menghalang air, dan sekali goncang badannya hampir kering. Mereka menangkap ikan bersama-sama dan suka bermain. Kalau ada memerang, tandanya sungai itu bersih.', 'Perhatikan tebing sungai di Kuala pada waktu subuh atau senja.', 'Lumba-lumba di Kuala', 'Lumba-lumba tinggal di laut, tetapi ia bukan ikan. Ia bernafas dengan udara macam kita, jadi ia perlu naik ke permukaan. Lumba-lumba di muara sungai berwarna kelabu semasa kecil dan menjadi merah jambu apabila besar. Mereka bercakap dengan bunyi klik dan siulan. Jangan buang plastik ke dalam air, supaya mereka selamat.', 'Perhatikan air yang luas di Kuala pada waktu siang.', 'Mercu tanda %1$d/%2$d', 'Belum sampai', 'Letaknya di hujung %1$s.', 'Siang', 'Malam', 'Cap matahari: kamu datang waktu siang!', 'Cap bulan: kamu datang waktu malam!', 'Gerbang kayu ini bertulis \u201CSelamat Datang\u201D. Di sinilah hutan berakhir dan kawasan lapang bermula. Orang memberi salam dan melambai semasa masuk.', 'Dewan milik semua orang. Di sini penduduk bermesyuarat, memasak untuk kenduri, dan berlindung apabila banjir.', 'Setiap pagi bendera dinaikkan dan murid-murid menyanyi. Selepas itu belajar, dan berlari-lari pada waktu rehat!', 'Pasar yang dibuka pada waktu malam. Gerainya menjual sate, apam balik dan air sejuk, terang dengan lampu.', 'Kepingan getah digantung di dalamnya dan diasap beberapa hari, sehingga kering dan berwarna perang keemasan.', 'Di sinilah bot pulang. Nelayan mengangkat bakul ikan dan udang, dan burung laut menunggu bahagiannya.', 'Lampunya berputar sepanjang malam dan memberitahu bot di mana letaknya pantai, supaya semua selamat pulang.', '%1$d cerita baharu dalam buku', 'Cerita baharu untuk buku anda!', 'Anda bertemu Sang Buaya!', 'Anda bertemu Sang Gajah!', 'Anda bertemu Sang Harimau!', 'Anda bertemu Sang Kerbau!', 'Hadiah untuk anda:', 'Tekan OK untuk teruskan', 'Ketik untuk teruskan', 'Anda jumpa tenuk!', 'Anda jumpa bunga pakma!', 'Anda jumpa sepasang enggang!', 'Anda jumpa kerbau membajak sawah!', 'Anda jumpa burung hantu!', 'Anda jumpa juara gasing!', 'Anda jumpa musang di bumbung!', 'Anda jumpa beca berhias!', 'Anda jumpa kereta api lama!', 'Anda jumpa ular sawa yang sedang tidur!', 'Anda jumpa keluarga landak!', 'Anda jumpa keluarga memerang!', 'Anda jumpa dua ekor lumba-lumba!', 'Anda jumpa penyu bertelur!', 'Anda jumpa anak penyu!', 'Anda jumpa kelip-kelip!', 'Anda jumpa padi masak!', 'Anda jumpa titi balak!', 'Anda jumpa rombongan kenduri!', 'Misi hari ini', 'Semua selesai! Esok ada misi baharu.', '%1$d/%2$d', 'Lompat %1$d langkah ke depan', 'Lompat %1$d langkah ke depan waktu malam', 'Lintas %1$d lorong jalan', 'Naik %1$d batang kayu, perahu atau buaya', 'Kutip %1$d biji buah', 'Kutip %1$d pisang', 'Kutip %1$d manggis', 'Gugurkan buah dari %1$d pokok', 'Sampai ke %1$d mercu tanda', 'Sampai ke %1$d mercu tanda', 'Misi selesai: %1$s', 'Misi hari ini: %1$d/%2$d', 'Permainan mini', 'Hitung buaya', 'Mudah: 1 hingga 10', 'Sederhana: dua-dua, lima-lima, undur', 'Sukar: nombor yang hilang', 'Menang kali pertama hari ini dapat buah.', 'Buah hari ini sudah dapat. Main lagi untuk suka-suka!', 'Dapatkan skor %1$d dalam satu larian untuk membuka permainan ini.', 'Kiri atau kanan untuk pilih, atas untuk lompat', 'Ketik buaya dengan nombor yang betul', 'Bukan yang itu. Cuba lagi!', 'Berjaya menyeberang!', 'Tahap seterusnya', 'Bintang permainan mini: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Cari buah bawah tempurung', 'Mudah: 3 tempurung, perlahan', 'Sederhana: 3 tempurung, lebih laju', 'Sukar: 4 tempurung', 'Tengok tempurung yang ada buah!', 'Di mana buahnya? Kiri atau kanan, kemudian OK', 'Ketik tempurung yang ada buah', 'Dapat! Itu buahnya!', 'Buahnya di sini. Tengok sekali lagi!', 'Semua buah dijumpai!', 'Durian runtuh', 'Mudah: sedikit durian', 'Sederhana: lebih banyak dan laju', 'Sukar: durian di mana-mana', 'Lari dari bayang durian!', 'Kutip durian di atas tanah!', 'Aduh! Tengok bayang itu!', 'Cuba sekali lagi!', 'Berjaya bertahan!', '%1$d s', 'Mata: %1$d', 'Wau bulan', 'Mudah: angin perlahan', 'Sederhana: lebih banyak burung', 'Sukar: angin kencang', 'Atas atau bawah untuk terbangkan wau!', 'Tangkap bintang!', 'Aduh! Jaga-jaga burung dan pokok!', 'Cuba sekali lagi!', 'Hebat, wau anda terbang tinggi!', '\u2605 %1$d', 'Congkak', 'Mudah: papan pendek', 'Sederhana: papan panjang', 'Sukar: lawan yang bijak', '2 pemain: ambil giliran', '%1$s: kiri atau kanan, kemudian OK', '%1$s: ketik lubang di bahagian anda', '%1$s sedang berfikir\u2026', 'Satu biji dalam setiap lubang', '%1$s main sekali lagi!', 'Tembak! %1$s dapat %2$d biji!', 'Biji %1$s lebih banyak. Cuba sekali lagi!', '%1$s menang!', 'Seri: biji sama banyak!', 'Syabas!', '%1$s %2$d \u2022 %3$s %4$d', 'Kebun timun', 'Mudah: menoleh perlahan', 'Sederhana: lebih cepat, ada helah', 'Sukar: mata Pak Tani tajam', 'Petik timun semasa Pak Tani mencangkul!', 'Berhenti! Jangan bergerak!', 'Pak Tani nampak anda bergerak!', 'Cuba sekali lagi!', 'Semua timun sudah dipetik!', 'Padanan kuih', 'Mudah: 3 pasang', 'Sederhana: 6 pasang', 'Sukar: 10 pasang', 'Lihat dan ingat!', 'Tekan OK untuk buka kad', 'Ketik satu kad untuk buka', '%1$s: buka satu kad', '%1$s! Cari pasangannya', '%1$s! Sudah sepasang!', '%1$s! %2$s main sekali lagi!', 'Tidak sama. Ingat tempatnya!', 'Seri: pasangan sama banyak!', 'Semua pasangan dijumpai!', 'Pasangan %1$d/%2$d', 'Karipap', 'Onde-onde', 'Kuih lapis', 'Seri muka', 'Kuih kosui', 'Apam', 'Kuih keria', 'Pulut inti', 'Bahulu', 'Kuih angku', 'Lumba dengan Sang Siput', 'Mudah: lumba pendek', 'Sederhana: lebih banyak halangan', 'Sukar: siput pantas', 'Tekan OK untuk lompat!', 'Ketik untuk lompat!', '2 pemain: berlumba', '\u25C0 %1$s \u2022 %2$s \u25B6', 'Ketik bahagian sendiri untuk lompat!', 'Siput menang! Cuba lagi!', 'Anda menang lawan siput!', 'Seri: sampai bersama-sama!', 'Terlanggar: %1$s %2$d \u2022 %3$s %4$d', 'Siput!', 'Saya di sini!', 'Alamak!', 'Gong Raja', 'Mudah: tebuan mengantuk', 'Sederhana: lebih banyak pokok', 'Sukar: tebuan marah', 'Lari ke sungai sebelum dia palu!', 'Tebuan datang! Terjun ke sungai!', 'Disengat! Terus lari!', 'Cuba sekali lagi!', 'Selamat di dalam sungai!', 'Sungai: %1$d', 'Boleh aku palu?', 'Tunggu sampai aku jauh!', 'Sudah cukup jauh?', 'BONG!', 'Tebuan! Tolong!', 'Aduh!', 'Merdu sungguh gong itu!', 'ms', 'Kampungku', '\u2713 Siap', 'Kumpul ini untuk membina:', 'Bina %1$s?', 'Bina', '%1$s sudah siap!', 'Kampung anda sudah lengkap!', 'Pokok buah', 'Pangkin', 'Kebun sayur', 'Perigi', 'Pelita', 'Wakaf', 'Rumah', 'Kedai'];
+    MALAY = [null, null, null, 'Main', 'Kawan haiwan', 'Kedai buah', 'Tetapan', 'Keluar', 'Mod %1$s', 'Terbaik %1$d', 'Kanak-kanak', 'Cabaran', 'SKOR', '%1$d', null, 'Gerbang Kampung', 'Balai Raya', 'Sekolah', 'Pasar Malam', 'Rumah Asap', 'Jeti Nelayan', 'Rumah Api', 'Sampai di %1$s!', 'Hutan', 'Rimba tebal', 'Sawah & Kebun', 'Bendang dan dusun', 'Kampung', 'Halaman kita', 'Pekan', 'Bandar kecil', 'Kebun Getah', 'Ladang pokok getah', 'Langgar pokok getah untuk kutip susu getah', '%1$d cawan susu getah: +%2$d buah!', 'Kuala', 'Muara sungai', 'Pantai', 'Tepi laut', 'Mercu tanda %1$d/%2$d \xB7 Terbaik %3$d', 'Sampai: %1$s', 'Tekan arah atau OK untuk mula', 'Rehat sekejap', 'Sambung', 'Mula semula', 'Menu utama', 'Dilanggar kenderaan!', 'Plup! Jatuh ke sungai.', 'Plup! Lalu atas papan titian.', 'Hanyut dibawa arus!', 'Awan hujan dah sampai!', 'Ngap! Sang Buaya lapar.', 'Ngaum! Sang Harimau menerkam.', 'Moo! Dirempuh kawanan kerbau.', 'Alamak! Dilanggar orang berjoging.', 'Plup! Terjatuh dari batas ke dalam sawah.', 'Kring kring! Dilanggar basikal.', 'Dilanggar beca berhias. Dengar lagunya!', 'Skor %1$d', 'Skor terbaik %1$d', 'Skor terbaik baharu!', 'Buah dikutip:', 'Tiada buah kali ini', 'Main lagi', 'Menu utama', 'Kawan haiwan', 'Kedai buah', 'Kumpul ini dahulu:', 'Saya mahu satu:', 'Anda ada %1$d', 'Bayar dengan:', 'Pilih buah untuk dibeli, kemudian tekan bawah untuk bayar', 'Perlu %1$d lagi', 'Lebih mahal', 'Epal', 'Pisang', 'Manggis', 'Buah naga', 'Durian', 'Dipilih', 'Pilih', 'Kumpul ini untuk membuka:', 'Buka %1$s?', 'Ini menggunakan', 'Buka', 'Tidak sekarang', '%1$s sudah menyertai anda!', 'Kancil', 'Kucing', 'Itik', 'Penyu', 'Orang utan', 'Kerbau', 'Enggang', 'Kambing', 'Rusa', 'Harimau Malaya', 'Tetapan', 'Mod permainan: %1$s', 'Bahasa: %1$s', 'Grafik: %1$s', 'Selesai', 'Bunyi: %1$s', 'Masa skrin: %1$s', 'Muzik dan kesan bunyi', 'Kesan bunyi sahaja', 'Tutup', 'Kawalan: %1$s', 'Leret', 'Anak panah, kanan', 'Anak panah, kiri', 'Muzik: %1$s', 'Kompang', 'Kampung damai', 'Hutan hujan', '%1$s \u2022 Baki %2$s', 'Masa sudah tamat!', 'Pilih jawapan yang betul untuk terus bermain.', '%1$d + %2$d = ?', 'Belum tepat. Cuba yang ini!', 'Bagus!', 'Berapa lama lagi?', '%1$d minit', '1 jam', 'Ikut TV', null, null, 'Lancar (720p)', 'Tajam (1080p)', 'Piksel', 'Semak kemas kini (versi %1$s)', 'Ada versi baharu!', 'Versi %1$s sudah sedia. Kemajuan anda disimpan. Kemas kini sekarang?', 'Kemas kini', 'Nanti', 'Kemajuan anda disimpan. Buka sekarang?', 'Buka', 'Kemas kini permainan', 'Dipasang: versi %1$s', 'Menyemak versi baharu\u2026', 'Belum ada versi yang diterbitkan.', 'Anda sudah ada versi terbaharu.', 'Versi %1$s sedia untuk dimuat turun.', 'Muat turun dan pasang', 'Memuat turun dan menyemak kemas kini\u2026', 'Kemas kini sudah dimuat turun dan disemak.', 'Pasang kemas kini', 'Benarkan pemasangan daripada permainan ini di skrin yang dibuka, kemudian kembali ke sini.', 'TV ini tidak dapat membuka skrin kebenaran pemasangan.', 'TV ini tiada pemasang aplikasi.', 'Tidak dapat mengemas kini: %1$s', 'Cuba lagi', 'Main juga: %1$s', 'Permainan ini sudah dipasang.', 'Buka permainan', 'Memuat turun dan menyemak permainan\u2026', 'Permainan sudah dimuat turun dan disemak.', 'Pasang permainan', 'Tidak dapat memuat turun: %1$s', 'Kembali', 'Kemajuan anda sudah dipindahkan dari Kancil lama. Anda boleh nyahpasang yang lama sekarang.', 'Buku %1$d/%2$d', 'Buku Penemuan', 'Penemuan %1$d/%2$d', 'Cerita Sang Kancil %1$d/%2$d', '? ? ?', 'Belum ditemui', 'Cerita akan datang', 'Selesai', 'Baharu dalam buku: %1$s', 'Cerita baharu dalam buku: %1$s', 'Dapatkan skor %1$d dalam satu larian untuk membuka cerita ini.', 'Sampai di %1$d mercu tanda berlainan untuk membuka cerita ini.', 'Buat %1$d penemuan untuk membuka cerita ini.', 'Penyu bertelur', 'Pada malam yang sunyi, penyu kembali ke pantai. Ia mengorek lubang dengan sirip belakangnya, mengeluarkan kira-kira seratus biji telur, menimbusnya dengan pasir, lalu pulang ke laut. Jangan bising, jangan pasang lampu, dan biarkan telurnya di situ supaya anak-anaknya dapat menetas.', 'Berjalan perlahan di pantai pada waktu malam.', 'Anak penyu', 'Selepas kira-kira dua bulan di dalam pasir, telur menetas dan anak-anak penyu memanjat keluar bersama-sama. Mereka bergegas ke tempat yang paling terang: langit di atas laut. Biarkan mereka berjalan sendiri. Apabila besar nanti, mungkin mereka kembali bertelur di pantai berdekatan.', 'Cari penyu bertelur dahulu. Kemudian, pergi ke pantai pada waktu subuh.', 'Kelip-kelip', 'Kelip-kelip ialah kumbang kecil yang ada lampu di hujung badannya. Cahayanya sejuk, tidak panas seperti api. Mereka berkelip untuk mencari satu sama lain dalam gelap. Mereka suka sungai yang bersih dan pokok di tebingnya. Jika ada kelip-kelip, tandanya sungai itu dijaga.', 'Lihat di celah pokok di Hutan atau Kuala pada waktu malam.', 'Padi masak', 'Padi muda berwarna hijau dan tegak. Selepas kira-kira empat bulan, padi menjadi kuning keemasan dan tunduk kerana bijinya berat. Kata orang tua: ikut resmi padi, makin berisi makin tunduk. Maksudnya, makin banyak ilmu kita, makin rendah diri kita.', 'Redah padi yang tinggi dan keemasan di Sawah.', 'Titi balak', 'Apabila pokok besar tumbang merentasi anak sungai, jadilah jambatan yang tidak perlu dibina. Di kampung, jambatan kecil seperti ini dipanggil titi. Berjalan perlahan-lahan, selangkah demi selangkah, dan jangan berlari: batang yang basah itu licin!', 'Seberangi anak sungai di Hutan melalui pokok tumbang.', 'Rombongan kenduri', 'Hari ini ada kenduri kahwin! Bunga manggar berjalan di hadapan, bunga kertas berwarna-warni di atas galah. Kompang dipalu supaya semua orang tahu pengantin sudah tiba. Tetamu membawa hantaran di atas dulang. Satu kampung bergotong-royong memasak, dan semua dijemput makan.', 'Dengar bunyi kompang di Kampung pada waktu siang.', 'Kancil menghitung buaya', 'Kancil teringin buah yang ranum di seberang sungai, tetapi sungai itu penuh dengan buaya. \u201CSang Buaya!\u201D serunya. \u201CRaja mahu mengadakan jamuan. Berbarislah, biar aku hitung!\u201D Buaya pun berbaris dari tebing ke tebing. Lompat! Satu. Lompat! Dua. Lompat! Tiga. Kancil melompat hingga ke seberang. \u201CTerima kasih atas jambatan ini!\u201D katanya sambil ketawa, lalu pergi makan.', 'Kancil jatuh ke dalam lubang', 'Kancil terjatuh ke dalam lubang yang dalam dan tidak dapat naik. Kemudian Sang Gajah lalu di situ. \u201CCepat, masuk!\u201D jerit Kancil. \u201CLangit hendak runtuh. Di bawah ini selamat!\u201D Sang Gajah takut lalu turun juga. Lompat! Kancil naik ke belakang Gajah yang lebar dan terus keluar. Dia memanggil gajah-gajah lain, dan bersama-sama mereka menarik kawan mereka keluar.', 'Gong Raja', 'Sang Harimau yang lapar terserempak dengan Kancil di bawah pokok. \u201CAku tidak boleh pergi,\u201D kata Kancil. \u201CAku sedang menjaga gong Raja.\u201D Dia menunjuk ke arah sarang tebuan yang besar dan bulat. \u201CBoleh aku palu?\u201D tanya Sang Harimau. \u201CTunggu sampai aku jauh,\u201D kata Kancil lalu berlari. Bong! Keluarlah tebuan, dan Sang Harimau lari sampai ke sungai.', 'Lumba lari dengan Sang Siput', 'Kancil bercakap besar bahawa tiada siapa dapat mengalahkannya. \u201CMari berlumba di tepi sungai,\u201D kata Sang Siput yang kecil. Kancil berlari sambil memanggil, \u201CSiput, di mana kamu?\u201D \u201CDi sini, di hadapan!\u201D sahut satu suara dari air. Makin laju dia berlari, siput tetap menyahut dari hadapan. Rupa-rupanya keluarga Siput menunggu di sepanjang tebing! Kancil kepenatan dan tidak lagi bercakap besar.', 'Budi Sang Kerbau', 'Sang Buaya dihempap pokok tumbang. Sang Kerbau yang baik hati mengangkat pokok itu dan membawanya ke sungai. Tetapi Buaya memegang kaki Kerbau pula! \u201CAdilkah begini?\u201D tanya mereka kepada Kancil. \u201CAku tidak faham,\u201D kata Kancil. \u201CTunjukkan keadaan asalnya.\u201D Kerbau pun meletakkan Buaya semula di bawah pokok. \u201CSekarang aku faham,\u201D kata Kancil. \u201CKerbau, mari kita pulang!\u201D Budi baik dibalas baik.', 'Kancil dan timun', 'Setiap malam Kancil masuk ke kebun untuk makan timun. Pak Tani pun membuat orang-orang dan menyapunya dengan getah yang melekit. \u201CSelamat malam!\u201D kata Kancil, tetapi tiada jawapan. Dia menolaknya, lalu kakinya terlekat! Pagi esoknya Pak Tani menemuinya. \u201CMaaf, Pak Tani,\u201D kata Kancil. \u201CSepatutnya saya minta dahulu.\u201D Pak Tani ketawa, melepaskannya dan memberinya sebiji timun.', 'Tenuk', 'Tenuk berwarna hitam di depan dan di belakang, dan putih di tengah. Dalam gelap, rupanya seperti batu besar, jadi harimau tidak perasan. Tenuk pemalu dan keluar pada waktu malam, memetik daun dengan hidungnya yang lentur. Anaknya berbintik dan berbelang seperti tembikai!', 'Lihat di lantai Hutan pada waktu malam.', 'Bunga pakma', 'Bunga pakma, atau Rafflesia, ialah bunga paling besar di dunia. Ada yang selebar tayar kereta! Bunga ini tiada daun dan tiada batang. Baunya seperti daging busuk, dan lalat suka baunya. Ia mengambil masa berbulan-bulan untuk kembang dan tahan kira-kira seminggu sahaja, jadi jangan petik atau pijak.', 'Lihat di celah pokok di Hutan pada waktu siang.', 'Sepasang enggang', 'Selalunya kita dengar enggang dahulu sebelum nampak: sayapnya yang besar berbunyi wus, wus. Sepasang enggang hidup bersama bertahun-tahun. Ibunya mengeram di dalam lubang pokok, dan bapanya membawa buah. Biji yang jatuh semasa mereka terbang tumbuh menjadi pokok baharu. Merekalah petani hutan.', 'Pandang ke atas di Hutan pada waktu siang.', 'Bajak kerbau', 'Sebelum ada traktor, petani dan kerbau bekerja bersama-sama di sawah. Kerbau menarik bajak kayu, dan petani berjalan di belakang sambil menekannya. Lumpur dibalikkan supaya lembut untuk ditanam padi. Selepas bekerja, kerbau dimandikan di sungai.', 'Lihat di tepi bendang di Sawah pada waktu siang.', 'Burung hantu jelapang', 'Burung hantu ini mempunyai muka putih berbentuk hati. Bulunya lembut, jadi ia terbang tanpa bunyi. Sekeluarga burung hantu boleh menangkap beratus-ratus ekor tikus setahun. Tikus makan padi, jadi petani memasang kotak sarang untuk mereka. Burung hantu ialah kawan petani.', 'Cari kotak di atas tiang di Sawah pada waktu malam.', 'Juara gasing', 'Gasing besar boleh seberat lima bungkus gula! Juara melilit tali yang panjang pada gasing, melemparnya dengan kuat, lalu mengangkatnya perlahan-lahan ke atas tapak kecil. Gasing yang baik boleh berpusing lebih sejam. Pemenangnya ialah gasing yang masih berpusing apabila yang lain sudah berhenti.', 'Cari orang ramai yang bertepuk tangan di Kampung pada waktu siang.', 'Musang di bumbung', 'Ada sesuatu berlari di atas bumbung malam tadi? Mungkin itu musang. Ia tidur pada waktu siang dan keluar pada waktu malam untuk makan buah dan menangkap tikus. Ekornya yang panjang membantu ia mengimbang badan. Ada musang yang berbau seperti daun pandan! Jika ternampak, ucapkan selamat malam sahaja.', 'Lihat bumbung rumah di Kampung pada waktu malam.', 'Beca berhias', 'Beca ada tiga roda, dan penariknya mengayuh seperti basikal. Sebelum ada banyak kereta, orang naik beca ke pasar. Sekarang ada penarik beca yang menghias becanya dengan bunga kertas dan lampu berwarna-warni sambil memasang lagu. Pelawat suka menaikinya. Pada waktu senja, kita dengar lagunya dahulu sebelum nampak becanya.', 'Dengar bunyi lagu di jalan Pekan pada waktu senja atau malam.', 'Kereta api lama', 'Dahulu, kereta api bergerak dengan wap. Api mendidihkan air di dalam dandang yang bulat, dan wapnya memusingkan roda yang besar. Pemandu membunyikan wisel untuk memberitahu: kami datang! Kereta api begini membawa getah, bijih timah dan orang dari pekan ke pekan. Berhenti, lihat dan dengar dahulu sebelum melintas.', 'Tunggu di tepi landasan di Pekan pada waktu siang.', 'Ular sawa tidur', 'Ular sawa ialah antara ular yang paling panjang di dunia. Ia tidak berbisa. Selepas makan kenyang, ia boleh tidur berhari-hari. Ia makan tikus, jadi ia membantu petani. Jika ternampak ular, jangan sentuh. Undur, lalu jauh sedikit perlahan-lahan, dan beritahu orang dewasa.', 'Lihat baik-baik tempat berpijak di Kebun getah pada waktu siang.', 'Keluarga landak', 'Landak ada beribu-ribu duri yang tajam. Sebenarnya duri itu ialah bulu yang sangat keras! Landak tidak boleh menembak durinya. Apabila takut, ia menggoyangkan duri sehingga berbunyi, maksudnya: tolong jangan dekat. Anak landak lahir dengan duri yang lembut, dan duri itu keras selepas beberapa hari. Pada waktu malam mereka mengikut ibu mencari akar dan buah yang gugur.', 'Dengar bunyi berderik di Kebun getah pada waktu malam.', 'Keluarga memerang', 'Memerang tinggal di tepi sungai dalam keluarga yang besar dan bising. Mereka berdecit sesama sendiri sepanjang hari. Bulunya yang tebal menghalang air, dan sekali goncang badannya hampir kering. Mereka menangkap ikan bersama-sama dan suka bermain. Kalau ada memerang, tandanya sungai itu bersih.', 'Perhatikan tebing sungai di Kuala pada waktu subuh atau senja.', 'Lumba-lumba di Kuala', 'Lumba-lumba tinggal di laut, tetapi ia bukan ikan. Ia bernafas dengan udara macam kita, jadi ia perlu naik ke permukaan. Lumba-lumba di muara sungai berwarna kelabu semasa kecil dan menjadi merah jambu apabila besar. Mereka bercakap dengan bunyi klik dan siulan. Jangan buang plastik ke dalam air, supaya mereka selamat.', 'Perhatikan air yang luas di Kuala pada waktu siang.', 'Mercu tanda %1$d/%2$d', 'Belum sampai', 'Letaknya di hujung %1$s.', 'Siang', 'Malam', 'Cap matahari: kamu datang waktu siang!', 'Cap bulan: kamu datang waktu malam!', 'Gerbang kayu ini bertulis \u201CSelamat Datang\u201D. Di sinilah hutan berakhir dan kawasan lapang bermula. Orang memberi salam dan melambai semasa masuk.', 'Dewan milik semua orang. Di sini penduduk bermesyuarat, memasak untuk kenduri, dan berlindung apabila banjir.', 'Setiap pagi bendera dinaikkan dan murid-murid menyanyi. Selepas itu belajar, dan berlari-lari pada waktu rehat!', 'Pasar yang dibuka pada waktu malam. Gerainya menjual sate, apam balik dan air sejuk, terang dengan lampu.', 'Kepingan getah digantung di dalamnya dan diasap beberapa hari, sehingga kering dan berwarna perang keemasan.', 'Di sinilah bot pulang. Nelayan mengangkat bakul ikan dan udang, dan burung laut menunggu bahagiannya.', 'Lampunya berputar sepanjang malam dan memberitahu bot di mana letaknya pantai, supaya semua selamat pulang.', '%1$d cerita baharu dalam buku', 'Cerita baharu untuk buku anda!', 'Anda bertemu Sang Buaya!', 'Anda bertemu Sang Gajah!', 'Anda bertemu Sang Harimau!', 'Anda bertemu Sang Kerbau!', 'Hadiah untuk anda:', 'Tekan OK untuk teruskan', 'Ketik untuk teruskan', 'Anda jumpa tenuk!', 'Anda jumpa bunga pakma!', 'Anda jumpa sepasang enggang!', 'Anda jumpa kerbau membajak sawah!', 'Anda jumpa burung hantu!', 'Anda jumpa juara gasing!', 'Anda jumpa musang di bumbung!', 'Anda jumpa beca berhias!', 'Anda jumpa kereta api lama!', 'Anda jumpa ular sawa yang sedang tidur!', 'Anda jumpa keluarga landak!', 'Anda jumpa keluarga memerang!', 'Anda jumpa dua ekor lumba-lumba!', 'Anda jumpa penyu bertelur!', 'Anda jumpa anak penyu!', 'Anda jumpa kelip-kelip!', 'Anda jumpa padi masak!', 'Anda jumpa titi balak!', 'Anda jumpa rombongan kenduri!', 'Misi hari ini', 'Semua selesai! Esok ada misi baharu.', '%1$d/%2$d', 'Lompat %1$d langkah ke depan', 'Lompat %1$d langkah ke depan waktu malam', 'Lintas %1$d lorong jalan', 'Naik %1$d batang kayu, perahu atau buaya', 'Kutip %1$d biji buah', 'Kutip %1$d pisang', 'Kutip %1$d manggis', 'Gugurkan buah dari %1$d pokok', 'Sampai ke %1$d mercu tanda', 'Sampai ke %1$d mercu tanda', 'Misi selesai: %1$s', 'Misi hari ini: %1$d/%2$d', 'Permainan mini', 'Hitung buaya', 'Mudah: 1 hingga 10', 'Sederhana: dua-dua, lima-lima, undur', 'Sukar: nombor yang hilang', 'Menang kali pertama hari ini dapat buah.', 'Buah hari ini sudah dapat. Main lagi untuk suka-suka!', 'Dapatkan skor %1$d dalam satu larian untuk membuka permainan ini.', 'Kiri atau kanan untuk pilih, atas untuk lompat', 'Ketik buaya dengan nombor yang betul', 'Bukan yang itu. Cuba lagi!', 'Berjaya menyeberang!', 'Tahap seterusnya', 'Bintang permainan mini: %1$d/%2$d', '\u2605 %1$d/%2$d', 'Cari buah bawah tempurung', 'Mudah: 3 tempurung, perlahan', 'Sederhana: 3 tempurung, lebih laju', 'Sukar: 4 tempurung', 'Tengok tempurung yang ada buah!', 'Di mana buahnya? Kiri atau kanan, kemudian OK', 'Ketik tempurung yang ada buah', 'Dapat! Itu buahnya!', 'Buahnya di sini. Tengok sekali lagi!', 'Semua buah dijumpai!', 'Durian runtuh', 'Mudah: sedikit durian', 'Sederhana: lebih banyak dan laju', 'Sukar: durian di mana-mana', 'Lari dari bayang durian!', 'Kutip durian di atas tanah!', 'Aduh! Tengok bayang itu!', 'Cuba sekali lagi!', 'Berjaya bertahan!', '%1$d s', 'Mata: %1$d', 'Wau bulan', 'Mudah: angin perlahan', 'Sederhana: lebih banyak burung', 'Sukar: angin kencang', 'Atas atau bawah untuk terbangkan wau!', 'Tangkap bintang!', 'Aduh! Jaga-jaga burung dan pokok!', 'Cuba sekali lagi!', 'Hebat, wau anda terbang tinggi!', '\u2605 %1$d', 'Congkak', 'Mudah: papan pendek', 'Sederhana: papan panjang', 'Sukar: lawan yang bijak', '2 pemain: ambil giliran', '%1$s: kiri atau kanan, kemudian OK', '%1$s: ketik lubang di bahagian anda', '%1$s sedang berfikir\u2026', 'Satu biji dalam setiap lubang', '%1$s main sekali lagi!', 'Tembak! %1$s dapat %2$d biji!', 'Biji %1$s lebih banyak. Cuba sekali lagi!', '%1$s menang!', 'Seri: biji sama banyak!', 'Syabas!', '%1$s %2$d \u2022 %3$s %4$d', 'Kebun timun', 'Mudah: menoleh perlahan', 'Sederhana: lebih cepat, ada helah', 'Sukar: mata Pak Tani tajam', 'Petik timun semasa Pak Tani mencangkul!', 'Berhenti! Jangan bergerak!', 'Pak Tani nampak anda bergerak!', 'Cuba sekali lagi!', 'Semua timun sudah dipetik!', 'Padanan kuih', 'Mudah: 3 pasang', 'Sederhana: 6 pasang', 'Sukar: 10 pasang', 'Lihat dan ingat!', 'Tekan OK untuk buka kad', 'Ketik satu kad untuk buka', '%1$s: buka satu kad', '%1$s! Cari pasangannya', '%1$s! Sudah sepasang!', '%1$s! %2$s main sekali lagi!', 'Tidak sama. Ingat tempatnya!', 'Seri: pasangan sama banyak!', 'Semua pasangan dijumpai!', 'Pasangan %1$d/%2$d', 'Karipap', 'Onde-onde', 'Kuih lapis', 'Seri muka', 'Kuih kosui', 'Apam', 'Kuih keria', 'Pulut inti', 'Bahulu', 'Kuih angku', 'Lumba dengan Sang Siput', 'Mudah: lumba pendek', 'Sederhana: lebih banyak halangan', 'Sukar: siput pantas', 'Tekan OK untuk lompat!', 'Ketik untuk lompat!', '2 pemain: berlumba', '\u25C0 %1$s \u2022 %2$s \u25B6', 'Ketik bahagian sendiri untuk lompat!', 'Siput menang! Cuba lagi!', 'Anda menang lawan siput!', 'Seri: sampai bersama-sama!', 'Terlanggar: %1$s %2$d \u2022 %3$s %4$d', 'Siput!', 'Saya di sini!', 'Alamak!', 'Gong Raja', 'Mudah: tebuan mengantuk', 'Sederhana: lebih banyak pokok', 'Sukar: tebuan marah', 'Lari ke sungai sebelum dia palu!', 'Tebuan datang! Terjun ke sungai!', 'Disengat! Terus lari!', 'Cuba sekali lagi!', 'Selamat di dalam sungai!', 'Sungai: %1$d', 'Boleh aku palu?', 'Tunggu sampai aku jauh!', 'Sudah cukup jauh?', 'BONG!', 'Tebuan! Tolong!', 'Aduh!', 'Merdu sungguh gong itu!', 'ms', 'Kampungku', '\u2713 Siap', 'Kumpul ini untuk membina:', 'Bina %1$s?', 'Bina', '%1$s sudah siap!', 'Kampung anda sudah lengkap!', 'Pokok buah', 'Pangkin', 'Kebun sayur', 'Perigi', 'Pelita', 'Wakaf', 'Rumah', 'Kedai'];
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
@@ -49984,10 +49984,10 @@ function main() {
   }
   get_window().requestAnimationFrame(tmp_3);
   if (get_window().location.protocol == 'https:' || !(main$ask(asked, 'offline') == null)) {
-    keepForOffline();
+    keepForOffline(WebGame$onNewVersion$ref(game));
   }
 }
-function keepForOffline() {
+function keepForOffline(onNewVersion) {
   var tmp0_elvis_lhs = get_window().navigator.serviceWorker;
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -49996,7 +49996,9 @@ function keepForOffline() {
     tmp = tmp0_elvis_lhs;
   }
   var workers = tmp;
-  workers.register('sw.js').catch(keepForOffline$lambda);
+  var kept = {_v: workers.controller != null};
+  workers.addEventListener('controllerchange', keepForOffline$lambda(kept, onNewVersion));
+  workers.register('sw.js').then(keepForOffline$lambda_0).catch(keepForOffline$lambda_1);
 }
 function main$ask(asked, name) {
   // Inline function 'kotlin.js.unsafeCast' call
@@ -50005,7 +50007,7 @@ function main$ask(asked, name) {
 function main$fit(game, canvas, renderer) {
   var tmp = get_window().devicePixelRatio;
   var tmp0 = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
-  var tmp_0 = game.k49();
+  var tmp_0 = game.l49();
   var tmp_1 = canvas.clientHeight;
   // Inline function 'kotlin.math.min' call
   var b = tmp_0 / coerceAtLeast((!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE(), 1);
@@ -50034,7 +50036,7 @@ function main$lambda($game, $canvas, $renderer) {
 }
 function main$lambda_0($game) {
   return function () {
-    $game.l49();
+    $game.m49();
     return Unit_instance;
   };
 }
@@ -50045,7 +50047,7 @@ function main$lambda_1($game) {
       var tmp_0;
       // Inline function 'kotlin.js.unsafeCast' call
       var tmp$ret$0 = event.code;
-      if ($game.m49(tmp$ret$0, event.repeat == true)) {
+      if ($game.n49(tmp$ret$0, event.repeat == true)) {
         event.preventDefault();
         tmp_0 = Unit_instance;
       }
@@ -50067,7 +50069,7 @@ function main$lambda_2($type, $canvas, $game) {
     var tmp_1 = event.clientX;
     // Inline function 'kotlin.js.unsafeCast' call
     var tmp$ret$2 = event.clientY;
-    $game.n49($type, tmp_0, tmp_1, tmp$ret$2);
+    $game.o49($type, tmp_0, tmp_1, tmp$ret$2);
     return Unit_instance;
   };
 }
@@ -50078,10 +50080,10 @@ function main$lambda_4($game) {
   return function () {
     var tmp;
     if (get_document().hidden == true) {
-      $game.p49();
+      $game.q49();
       tmp = Unit_instance;
     } else {
-      $game.o49();
+      $game.p49();
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -50089,7 +50091,7 @@ function main$lambda_4($game) {
 }
 function main$lambda_5($game) {
   return function () {
-    $game.q49();
+    $game.r49();
     return Unit_instance;
   };
 }
@@ -50097,7 +50099,7 @@ function main$lambda_6($game) {
   return function (event) {
     var tmp;
     if (event.persisted == true) {
-      $game.r49();
+      $game.s49();
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -50136,7 +50138,26 @@ function main$lambda_9($frame, $lost, $renderer) {
     return Unit_instance;
   };
 }
-function keepForOffline$lambda(error) {
+function keepForOffline$lambda($kept, $onNewVersion) {
+  return function () {
+    if ($kept._v)
+      $onNewVersion();
+    $kept._v = true;
+    return Unit_instance;
+  };
+}
+function keepForOffline$lambda_0(registration) {
+  return get_window().setInterval(keepForOffline$lambda$lambda(registration), 3600000);
+}
+function keepForOffline$lambda$lambda$lambda(_unused_var__etf5q3) {
+  return Unit_instance;
+}
+function keepForOffline$lambda$lambda($registration) {
+  return function () {
+    return $registration.update().catch(keepForOffline$lambda$lambda$lambda);
+  };
+}
+function keepForOffline$lambda_1(error) {
   return get_window().console.warn('Offline play is not ready', error);
 }
 function mainWrapper() {
@@ -50221,7 +50242,7 @@ function WebArrowPad$arrow$lambda($made, this$0, $command) {
       get_window().navigator.vibrate(8);
       tmp = Unit_instance;
     }
-    this$0.s49_1($command);
+    this$0.t49_1($command);
     return Unit_instance;
   };
 }
@@ -50231,112 +50252,112 @@ function WebArrowPad$arrow$lambda_0($made) {
   };
 }
 function WebArrowPad(parent, onCommand) {
-  this.s49_1 = onCommand;
-  this.t49_1 = element('div', 'pad', [arrow(this, GameCommand_HOP_FORWARD_getInstance(), 'up', '\u2191'), arrow(this, GameCommand_HOP_LEFT_getInstance(), 'left', '\u2190'), arrow(this, GameCommand_HOP_RIGHT_getInstance(), 'right', '\u2192'), arrow(this, GameCommand_HOP_BACK_getInstance(), 'down', '\u2193')]);
-  parent.append(this.t49_1);
-  show(this.t49_1, false);
+  this.t49_1 = onCommand;
+  this.u49_1 = element('div', 'pad', [arrow(this, GameCommand_HOP_FORWARD_getInstance(), 'up', '\u2191'), arrow(this, GameCommand_HOP_LEFT_getInstance(), 'left', '\u2190'), arrow(this, GameCommand_HOP_RIGHT_getInstance(), 'right', '\u2192'), arrow(this, GameCommand_HOP_BACK_getInstance(), 'down', '\u2193')]);
+  parent.append(this.u49_1);
+  show(this.u49_1, false);
 }
-protoOf(WebArrowPad).u49 = function (playing, controls) {
-  this.t49_1.classList.toggle('on-left', controls.equals(Controls_ARROWS_LEFT_getInstance()));
-  show(this.t49_1, playing && controls.f41_1);
+protoOf(WebArrowPad).v49 = function (playing, controls) {
+  this.u49_1.classList.toggle('on-left', controls.equals(Controls_ARROWS_LEFT_getInstance()));
+  show(this.u49_1, playing && controls.f41_1);
 };
 function countMark($this, tale) {
   // Inline function 'kotlin.let' call
-  var stars = $this.x49_1.c42_1.p(MiniGame_COUNT_getInstance().k1_1).el();
-  return !tale.equals(Tale_BUAYA_getInstance()) || stars === 0 ? '' : '\n\n' + $this.v49_1.i4a(308, [stars, Companion_getInstance_68().g41_1]);
+  var stars = $this.y49_1.c42_1.p(MiniGame_COUNT_getInstance().k1_1).el();
+  return !tale.equals(Tale_BUAYA_getInstance()) || stars === 0 ? '' : '\n\n' + $this.w49_1.j4a(314, [stars, Companion_getInstance_68().g41_1]);
 }
 function heading($this, label) {
   // Inline function 'kotlin.js.unsafeCast' call
-  $this.d4a_1.append(element('h4', '', [label]));
+  $this.e4a_1.append(element('h4', '', [label]));
   return Unit_instance;
 }
 function entry($this, entry, open, unknown, hint, landmark, mark) {
   landmark = landmark === VOID ? null : landmark;
   mark = mark === VOID ? '' : mark;
-  var name = $this.v49_1.i4a(entry.z45_1, []);
+  var name = $this.w49_1.j4a(entry.z45_1, []);
   var tab = {_v: null};
   var turn = WebBook$entry$lambda($this, tab, entry, open, name, unknown, mark, hint, landmark);
   // Inline function 'kotlin.arrayOf' call
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
-  var tmp$ret$0 = [open ? name : $this.v49_1.i4a(160, [])];
-  tab._v = $this.w49_1.e48('entry', false, true, turn, turn, tmp$ret$0);
-  $this.d4a_1.append(tab._v);
-  if ($this.e4a_1 == null) {
-    $this.e4a_1 = tab._v;
+  var tmp$ret$0 = [open ? name : $this.w49_1.j4a(166, [])];
+  tab._v = $this.x49_1.e48('entry', false, true, turn, turn, tmp$ret$0);
+  $this.e4a_1.append(tab._v);
+  if ($this.f4a_1 == null) {
+    $this.f4a_1 = tab._v;
     turn();
   }
 }
 function turnTo($this, entry, open, name, words, landmark) {
-  $this.y49_1.replaceChildren(picture(open ? entry.b46_1 : 1));
-  $this.z49_1.textContent = name;
-  $this.a4a_1.textContent = words;
-  $this.a4a_1.classList.toggle('hint-text', !open);
-  $this.b4a_1.replaceChildren();
+  $this.z49_1.replaceChildren(picture(open ? entry.b46_1 : 1));
+  $this.a4a_1.textContent = name;
+  $this.b4a_1.textContent = words;
+  $this.b4a_1.classList.toggle('hint-text', !open);
+  $this.c4a_1.replaceChildren();
   if (!(landmark == null) && open) {
     var _iterator__ex2g4s = listOf_0([false, true]).i();
     while (_iterator__ex2g4s.j()) {
       var night = _iterator__ex2g4s.k();
-      var label = $this.v49_1.i4a(night ? 242 : 241, []);
-      var stamped = $this.x49_1.z41_1.q(new Stamp(landmark, night));
-      $this.b4a_1.append(element('div', stamped ? '' : 'unstamped', [picture(night ? 34 : 35), label]));
+      var label = $this.w49_1.j4a(night ? 248 : 247, []);
+      var stamped = $this.y49_1.z41_1.q(new Stamp(landmark, night));
+      $this.c4a_1.append(element('div', stamped ? '' : 'unstamped', [picture(night ? 34 : 35), label]));
     }
   }
-  $this.c4a_1.scrollTop = 0;
+  $this.d4a_1.scrollTop = 0;
 }
 function WebBook$entry$lambda(this$0, $tab, $entry, $open, $name, $unknown, $mark, $hint, $landmark) {
   return function () {
     var tmp;
-    if (this$0.f4a_1 != $tab._v) {
-      var tmp0_safe_receiver = this$0.f4a_1;
+    if (this$0.g4a_1 != $tab._v) {
+      var tmp0_safe_receiver = this$0.g4a_1;
       var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.classList;
       if (tmp1_safe_receiver == null)
         null;
       else
         tmp1_safe_receiver.remove('chosen');
-      this$0.f4a_1 = $tab._v;
+      this$0.g4a_1 = $tab._v;
       $tab._v.classList.add('chosen');
-      turnTo(this$0, $entry, $open, $open ? $name : $unknown, $open ? this$0.v49_1.i4a($entry.a46_1, []) + $mark : $hint, $landmark);
+      turnTo(this$0, $entry, $open, $open ? $name : $unknown, $open ? this$0.w49_1.j4a($entry.a46_1, []) + $mark : $hint, $landmark);
       tmp = Unit_instance;
     }
     return Unit_instance;
   };
 }
 function WebBook(words, buttons, data, onDone) {
-  this.v49_1 = words;
-  this.w49_1 = buttons;
-  this.x49_1 = data;
-  this.y49_1 = element('div', 'plate', []);
-  this.z49_1 = element('h3', VOID, []);
-  this.a4a_1 = element('p', 'story', []);
-  this.b4a_1 = element('div', 'stamps', []);
-  this.c4a_1 = element('div', 'page', [this.y49_1, this.z49_1, this.a4a_1, this.b4a_1]);
-  this.d4a_1 = element('div', 'chapters group', []);
-  this.e4a_1 = null;
+  this.w49_1 = words;
+  this.x49_1 = buttons;
+  this.y49_1 = data;
+  this.z49_1 = element('div', 'plate', []);
+  this.a4a_1 = element('h3', VOID, []);
+  this.b4a_1 = element('p', 'story', []);
+  this.c4a_1 = element('div', 'stamps', []);
+  this.d4a_1 = element('div', 'page', [this.z49_1, this.a4a_1, this.b4a_1, this.c4a_1]);
+  this.e4a_1 = element('div', 'chapters group', []);
   this.f4a_1 = null;
-  heading(this, this.v49_1.i4a(158, [this.x49_1.y41_1.m(), get_entries_2().m()]));
+  this.g4a_1 = null;
+  heading(this, this.w49_1.j4a(164, [this.y49_1.y41_1.m(), get_entries_2().m()]));
   var _iterator__ex2g4s = get_entries_2().i();
   while (_iterator__ex2g4s.j()) {
     var d = _iterator__ex2g4s.k();
-    entry(this, BookPages_instance.c46(d), this.x49_1.y41_1.q(d), this.v49_1.i4a(161, []), this.v49_1.i4a(BookPages_instance.f46(d), []));
+    entry(this, BookPages_instance.c46(d), this.y49_1.y41_1.q(d), this.w49_1.j4a(167, []), this.w49_1.j4a(BookPages_instance.f46(d), []));
   }
-  heading(this, this.v49_1.i4a(238, [this.x49_1.w41_1.m(), get_entries_1().m()]));
+  heading(this, this.w49_1.j4a(244, [this.y49_1.w41_1.m(), get_entries_1().m()]));
   var _iterator__ex2g4s_0 = get_entries_0().i();
   while (_iterator__ex2g4s_0.j()) {
     var area = _iterator__ex2g4s_0.k();
-    var hint = this.v49_1.i4a(240, [this.v49_1.j4a(area)]);
-    entry(this, BookPages_instance.g46(area.sk()), this.x49_1.w41_1.q(area.sk()), this.v49_1.i4a(239, []), hint, area.sk());
+    var hint = this.w49_1.j4a(246, [this.w49_1.k4a(area)]);
+    entry(this, BookPages_instance.g46(area.sk()), this.y49_1.w41_1.q(area.sk()), this.w49_1.j4a(245, []), hint, area.sk());
   }
-  heading(this, this.v49_1.i4a(159, [Companion_instance_71.i45(this.x49_1).m(), get_entries_22().m()]));
+  heading(this, this.w49_1.j4a(165, [Companion_instance_71.i45(this.y49_1).m(), get_entries_22().m()]));
   var _iterator__ex2g4s_1 = get_entries_22().i();
   while (_iterator__ex2g4s_1.j()) {
     var t = _iterator__ex2g4s_1.k();
-    entry(this, BookPages_instance.h46(t), t.u42(this.x49_1), this.v49_1.i4a(162, []), this.v49_1.i4a(BookPages_instance.i46(t), [t.s42_1]), VOID, countMark(this, t));
+    entry(this, BookPages_instance.h46(t), t.u42(this.y49_1), this.w49_1.j4a(168, []), this.w49_1.j4a(BookPages_instance.i46(t), [t.s42_1]), VOID, countMark(this, t));
   }
-  this.g4a_1 = element('div', 'card full book', [element('h2', '', [this.v49_1.i4a(157, [])]), element('div', 'spread', [this.d4a_1, this.c4a_1]), this.w49_1.c48(this.v49_1.i4a(163, []), onDone)]);
+  this.h4a_1 = element('div', 'card full book', [element('h2', '', [this.w49_1.j4a(163, [])]), element('div', 'spread', [this.e4a_1, this.d4a_1]), this.x49_1.c48(this.w49_1.j4a(169, []), onDone)]);
 }
 function _set_screen__2uas45($this, value) {
-  $this.z48_1 = value;
+  $this.a49_1 = value;
   $this.j48_1.g14_1 = value.equals(Screen_FRIENDS_getInstance());
   if (!value.equals(Screen_VILLAGE_getInstance()))
     $this.j48_1.h14_1 = null;
@@ -50390,25 +50411,29 @@ function commandFor($this, code) {
   }
 }
 function _get_tapToChoose__touvi4($this) {
-  var tmp0_safe_receiver = $this.b49_1;
+  var tmp0_safe_receiver = $this.c49_1;
   var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.f1p_1;
   return (tmp1_safe_receiver == null ? null : tmp1_safe_receiver.y1o_1) === true;
 }
 function updateControls($this) {
   var tmp;
-  if ($this.z48_1.equals(Screen_PLAYING_getInstance()) || $this.z48_1.equals(Screen_COUNTDOWN_getInstance())) {
-    var tmp0_safe_receiver = $this.b49_1;
+  if ($this.a49_1.equals(Screen_PLAYING_getInstance()) || $this.a49_1.equals(Screen_COUNTDOWN_getInstance())) {
+    var tmp0_safe_receiver = $this.c49_1;
     var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.f1p_1;
     tmp = !((tmp1_safe_receiver == null ? null : tmp1_safe_receiver.a1p()) === true);
   } else {
     tmp = false;
   }
-  $this.p48_1.u49(tmp, $this.h48_1.u41_1);
-  $this.n48_1.n4b(get_touchScreen() && !$this.h48_1.u41_1.f41_1);
+  $this.p48_1.v49(tmp, $this.h48_1.u41_1);
+  $this.n48_1.o4b(get_touchScreen() && !$this.h48_1.u41_1.f41_1);
 }
 function goBack($this) {
+  if ($this.y48_1 && $this.a49_1.equals(Screen_HOME_getInstance())) {
+    $this.p4b();
+    return Unit_instance;
+  }
   if ($this.x48_1) {
-    $this.o4b();
+    $this.q4b();
     return Unit_instance;
   }
   var tmp0_safe_receiver = $this.v48_1;
@@ -50419,46 +50444,46 @@ function goBack($this) {
     openFriends($this, tmp0_safe_receiver);
     return Unit_instance;
   }
-  var tmp1_subject = Navigation_instance.h47($this.z48_1);
+  var tmp1_subject = Navigation_instance.h47($this.a49_1);
   switch (tmp1_subject == null ? -1 : tmp1_subject.k1_1) {
     case 4:
       pause($this);
       break;
     case 1:
-      $this.p4b();
+      $this.r4b();
       break;
     case 3:
       rollUp($this);
       break;
     case 0:
-      $this.q4b();
+      $this.s4b();
       break;
     case 11:
-      $this.r4b();
+      $this.t4b();
       break;
     case 12:
-      $this.s4b($this.d49_1);
+      $this.u4b($this.e49_1);
       break;
     default:
       break;
   }
 }
 function onHud($this, snapshot) {
-  if (!(snapshot.p2q_1 === $this.f49_1))
+  if (!(snapshot.p2q_1 === $this.g49_1))
     return Unit_instance;
-  $this.a49_1 = snapshot;
-  $this.n48_1.t4b(snapshot);
+  $this.b49_1 = snapshot;
+  $this.n48_1.v4b(snapshot);
   follow_1($this, snapshot);
 }
 function onMini($this, snapshot) {
-  if (!(snapshot.h2r() === $this.f49_1))
+  if (!(snapshot.h2r() === $this.g49_1))
     return Unit_instance;
-  $this.c49_1 = snapshot;
-  $this.o48_1.f4c(snapshot);
+  $this.d49_1 = snapshot;
+  $this.o48_1.h4c(snapshot);
   followMini($this, snapshot);
 }
 function followMini($this, snapshot) {
-  var tmp0_elvis_lhs = $this.b49_1;
+  var tmp0_elvis_lhs = $this.c49_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -50466,7 +50491,7 @@ function followMini($this, snapshot) {
     tmp = tmp0_elvis_lhs;
   }
   var choice = tmp;
-  if (!$this.z48_1.equals(Screen_PLAYING_getInstance()) || !snapshot.i2r())
+  if (!$this.a49_1.equals(Screen_PLAYING_getInstance()) || !snapshot.i2r())
     return Unit_instance;
   var tmp_0;
   if (isInterface(snapshot, PairSnapshot)) {
@@ -50477,7 +50502,7 @@ function followMini($this, snapshot) {
   if (tmp_0) {
     _set_screen__2uas45($this, Screen_MINI_WON_getInstance());
     $this.k48_1.jd(Sfx_NEW_BEST_getInstance());
-    $this.o48_1.g4c(false);
+    $this.o48_1.i4c(false);
     // Inline function 'kotlin.collections.map' call
     var this_0 = snapshot.o2s();
     // Inline function 'kotlin.collections.mapTo' call
@@ -50485,21 +50510,21 @@ function followMini($this, snapshot) {
     var _iterator__ex2g4s = this_0.i();
     while (_iterator__ex2g4s.j()) {
       var item = _iterator__ex2g4s.k();
-      var tmp$ret$2 = $this.q48_1.h4c_1.i4a(MiniWords_instance.a3k(item), []);
+      var tmp$ret$2 = $this.q48_1.j4c_1.j4a(MiniWords_instance.a3k(item), []);
       destination.h(tmp$ret$2);
     }
     var names = destination;
-    var tmp_1 = $this.q48_1.h4c_1;
+    var tmp_1 = $this.q48_1.j4c_1;
     var tmp_2 = MiniWords_instance.x46(snapshot);
     var tmp1_elvis_lhs = snapshot.tm();
-    $this.q48_1.l4c(choice, tmp_1.i4a(tmp_2, [names.p(tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs)]), $this.q48_1.h4c_1.i4a(MiniWords_instance.w46(snapshot), [names.p(0), snapshot.p2s().p(0), names.p(1), snapshot.p2s().p(1)]));
+    $this.q48_1.n4c(choice, tmp_1.j4a(tmp_2, [names.p(tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs)]), $this.q48_1.j4c_1.j4a(MiniWords_instance.w46(snapshot), [names.p(0), snapshot.p2s().p(0), names.p(1), snapshot.p2s().p(1)]));
     return Unit_instance;
   }
   var pays = Progress_instance.v42($this.h48_1, choice.f1p_1, today($this));
   saveData($this, Progress_instance.w42($this.h48_1, choice, snapshot.lp(), today($this)));
   $this.k48_1.jd(Sfx_NEW_BEST_getInstance());
   _set_screen__2uas45($this, Screen_MINI_WON_getInstance());
-  $this.o48_1.g4c(false);
+  $this.o48_1.i4c(false);
   var tmp_3 = snapshot.lp();
   var tmp_4 = snapshot.j2r();
   // Inline function 'kotlin.takeIf' call
@@ -50511,17 +50536,17 @@ function followMini($this, snapshot) {
     tmp_5 = null;
   }
   var tmp$ret$3 = tmp_5;
-  $this.q48_1.m4c(choice, tmp_3, tmp_4, tmp$ret$3);
+  $this.q48_1.o4c(choice, tmp_3, tmp_4, tmp$ret$3);
 }
 function follow_1($this, snapshot) {
-  if (!$this.z48_1.equals(Screen_PLAYING_getInstance()))
+  if (!$this.a49_1.equals(Screen_PLAYING_getInstance()))
     return Unit_instance;
   var scroll = snapshot.e2r_1;
   if (scroll == null) {
     if (snapshot.r2q_1.equals(State_OVER_getInstance())) {
       gameOver($this, snapshot);
     }
-  } else if (scroll === $this.e49_1) {
+  } else if (scroll === $this.f49_1) {
     $this.j48_1.l15(scroll);
   } else {
     _set_screen__2uas45($this, Screen_SCROLL_getInstance());
@@ -50529,18 +50554,18 @@ function follow_1($this, snapshot) {
       saveData($this, $this.h48_1.f42(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, plus_2($this.h48_1.a42_1, scroll)));
     }
     $this.k48_1.jd(Sfx_PAPER_getInstance());
-    $this.r48_1.x4c(scroll);
+    $this.r48_1.z4c(scroll);
   }
 }
 function _get_runGoing__5arhj0($this) {
   var tmp;
-  if ($this.z48_1.equals(Screen_PLAYING_getInstance()) || $this.z48_1.equals(Screen_COUNTDOWN_getInstance())) {
+  if ($this.a49_1.equals(Screen_PLAYING_getInstance()) || $this.a49_1.equals(Screen_COUNTDOWN_getInstance())) {
     tmp = true;
   } else {
     var tmp_0;
-    if ($this.z48_1.equals(Screen_SCROLL_getInstance())) {
-      var tmp0_safe_receiver = $this.a49_1;
-      tmp_0 = (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.e2r_1) === $this.e49_1;
+    if ($this.a49_1.equals(Screen_SCROLL_getInstance())) {
+      var tmp0_safe_receiver = $this.b49_1;
+      tmp_0 = (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.e2r_1) === $this.f49_1;
     } else {
       tmp_0 = false;
     }
@@ -50549,10 +50574,10 @@ function _get_runGoing__5arhj0($this) {
   return tmp;
 }
 function _get_inRun__g2zvyt($this) {
-  return $this.z48_1.equals(Screen_PLAYING_getInstance()) || $this.z48_1.equals(Screen_SCROLL_getInstance()) || $this.z48_1.equals(Screen_COUNTDOWN_getInstance()) || $this.z48_1.equals(Screen_PAUSED_getInstance());
+  return $this.a49_1.equals(Screen_PLAYING_getInstance()) || $this.a49_1.equals(Screen_SCROLL_getInstance()) || $this.a49_1.equals(Screen_COUNTDOWN_getInstance()) || $this.a49_1.equals(Screen_PAUSED_getInstance());
 }
 function rollUp($this) {
-  var tmp0_elvis_lhs = $this.a49_1;
+  var tmp0_elvis_lhs = $this.b49_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -50560,11 +50585,11 @@ function rollUp($this) {
     tmp = tmp0_elvis_lhs;
   }
   var snapshot = tmp;
-  if (!$this.z48_1.equals(Screen_SCROLL_getInstance()) || !$this.r48_1.w4c_1 || $this.s48_1.k4d_1)
+  if (!$this.a49_1.equals(Screen_SCROLL_getInstance()) || !$this.r48_1.y4c_1 || $this.s48_1.m4d_1)
     return Unit_instance;
-  $this.e49_1 = snapshot.e2r_1;
+  $this.f49_1 = snapshot.e2r_1;
   $this.k48_1.jd(Sfx_PAPER_getInstance(), 0.55);
-  $this.r48_1.l4d(WebGame$rollUp$lambda(snapshot, $this));
+  $this.r48_1.n4d(WebGame$rollUp$lambda(snapshot, $this));
 }
 function gameOver($this, snapshot) {
   var talesBefore = Companion_instance_71.i45($this.h48_1);
@@ -50578,7 +50603,7 @@ function gameOver($this, snapshot) {
   }
   $this.k48_1.jd(tmp);
   _set_screen__2uas45($this, Screen_GAME_OVER_getInstance());
-  $this.n48_1.g4c(false);
+  $this.n48_1.i4c(false);
   var tmp2_elvis_lhs = result == null ? null : result.i42_1;
   var tmp_0 = tmp2_elvis_lhs == null ? Progress_instance.k42($this.h48_1, snapshot.q2q_1) : tmp2_elvis_lhs;
   var tmp_1 = (result == null ? null : result.h42_1) === true;
@@ -50598,7 +50623,7 @@ function gameOver($this, snapshot) {
     }
     tmp_3 = tmp_4;
   }
-  $this.q48_1.m4d(new RunSummary(snapshot.w2q_1, snapshot.s2q_1, tmp_0, tmp_1, snapshot.v2q_1, snapshot.x2q_1, tmp_2, tmp_3));
+  $this.q48_1.o4d(new RunSummary(snapshot.w2q_1, snapshot.s2q_1, tmp_0, tmp_1, snapshot.v2q_1, snapshot.x2q_1, tmp_2, tmp_3));
 }
 function saveJourney($this) {
   if ($this.i48_1)
@@ -50610,11 +50635,11 @@ function saveJourney($this) {
 }
 function recordRun($this, snapshot) {
   var tmp;
-  if (snapshot.p2q_1 === $this.g49_1 || (snapshot.s2q_1 === 0 && snapshot.v2q_1.l())) {
-    $this.g49_1 = snapshot.p2q_1;
+  if (snapshot.p2q_1 === $this.h49_1 || (snapshot.s2q_1 === 0 && snapshot.v2q_1.l())) {
+    $this.h49_1 = snapshot.p2q_1;
     tmp = null;
   } else {
-    $this.g49_1 = snapshot.p2q_1;
+    $this.h49_1 = snapshot.p2q_1;
     // Inline function 'kotlin.also' call
     var this_0 = Progress_instance.l42($this.h48_1, snapshot.q2q_1, snapshot.s2q_1, snapshot.v2q_1, snapshot.x2q_1, snapshot.c2r_1, snapshot.d2r_1, snapshot.f2r_1);
     saveData($this, this_0.g42_1);
@@ -50623,14 +50648,14 @@ function recordRun($this, snapshot) {
   return tmp;
 }
 function recordRunInProgress($this) {
-  var tmp0_safe_receiver = $this.a49_1;
+  var tmp0_safe_receiver = $this.b49_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.takeIf' call
     var tmp_0;
-    if (tmp0_safe_receiver.p2q_1 === $this.f49_1) {
+    if (tmp0_safe_receiver.p2q_1 === $this.g49_1) {
       tmp_0 = tmp0_safe_receiver;
     } else {
       tmp_0 = null;
@@ -50667,13 +50692,13 @@ function updateMissions($this) {
 }
 function startFreshRun($this) {
   updateMissions($this);
-  $this.f49_1 = $this.j48_1.m15($this.h48_1.o41_1);
-  $this.b49_1 = null;
+  $this.g49_1 = $this.j48_1.m15($this.h48_1.o41_1);
   $this.c49_1 = null;
-  $this.o48_1.g4c(false);
-  $this.a49_1 = null;
-  $this.e49_1 = null;
-  $this.n48_1.n4d($this.h48_1.l41_1);
+  $this.d49_1 = null;
+  $this.o48_1.i4c(false);
+  $this.b49_1 = null;
+  $this.f49_1 = null;
+  $this.n48_1.p4d($this.h48_1.l41_1);
 }
 function saveData($this, updated) {
   $this.h48_1 = updated;
@@ -50683,16 +50708,16 @@ function pause($this) {
   if (!_get_runGoing__5arhj0($this))
     return Unit_instance;
   $this.j48_1.i14_1 = true;
-  $this.r48_1.o4d();
+  $this.r48_1.q4d();
   _set_screen__2uas45($this, Screen_PAUSED_getInstance());
-  $this.o48_1.g4c(false);
-  $this.q48_1.p4d($this.h48_1);
+  $this.o48_1.i4c(false);
+  $this.q48_1.r4d($this.h48_1);
 }
 function openFriends($this, focus, message) {
   message = message === VOID ? null : message;
   $this.v48_1 = null;
   _set_screen__2uas45($this, Screen_FRIENDS_getInstance());
-  $this.q48_1.q4d($this.h48_1, focus, message);
+  $this.q48_1.s4d($this.h48_1, focus, message);
 }
 function openVillage($this, message, cheer) {
   cheer = cheer === VOID ? false : cheer;
@@ -50705,23 +50730,23 @@ function openVillage($this, message, cheer) {
   var tmp0_safe_receiver = $this.j48_1.h14_1;
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.g1y_1;
   tmp.h14_1 = new VillageView(tmp_0, tmp_1, tmp_2, (tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs) + (cheer ? 1 : 0) | 0);
-  $this.q48_1.r4d($this.h48_1, $this.w48_1, message);
+  $this.q48_1.t4d($this.h48_1, $this.w48_1, message);
 }
 function showHud($this) {
-  $this.n48_1.g4c($this.b49_1 == null);
-  $this.o48_1.g4c(!($this.b49_1 == null));
+  $this.n48_1.i4c($this.c49_1 == null);
+  $this.o48_1.i4c(!($this.c49_1 == null));
 }
 function useLanguage($this) {
   var words = new Words($this.h48_1.p41_1);
-  get_document().documentElement.lang = words.h4a_1 ? 'ms' : 'en';
-  $this.n48_1.s4d(words);
-  $this.o48_1.s4d(words);
-  $this.q48_1.h4c_1 = words;
-  $this.r48_1.n4c_1 = words;
-  $this.s48_1.s4d(words);
+  get_document().documentElement.lang = words.i4a_1 ? 'ms' : 'en';
+  $this.n48_1.u4d(words);
+  $this.o48_1.u4d(words);
+  $this.q48_1.j4c_1 = words;
+  $this.r48_1.p4c_1 = words;
+  $this.s48_1.u4d(words);
 }
 function Companion_77() {
-  this.t4d_1 = 0.55;
+  this.v4d_1 = 0.55;
 }
 var Companion_instance_77;
 function Companion_getInstance_76() {
@@ -50785,7 +50810,7 @@ function WebGame$pause$ref(p0) {
 function WebGame$pad$lambda(this$0) {
   return function (command) {
     var tmp;
-    if (this$0.z48_1.equals(Screen_PLAYING_getInstance())) {
+    if (this$0.a49_1.equals(Screen_PLAYING_getInstance())) {
       this$0.j48_1.i15(command);
       tmp = Unit_instance;
     }
@@ -50810,7 +50835,7 @@ function WebGame$rollUp$lambda$lambda(this$0) {
 }
 function WebGame$resume$ref(p0) {
   return constructCallableReference(function () {
-    p0.p4b();
+    p0.r4b();
     return Unit_instance;
   }, 0, 0, 6, 'resume', [p0]);
 }
@@ -50818,12 +50843,12 @@ function WebGame$rollUp$lambda($snapshot, this$0) {
   return function () {
     var tmp;
     if ($snapshot.r2q_1.equals(State_OVER_getInstance())) {
-      this$0.p4b();
+      this$0.r4b();
       tmp = Unit_instance;
     } else {
       _set_screen__2uas45(this$0, Screen_COUNTDOWN_getInstance());
       var tmp_0 = WebGame$rollUp$lambda$lambda(this$0);
-      this$0.r48_1.u4d(tmp_0, WebGame$resume$ref(this$0));
+      this$0.r48_1.w4d(tmp_0, WebGame$resume$ref(this$0));
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -50876,39 +50901,40 @@ function WebGame(parent, testJourney, testSeed) {
   this.v48_1 = null;
   this.w48_1 = Building_POKOK_getInstance();
   this.x48_1 = false;
-  this.y48_1 = Fruit_DURIAN_getInstance();
-  this.z48_1 = Screen_HOME_getInstance();
-  this.a49_1 = null;
+  this.y48_1 = false;
+  this.z48_1 = Fruit_DURIAN_getInstance();
+  this.a49_1 = Screen_HOME_getInstance();
   this.b49_1 = null;
   this.c49_1 = null;
-  this.d49_1 = MiniGame_COUNT_getInstance();
-  this.e49_1 = null;
-  this.f49_1 = 0;
-  this.g49_1 = -1;
+  this.d49_1 = null;
+  this.e49_1 = MiniGame_COUNT_getInstance();
+  this.f49_1 = null;
+  this.g49_1 = 0;
+  this.h49_1 = -1;
   useLanguage(this);
   this.l48_1.a2v_1 = this.h48_1.q41_1.c41_1;
-  this.q4b();
+  this.s4b();
   if (get_document().hidden != true) {
     this.k48_1.cg(true);
-    this.s48_1.p4b();
+    this.s48_1.r4b();
   }
-  this.h49_1 = new RaceKeys();
-  this.i49_1 = new SwipeMapper(28.0, 14.0);
-  this.j49_1 = null;
+  this.i49_1 = new RaceKeys();
+  this.j49_1 = new SwipeMapper(28.0, 14.0);
+  this.k49_1 = null;
 }
-protoOf(WebGame).k49 = function () {
+protoOf(WebGame).l49 = function () {
   return this.h48_1.q41_1.c41_1 ? Graphics_HD1080_getInstance().b41_1 : this.h48_1.q41_1.b41_1;
 };
-protoOf(WebGame).m49 = function (code, repeat) {
-  if (this.s48_1.k4d_1)
-    return code === 'Escape' || moveFocusBy(this, code, this.s48_1.f4d_1);
+protoOf(WebGame).n49 = function (code, repeat) {
+  if (this.s48_1.m4d_1)
+    return code === 'Escape' || moveFocusBy(this, code, this.s48_1.h4d_1);
   if (code === 'Escape') {
     if (!repeat) {
       goBack(this);
     }
     return true;
   }
-  if (this.z48_1.equals(Screen_SCROLL_getInstance())) {
+  if (this.a49_1.equals(Screen_SCROLL_getInstance())) {
     switch (code) {
       case 'Enter':
       case 'NumpadEnter':
@@ -50920,20 +50946,20 @@ protoOf(WebGame).m49 = function (code, repeat) {
         break;
       case 'ArrowUp':
       case 'KeyW':
-        this.r48_1.v4d(-1);
+        this.r48_1.x4d(-1);
         break;
       case 'ArrowDown':
       case 'KeyS':
-        this.r48_1.v4d(1);
+        this.r48_1.x4d(1);
         break;
       default:
         return !(commandFor(this, code) == null);
     }
     return true;
   }
-  if (this.z48_1.equals(Screen_COUNTDOWN_getInstance()))
+  if (this.a49_1.equals(Screen_COUNTDOWN_getInstance()))
     return !(commandFor(this, code) == null);
-  if (this.z48_1.equals(Screen_PLAYING_getInstance())) {
+  if (this.a49_1.equals(Screen_PLAYING_getInstance())) {
     var tmp1_elvis_lhs = commandFor(this, code);
     var tmp;
     if (tmp1_elvis_lhs == null) {
@@ -50945,16 +50971,16 @@ protoOf(WebGame).m49 = function (code, repeat) {
     if (!repeat) {
       var tmp_0;
       var tmp_1;
-      var tmp2_safe_receiver = this.b49_1;
+      var tmp2_safe_receiver = this.c49_1;
       var tmp3_safe_receiver = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.f1p_1;
       if ((tmp3_safe_receiver == null ? null : tmp3_safe_receiver.b1p()) === true) {
-        var tmp4_safe_receiver = this.b49_1;
+        var tmp4_safe_receiver = this.c49_1;
         tmp_1 = (tmp4_safe_receiver == null ? null : tmp4_safe_receiver.h1p_1) === true;
       } else {
         tmp_1 = false;
       }
       if (tmp_1) {
-        tmp_0 = this.h49_1.s20(0, command);
+        tmp_0 = this.i49_1.s20(0, command);
       } else {
         tmp_0 = command;
       }
@@ -50968,12 +50994,12 @@ protoOf(WebGame).m49 = function (code, repeat) {
     }
     return true;
   }
-  return moveFocusBy(this, code, this.q48_1.k4c_1);
+  return moveFocusBy(this, code, this.q48_1.m4c_1);
 };
-protoOf(WebGame).n49 = function (type, pointer, x, y) {
+protoOf(WebGame).o49 = function (type, pointer, x, y) {
   var tmp;
-  if (this.z48_1.equals(Screen_PLAYING_getInstance())) {
-    var tmp0_safe_receiver = this.b49_1;
+  if (this.a49_1.equals(Screen_PLAYING_getInstance())) {
+    var tmp0_safe_receiver = this.c49_1;
     var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.f1p_1;
     tmp = (tmp1_safe_receiver == null ? null : tmp1_safe_receiver.b1p()) === true;
   } else {
@@ -50987,20 +51013,20 @@ protoOf(WebGame).n49 = function (type, pointer, x, y) {
     }
     return Unit_instance;
   }
-  if (!this.z48_1.equals(Screen_PLAYING_getInstance()) || (this.h48_1.u41_1.f41_1 && !_get_tapToChoose__touvi4(this))) {
-    this.i49_1.c21();
-    this.j49_1 = null;
+  if (!this.a49_1.equals(Screen_PLAYING_getInstance()) || (this.h48_1.u41_1.f41_1 && !_get_tapToChoose__touvi4(this))) {
+    this.j49_1.c21();
+    this.k49_1 = null;
     return Unit_instance;
   }
-  if (type === 'pointerdown' && this.j49_1 == null) {
-    this.j49_1 = pointer;
-    this.i49_1.z20(x, y);
+  if (type === 'pointerdown' && this.k49_1 == null) {
+    this.k49_1 = pointer;
+    this.j49_1.z20(x, y);
   }
-  if (!(pointer === this.j49_1))
+  if (!(pointer === this.k49_1))
     return Unit_instance;
   switch (type) {
     case 'pointermove':
-      var tmp3_safe_receiver = this.i49_1.a21(x, y);
+      var tmp3_safe_receiver = this.j49_1.a21(x, y);
       if (tmp3_safe_receiver == null)
         null;
       else {
@@ -51010,8 +51036,8 @@ protoOf(WebGame).n49 = function (type, pointer, x, y) {
 
       break;
     case 'pointerup':
-      this.j49_1 = null;
-      var tmp4_safe_receiver = this.i49_1.b21(x, y);
+      this.k49_1 = null;
+      var tmp4_safe_receiver = this.j49_1.b21(x, y);
       if (tmp4_safe_receiver == null)
         null;
       else {
@@ -51028,12 +51054,12 @@ protoOf(WebGame).n49 = function (type, pointer, x, y) {
 
       break;
     case 'pointercancel':
-      this.j49_1 = null;
-      this.i49_1.c21();
+      this.k49_1 = null;
+      this.j49_1.c21();
       break;
   }
 };
-protoOf(WebGame).p49 = function () {
+protoOf(WebGame).q49 = function () {
   if (_get_runGoing__5arhj0(this)) {
     pause(this);
   }
@@ -51041,52 +51067,52 @@ protoOf(WebGame).p49 = function () {
   this.s48_1.ld();
   this.k48_1.cg(false);
 };
-protoOf(WebGame).o49 = function () {
+protoOf(WebGame).p49 = function () {
   this.l48_1.n33();
-  if (this.z48_1.equals(Screen_HOME_getInstance()) && !this.s48_1.k4d_1 && !Companion_getInstance_34().s1p(today(this), this.h48_1.b42_1).equals(this.h48_1.b42_1)) {
-    this.q4b();
+  if (this.a49_1.equals(Screen_HOME_getInstance()) && !this.s48_1.m4d_1 && !Companion_getInstance_34().s1p(today(this), this.h48_1.b42_1).equals(this.h48_1.b42_1)) {
+    this.s4b();
   }
-  this.s48_1.p4b();
-  this.k48_1.cg(!this.s48_1.k4d_1);
+  this.s48_1.r4b();
+  this.k48_1.cg(!this.s48_1.m4d_1);
 };
-protoOf(WebGame).q49 = function () {
+protoOf(WebGame).r49 = function () {
   if (_get_inRun__g2zvyt(this)) {
     recordRunInProgress(this);
   }
   this.s48_1.ld();
 };
-protoOf(WebGame).r49 = function () {
-  if (!this.s48_1.k4d_1) {
-    this.q4b();
+protoOf(WebGame).s49 = function () {
+  if (!this.s48_1.m4d_1) {
+    this.s4b();
   }
-  this.o49();
+  this.p49();
 };
-protoOf(WebGame).l49 = function () {
+protoOf(WebGame).m49 = function () {
   return Speaker_getInstance().o47();
 };
-protoOf(WebGame).w4d = function () {
+protoOf(WebGame).y4d = function () {
   recordRunInProgress(this);
   this.j48_1.f14_1 = this.h48_1.n41_1;
   startFreshRun(this);
   _set_screen__2uas45(this, Screen_PLAYING_getInstance());
-  this.r48_1.o4d();
-  this.q48_1.o4d();
-  this.n48_1.g4c(true);
+  this.r48_1.q4d();
+  this.q48_1.q4d();
+  this.n48_1.i4c(true);
 };
-protoOf(WebGame).p4b = function () {
+protoOf(WebGame).r4b = function () {
   this.j48_1.i14_1 = false;
   _set_screen__2uas45(this, Screen_PLAYING_getInstance());
-  this.r48_1.o4d();
-  this.q48_1.o4d();
+  this.r48_1.q4d();
+  this.q48_1.q4d();
   showHud(this);
-  var tmp0_safe_receiver = this.a49_1;
+  var tmp0_safe_receiver = this.b49_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     follow_1(this, tmp0_safe_receiver);
   }
-  var tmp1_safe_receiver = this.c49_1;
+  var tmp1_safe_receiver = this.d49_1;
   if (tmp1_safe_receiver == null)
     null;
   else {
@@ -51094,7 +51120,7 @@ protoOf(WebGame).p4b = function () {
     followMini(this, tmp1_safe_receiver);
   }
 };
-protoOf(WebGame).q4b = function () {
+protoOf(WebGame).s4b = function () {
   this.x48_1 = false;
   if (_get_inRun__g2zvyt(this)) {
     recordRunInProgress(this);
@@ -51102,18 +51128,37 @@ protoOf(WebGame).q4b = function () {
   this.j48_1.f14_1 = this.h48_1.n41_1;
   startFreshRun(this);
   _set_screen__2uas45(this, Screen_HOME_getInstance());
-  this.r48_1.o4d();
-  this.n48_1.g4c(false);
-  this.q48_1.x4d(this.h48_1);
+  this.r48_1.q4d();
+  this.n48_1.i4c(false);
+  if (this.y48_1) {
+    this.q48_1.a4e();
+  } else {
+    this.q48_1.z4d(this.h48_1);
+  }
 };
-protoOf(WebGame).y4d = function () {
+protoOf(WebGame).b4e = function () {
+  this.y48_1 = true;
+  if (this.a49_1.equals(Screen_HOME_getInstance()) && !this.s48_1.m4d_1) {
+    this.s4b();
+  }
+};
+protoOf(WebGame).c4e = function () {
+  // Inline function 'kotlin.js.unsafeCast' call
+  get_window().location.reload();
+  return Unit_instance;
+};
+protoOf(WebGame).p4b = function () {
+  this.y48_1 = false;
+  this.s4b();
+};
+protoOf(WebGame).d4e = function () {
   var tmp0_elvis_lhs = this.v48_1;
   return openFriends(this, tmp0_elvis_lhs == null ? this.h48_1.n41_1 : tmp0_elvis_lhs);
 };
-protoOf(WebGame).z4d = function (friend) {
+protoOf(WebGame).e4e = function (friend) {
   this.j48_1.f14_1 = friend;
 };
-protoOf(WebGame).a4e = function (friend) {
+protoOf(WebGame).f4e = function (friend) {
   if (this.h48_1.m41_1.q(friend)) {
     var tmp0_elvis_lhs = Progress_instance.c43(this.h48_1, friend);
     var tmp;
@@ -51127,12 +51172,12 @@ protoOf(WebGame).a4e = function (friend) {
   } else if (Progress_instance.x42(this.h48_1, friend)) {
     this.v48_1 = friend;
     this.j48_1.f14_1 = friend;
-    this.q48_1.c4e(friend);
+    this.q48_1.h4e(friend);
   } else {
-    openFriends(this, friend, this.q48_1.b4e(82, this.h48_1.l41_1.q11(friend.y10_1)));
+    openFriends(this, friend, this.q48_1.g4e(82, this.h48_1.l41_1.q11(friend.y10_1)));
   }
 };
-protoOf(WebGame).d4e = function (friend) {
+protoOf(WebGame).i4e = function (friend) {
   var tmp0_elvis_lhs = Progress_instance.y42(this.h48_1, friend);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -51142,19 +51187,19 @@ protoOf(WebGame).d4e = function (friend) {
   }
   saveData(this, tmp);
   this.k48_1.jd(Sfx_NEW_BEST_getInstance());
-  openFriends(this, friend, this.q48_1.h4c_1.i4a(87, [this.q48_1.h4c_1.a3k(friend)]));
+  openFriends(this, friend, this.q48_1.j4c_1.j4a(87, [this.q48_1.j4c_1.a3k(friend)]));
 };
-protoOf(WebGame).o4b = function () {
+protoOf(WebGame).q4b = function () {
   return openVillage(this, null);
 };
-protoOf(WebGame).e4e = function (building) {
+protoOf(WebGame).j4e = function (building) {
   this.w48_1 = building;
   var tmp = this.j48_1;
   var tmp0_safe_receiver = this.j48_1.h14_1;
   tmp.h14_1 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i1y(VOID, VOID, building);
 };
-protoOf(WebGame).f4e = function (building) {
-  this.e4e(building);
+protoOf(WebGame).k4e = function (building) {
+  this.j4e(building);
   if (this.h48_1.d42_1.q(building)) {
     var tmp = this.j48_1;
     var tmp0_safe_receiver = this.j48_1.h14_1;
@@ -51168,12 +51213,12 @@ protoOf(WebGame).f4e = function (building) {
     tmp.h14_1 = tmp_0;
   } else if (Progress_instance.z42(this.h48_1, building)) {
     this.x48_1 = true;
-    this.q48_1.g4e(building);
+    this.q48_1.l4e(building);
   } else {
-    openVillage(this, this.q48_1.b4e(427, this.h48_1.l41_1.q11(building.b1y_1)));
+    openVillage(this, this.q48_1.g4e(433, this.h48_1.l41_1.q11(building.b1y_1)));
   }
 };
-protoOf(WebGame).h4e = function (building) {
+protoOf(WebGame).m4e = function (building) {
   var tmp0_elvis_lhs = Progress_instance.a43(this.h48_1, building);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -51184,15 +51229,15 @@ protoOf(WebGame).h4e = function (building) {
   saveData(this, tmp);
   this.k48_1.jd(Sfx_NEW_BEST_getInstance());
   var done = this.h48_1.d42_1.m() === get_entries_12().m();
-  var name = this.q48_1.h4c_1.i4a(VillageWords_instance.i47(building), []);
-  openVillage(this, done ? this.q48_1.h4c_1.i4a(431, []) : this.q48_1.h4c_1.i4a(430, [name]), true);
+  var name = this.q48_1.j4c_1.j4a(VillageWords_instance.i47(building), []);
+  openVillage(this, done ? this.q48_1.j4c_1.j4a(437, []) : this.q48_1.j4c_1.j4a(436, [name]), true);
 };
-protoOf(WebGame).i4e = function () {
+protoOf(WebGame).n4e = function () {
   _set_screen__2uas45(this, Screen_SHOP_getInstance());
-  this.q48_1.j4e(this.h48_1, this.y48_1);
+  this.q48_1.o4e(this.h48_1, this.z48_1);
 };
-protoOf(WebGame).k4e = function (want, pay) {
-  this.y48_1 = want;
+protoOf(WebGame).p4e = function (want, pay) {
+  this.z48_1 = want;
   var tmp0_elvis_lhs = Shop_getInstance().t1u(pay, want);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -51203,21 +51248,21 @@ protoOf(WebGame).k4e = function (want, pay) {
   var trade = tmp;
   var traded = Progress_instance.b43(this.h48_1, trade);
   if (traded == null) {
-    this.q48_1.l4e(this.h48_1, want, pay, this.q48_1.b4e(68, this.h48_1.l41_1.q11(trade.o1u_1)));
+    this.q48_1.q4e(this.h48_1, want, pay, this.q48_1.g4e(68, this.h48_1.l41_1.q11(trade.o1u_1)));
     return Unit_instance;
   }
   saveData(this, traded);
   this.k48_1.jd(Sfx_FRUIT_getInstance());
-  this.q48_1.j4e(this.h48_1, want, pay);
+  this.q48_1.o4e(this.h48_1, want, pay);
 };
-protoOf(WebGame).r4b = function () {
+protoOf(WebGame).t4b = function () {
   _set_screen__2uas45(this, Screen_MINI_GAMES_getInstance());
-  this.m4e(new MiniChoice(this.d49_1, MiniLevel_EASY_getInstance()));
-  this.q48_1.n4e(this.h48_1, this.d49_1);
+  this.r4e(new MiniChoice(this.e49_1, MiniLevel_EASY_getInstance()));
+  this.q48_1.s4e(this.h48_1, this.e49_1);
 };
-protoOf(WebGame).s4b = function (game) {
+protoOf(WebGame).u4b = function (game) {
   _set_screen__2uas45(this, Screen_MINI_LEVELS_getInstance());
-  var tmp0_safe_receiver = this.b49_1;
+  var tmp0_safe_receiver = this.c49_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -51233,57 +51278,57 @@ protoOf(WebGame).s4b = function (game) {
   }
   var tmp1_elvis_lhs = tmp;
   var played = tmp1_elvis_lhs == null ? new MiniChoice(game, MiniLevel_EASY_getInstance()) : tmp1_elvis_lhs;
-  this.d49_1 = game;
-  this.m4e(played);
-  this.q48_1.o4e(this.h48_1, game, Progress_instance.v42(this.h48_1, game, today(this)), played);
+  this.e49_1 = game;
+  this.r4e(played);
+  this.q48_1.t4e(this.h48_1, game, Progress_instance.v42(this.h48_1, game, today(this)), played);
 };
-protoOf(WebGame).m4e = function (choice) {
-  if (!this.z48_1.g47())
+protoOf(WebGame).r4e = function (choice) {
+  if (!this.a49_1.g47())
     return Unit_instance;
   this.j48_1.f14_1 = this.h48_1.n41_1;
   this.j48_1.p14_1 = choice;
 };
-protoOf(WebGame).p4e = function (choice) {
+protoOf(WebGame).u4e = function (choice) {
   this.j48_1.f14_1 = this.h48_1.n41_1;
-  this.f49_1 = this.j48_1.h15(choice);
-  this.b49_1 = choice;
-  this.a49_1 = null;
-  this.c49_1 = null;
-  this.e49_1 = null;
+  this.g49_1 = this.j48_1.h15(choice);
+  this.c49_1 = choice;
+  this.b49_1 = null;
+  this.d49_1 = null;
+  this.f49_1 = null;
   _set_screen__2uas45(this, Screen_PLAYING_getInstance());
-  this.r48_1.o4d();
-  this.q48_1.o4d();
+  this.r48_1.q4d();
+  this.q48_1.q4d();
   showHud(this);
 };
-protoOf(WebGame).q4e = function () {
-  var tmp0_safe_receiver = this.b49_1;
+protoOf(WebGame).v4e = function () {
+  var tmp0_safe_receiver = this.c49_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    this.p4e(tmp0_safe_receiver);
+    this.u4e(tmp0_safe_receiver);
     tmp = Unit_instance;
   }
   var tmp1_elvis_lhs = tmp;
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
-    this.w4d();
+    this.y4d();
     tmp_0 = Unit_instance;
   } else {
     tmp_0 = tmp1_elvis_lhs;
   }
   return tmp_0;
 };
-protoOf(WebGame).r4e = function () {
+protoOf(WebGame).w4e = function () {
   _set_screen__2uas45(this, Screen_BOOK_getInstance());
-  this.q48_1.s4e(this.h48_1);
+  this.q48_1.x4e(this.h48_1);
 };
-protoOf(WebGame).t4e = function () {
+protoOf(WebGame).y4e = function () {
   _set_screen__2uas45(this, Screen_SETTINGS_getInstance());
-  this.q48_1.u4e(this.h48_1);
+  this.q48_1.z4e(this.h48_1);
 };
-protoOf(WebGame).v4e = function (setting) {
+protoOf(WebGame).a4f = function (setting) {
   var tmp;
   switch (setting.k1_1) {
     case 0:
@@ -51330,7 +51375,7 @@ protoOf(WebGame).v4e = function (setting) {
       this.k48_1.sd(this.h48_1.s41_1);
       break;
     case 5:
-      this.s48_1.w4e(this.h48_1.t41_1);
+      this.s48_1.b4f(this.h48_1.t41_1);
       break;
     case 6:
       updateControls(this);
@@ -51339,16 +51384,16 @@ protoOf(WebGame).v4e = function (setting) {
       noWhenBranchMatchedException();
       break;
   }
-  if (this.z48_1.equals(Screen_PAUSED_getInstance())) {
-    this.q48_1.y4e(this.h48_1, setting);
+  if (this.a49_1.equals(Screen_PAUSED_getInstance())) {
+    this.q48_1.d4f(this.h48_1, setting);
   } else {
-    this.q48_1.x4e(this.h48_1, setting);
+    this.q48_1.c4f(this.h48_1, setting);
   }
 };
-protoOf(WebGame).z4e = function () {
+protoOf(WebGame).e4f = function () {
   return this.k48_1.jd(Sfx_TIMER_WARNING_getInstance());
 };
-protoOf(WebGame).a4f = function () {
+protoOf(WebGame).f4f = function () {
   this.u48_1 = _get_runGoing__5arhj0(this);
   if (_get_runGoing__5arhj0(this)) {
     pause(this);
@@ -51357,35 +51402,45 @@ protoOf(WebGame).a4f = function () {
   this.k48_1.cg(false);
   this.k48_1.jd(Sfx_TIMER_WARNING_getInstance());
 };
-protoOf(WebGame).b4f = function () {
+protoOf(WebGame).g4f = function () {
   this.k48_1.cg(true);
   if (this.u48_1) {
-    this.p4b();
+    this.r4b();
   } else {
-    if (!this.z48_1.equals(Screen_PAUSED_getInstance()))
+    if (!this.a49_1.equals(Screen_PAUSED_getInstance()))
       this.j48_1.i14_1 = false;
-    moveFocus(this.q48_1.k4c_1, 0, 0);
+    if (this.y48_1 && this.a49_1.equals(Screen_HOME_getInstance())) {
+      this.s4b();
+    } else {
+      moveFocus(this.q48_1.m4c_1, 0, 0);
+    }
   }
   this.u48_1 = false;
 };
-function Slot(fruit) {
-  this.c4f_1 = element('span', VOID, []);
-  this.d4f_1 = element('span', 'gain', []);
-  this.e4f_1 = fruitPicture(fruit);
-  this.f4f_1 = element('span', 'amount', [this.e4f_1, this.c4f_1, this.d4f_1]);
+function WebGame$onNewVersion$ref(p0) {
+  return constructCallableReference(function () {
+    p0.b4e();
+    return Unit_instance;
+  }, 0, 0, 7, 'onNewVersion', [p0]);
 }
-protoOf(Slot).g4f = function (gained) {
-  this.d4f_1.textContent = '+' + gained;
-  replay(this.d4f_1, 'rise');
-  replay(this.e4f_1, 'pop');
-  replay(this.c4f_1, 'pop');
+function Slot(fruit) {
+  this.h4f_1 = element('span', VOID, []);
+  this.i4f_1 = element('span', 'gain', []);
+  this.j4f_1 = fruitPicture(fruit);
+  this.k4f_1 = element('span', 'amount', [this.j4f_1, this.h4f_1, this.i4f_1]);
+}
+protoOf(Slot).l4f = function (gained) {
+  this.i4f_1.textContent = '+' + gained;
+  replay(this.i4f_1, 'rise');
+  replay(this.j4f_1, 'pop');
+  replay(this.h4f_1, 'pop');
 };
 function announceLandmark($this, hud) {
   var landmark = last_0(hud.x2q_1);
-  var stamp = lastOrNull(drop(hud.d2r_1, $this.f4b_1));
-  $this.t4a_1.replaceChildren(element('div', '', [$this.k4a_1.i4a(23, [$this.k4a_1.h4f(landmark)])]));
+  var stamp = lastOrNull(drop(hud.d2r_1, $this.g4b_1));
+  $this.u4a_1.replaceChildren(element('div', '', [$this.l4a_1.j4a(23, [$this.l4a_1.m4f(landmark)])]));
   if (!(stamp == null)) {
-    $this.t4a_1.append(element('div', 'new-stamp', [picture(stamp.b1w_1 ? 34 : 35), element('span', '', [$this.k4a_1.i4a(stamp.b1w_1 ? 244 : 243, [])])]));
+    $this.u4a_1.append(element('div', 'new-stamp', [picture(stamp.b1w_1 ? 34 : 35), element('span', '', [$this.l4a_1.j4a(stamp.b1w_1 ? 250 : 249, [])])]));
   }
   var tmp0_safe_receiver = hud.a2r_1;
   var tmp;
@@ -51406,40 +51461,40 @@ function announceLandmark($this, hud) {
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.t4a_1.append(element('div', 'weighed', [$this.k4a_1.i4a(35, [tmp1_safe_receiver.j1k_1, tmp1_safe_receiver.k1k_1])]));
+    $this.u4a_1.append(element('div', 'weighed', [$this.l4a_1.j4a(35, [tmp1_safe_receiver.j1k_1, tmp1_safe_receiver.k1k_1])]));
   }
   if (!(stamp == null))
-    $this.t4a_1.classList.add('long');
+    $this.u4a_1.classList.add('long');
   else
-    $this.t4a_1.classList.remove('long');
-  replay($this.t4a_1, 'announce');
+    $this.u4a_1.classList.remove('long');
+  replay($this.u4a_1, 'announce');
   return !(stamp == null);
 }
 function announceArea($this, area, delayMillis) {
-  $this.a4b_1 = null;
-  $this.w4a_1.textContent = $this.k4a_1.j4a(area);
-  $this.x4a_1.textContent = $this.k4a_1.i4f(area, $this.b4b_1);
-  replay($this.y4a_1, 'announce', delayMillis);
+  $this.b4b_1 = null;
+  $this.x4a_1.textContent = $this.l4a_1.k4a(area);
+  $this.y4a_1.textContent = $this.l4a_1.n4f(area, $this.c4b_1);
+  replay($this.z4a_1, 'announce', delayMillis);
 }
 function showFruit($this, total) {
-  var before = $this.l4b_1;
+  var before = $this.m4b_1;
   if (total.equals(before))
     return Unit_instance;
-  $this.l4b_1 = total;
+  $this.m4b_1 = total;
   var _iterator__ex2g4s = get_entries_4().i();
   while (_iterator__ex2g4s.j()) {
     var fruit = _iterator__ex2g4s.k();
-    var slot = $this.o4a_1.p(fruit.k1_1);
-    slot.c4f_1.textContent = total.k11(fruit).toString();
+    var slot = $this.p4a_1.p(fruit.k1_1);
+    slot.h4f_1.textContent = total.k11(fruit).toString();
     var gained = before == null ? 0 : total.k11(fruit) - before.k11(fruit) | 0;
     if (gained > 0) {
-      slot.g4f(gained);
+      slot.l4f(gained);
     }
   }
 }
 function Companion_78() {
-  this.j4f_1 = 3000;
-  this.k4f_1 = 4500;
+  this.o4f_1 = 3000;
+  this.p4f_1 = 4500;
 }
 var Companion_instance_78;
 function Companion_getInstance_77() {
@@ -51452,10 +51507,10 @@ function WebHud$lambda($onPause) {
   };
 }
 function WebHud(parent, words, onPause) {
-  this.k4a_1 = words;
-  this.l4a_1 = element('div', 'label', []);
-  this.m4a_1 = element('div', 'score', []);
-  this.n4a_1 = element('div', 'hearts', []);
+  this.l4a_1 = words;
+  this.m4a_1 = element('div', 'label', []);
+  this.n4a_1 = element('div', 'score', []);
+  this.o4a_1 = element('div', 'hearts', []);
   var tmp = this;
   // Inline function 'kotlin.collections.map' call
   var this_0 = get_entries_4();
@@ -51467,67 +51522,67 @@ function WebHud(parent, words, onPause) {
     var tmp$ret$2 = new Slot(item);
     destination.h(tmp$ret$2);
   }
-  tmp.o4a_1 = destination;
-  this.p4a_1 = element('span', VOID, []);
-  this.q4a_1 = element('div', 'amount latex', [picture(33), this.p4a_1]);
-  this.r4a_1 = element('button', 'pause', []);
-  this.s4a_1 = element('div', 'card hint', []);
-  this.t4a_1 = element('div', 'banner gold', []);
-  this.u4a_1 = element('div', 'banner gold low', []);
-  this.v4a_1 = element('div', 'banner gold low mission-done long', []);
-  this.w4a_1 = element('div', 'area', []);
-  this.x4a_1 = element('div', 'about', []);
-  this.y4a_1 = element('div', 'banner card', [this.w4a_1, this.x4a_1]);
-  this.z4a_1 = element('div', 'hud', []);
-  this.a4b_1 = null;
-  this.b4b_1 = true;
-  this.c4b_1 = -1;
-  this.d4b_1 = 0;
+  tmp.p4a_1 = destination;
+  this.q4a_1 = element('span', VOID, []);
+  this.r4a_1 = element('div', 'amount latex', [picture(33), this.q4a_1]);
+  this.s4a_1 = element('button', 'pause', []);
+  this.t4a_1 = element('div', 'card hint', []);
+  this.u4a_1 = element('div', 'banner gold', []);
+  this.v4a_1 = element('div', 'banner gold low', []);
+  this.w4a_1 = element('div', 'banner gold low mission-done long', []);
+  this.x4a_1 = element('div', 'area', []);
+  this.y4a_1 = element('div', 'about', []);
+  this.z4a_1 = element('div', 'banner card', [this.x4a_1, this.y4a_1]);
+  this.a4b_1 = element('div', 'hud', []);
+  this.b4b_1 = null;
+  this.c4b_1 = true;
+  this.d4b_1 = -1;
   this.e4b_1 = 0;
   this.f4b_1 = 0;
   this.g4b_1 = 0;
   this.h4b_1 = 0;
-  this.i4b_1 = true;
-  this.j4b_1 = false;
-  this.k4b_1 = Companion_getInstance_25().u10_1;
-  this.l4b_1 = null;
-  this.m4b_1 = false;
+  this.i4b_1 = 0;
+  this.j4b_1 = true;
+  this.k4b_1 = false;
+  this.l4b_1 = Companion_getInstance_25().u10_1;
+  this.m4b_1 = null;
+  this.n4b_1 = false;
   var fruit = element('div', 'basket', []);
-  var _iterator__ex2g4s_0 = this.o4a_1.i();
+  var _iterator__ex2g4s_0 = this.p4a_1.i();
   while (_iterator__ex2g4s_0.j()) {
     var slot = _iterator__ex2g4s_0.k();
-    fruit.append(slot.f4f_1);
+    fruit.append(slot.k4f_1);
   }
-  var top = element('div', 'top', [element('div', 'panel scores', [element('div', '', [this.l4a_1, this.m4a_1]), this.n4a_1]), element('div', 'panel fruits', [fruit, this.q4a_1]), this.r4a_1]);
-  this.r4a_1.type = 'button';
-  this.r4a_1.tabIndex = -1;
-  this.r4a_1.addEventListener('click', WebHud$lambda(onPause));
-  show(this.q4a_1, false);
-  this.z4a_1.append(top, this.t4a_1, this.y4a_1, this.u4a_1, this.v4a_1, this.s4a_1);
-  parent.append(this.z4a_1);
-  this.s4d(this.k4a_1);
-  this.g4c(false);
+  var top = element('div', 'top', [element('div', 'panel scores', [element('div', '', [this.m4a_1, this.n4a_1]), this.o4a_1]), element('div', 'panel fruits', [fruit, this.r4a_1]), this.s4a_1]);
+  this.s4a_1.type = 'button';
+  this.s4a_1.tabIndex = -1;
+  this.s4a_1.addEventListener('click', WebHud$lambda(onPause));
+  show(this.r4a_1, false);
+  this.a4b_1.append(top, this.u4a_1, this.z4a_1, this.v4a_1, this.w4a_1, this.t4a_1);
+  parent.append(this.a4b_1);
+  this.u4d(this.l4a_1);
+  this.i4c(false);
 }
-protoOf(WebHud).n4d = function (value) {
-  this.k4b_1 = value;
-  this.l4b_1 = null;
+protoOf(WebHud).p4d = function (value) {
+  this.l4b_1 = value;
+  this.m4b_1 = null;
 };
-protoOf(WebHud).n4b = function (value) {
-  this.m4b_1 = value;
-  this.s4a_1.textContent = this.k4a_1.l4f(value);
+protoOf(WebHud).o4b = function (value) {
+  this.n4b_1 = value;
+  this.t4a_1.textContent = this.l4a_1.q4f(value);
 };
-protoOf(WebHud).s4d = function (words) {
-  this.k4a_1 = words;
-  this.l4a_1.textContent = words.i4a(13, []);
-  this.r4a_1.setAttribute('aria-label', words.i4a(43, []));
-  this.s4a_1.textContent = words.l4f(this.m4b_1);
+protoOf(WebHud).u4d = function (words) {
+  this.l4a_1 = words;
+  this.m4a_1.textContent = words.j4a(13, []);
+  this.s4a_1.setAttribute('aria-label', words.j4a(43, []));
+  this.t4a_1.textContent = words.q4f(this.n4b_1);
 };
-protoOf(WebHud).g4c = function (visible) {
-  this.j4b_1 = visible;
-  show(this.z4a_1, visible);
-  show(this.s4a_1, this.i4b_1);
+protoOf(WebHud).i4c = function (visible) {
+  this.k4b_1 = visible;
+  show(this.a4b_1, visible);
+  show(this.t4a_1, this.j4b_1);
   if (visible) {
-    var tmp0_safe_receiver = this.a4b_1;
+    var tmp0_safe_receiver = this.b4b_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -51536,54 +51591,54 @@ protoOf(WebHud).g4c = function (visible) {
     }
   }
 };
-protoOf(WebHud).t4b = function (hud) {
-  this.m4a_1.textContent = hud.s2q_1.toString();
-  fillHearts(this.n4a_1, hud.t2q_1, hud.u2q_1);
-  showFruit(this, this.k4b_1.l11(hud.v2q_1));
-  show(this.q4a_1, hud.z2q_1 > 0);
-  this.p4a_1.textContent = hud.z2q_1.toString();
-  if (hud.z2q_1 > this.h4b_1) {
-    replay(this.q4a_1, 'pop');
+protoOf(WebHud).v4b = function (hud) {
+  this.n4a_1.textContent = hud.s2q_1.toString();
+  fillHearts(this.o4a_1, hud.t2q_1, hud.u2q_1);
+  showFruit(this, this.l4b_1.l11(hud.v2q_1));
+  show(this.r4a_1, hud.z2q_1 > 0);
+  this.q4a_1.textContent = hud.z2q_1.toString();
+  if (hud.z2q_1 > this.i4b_1) {
+    replay(this.r4a_1, 'pop');
   }
-  this.h4b_1 = hud.z2q_1;
-  this.i4b_1 = hud.r2q_1.equals(State_READY_getInstance_2());
-  if (!(hud.p2q_1 === this.c4b_1)) {
-    this.c4b_1 = hud.p2q_1;
-    this.d4b_1 = hud.x2q_1.m();
-    this.e4b_1 = hud.c2r_1.m();
-    this.f4b_1 = hud.d2r_1.m();
-    this.g4b_1 = hud.g2r_1.m();
-    var _iterator__ex2g4s = listOf_0([this.t4a_1, this.u4a_1, this.v4a_1]).i();
+  this.i4b_1 = hud.z2q_1;
+  this.j4b_1 = hud.r2q_1.equals(State_READY_getInstance_2());
+  if (!(hud.p2q_1 === this.d4b_1)) {
+    this.d4b_1 = hud.p2q_1;
+    this.e4b_1 = hud.x2q_1.m();
+    this.f4b_1 = hud.c2r_1.m();
+    this.g4b_1 = hud.d2r_1.m();
+    this.h4b_1 = hud.g2r_1.m();
+    var _iterator__ex2g4s = listOf_0([this.u4a_1, this.v4a_1, this.w4a_1]).i();
     while (_iterator__ex2g4s.j()) {
       var banner = _iterator__ex2g4s.k();
       banner.classList.remove('announce');
     }
-    this.a4b_1 = hud.y2q_1;
-    this.b4b_1 = hud.b2r_1;
-  } else if (hud.x2q_1.m() > this.d4b_1) {
-    this.d4b_1 = hud.x2q_1.m();
+    this.b4b_1 = hud.y2q_1;
+    this.c4b_1 = hud.b2r_1;
+  } else if (hud.x2q_1.m() > this.e4b_1) {
+    this.e4b_1 = hud.x2q_1.m();
     var stamped = announceLandmark(this, hud);
-    this.f4b_1 = hud.d2r_1.m();
-    this.b4b_1 = hud.b2r_1;
+    this.g4b_1 = hud.d2r_1.m();
+    this.c4b_1 = hud.b2r_1;
     announceArea(this, hud.y2q_1, stamped ? 4500 : 3000);
   }
-  if (hud.c2r_1.m() > this.e4b_1) {
-    this.e4b_1 = hud.c2r_1.m();
-    this.u4a_1.textContent = this.k4a_1.i4a(164, [this.k4a_1.i4a(BookPages_instance.c46(last_0(hud.c2r_1)).z45_1, [])]);
-    replay(this.u4a_1, 'announce');
-  }
-  if (hud.g2r_1.m() > this.g4b_1) {
-    this.v4a_1.replaceChildren();
-    var _iterator__ex2g4s_0 = drop(hud.g2r_1, this.g4b_1).i();
-    while (_iterator__ex2g4s_0.j()) {
-      var mission = _iterator__ex2g4s_0.k();
-      var name = this.k4a_1.i4a(MissionWords_instance.z46(mission), [mission.p17_1]);
-      this.v4a_1.append(element('div', '', [this.k4a_1.i4a(293, [name]) + '  ', basketLabel(mission.q17_1)]));
-    }
-    this.g4b_1 = hud.g2r_1.m();
+  if (hud.c2r_1.m() > this.f4b_1) {
+    this.f4b_1 = hud.c2r_1.m();
+    this.v4a_1.textContent = this.l4a_1.j4a(170, [this.l4a_1.j4a(BookPages_instance.c46(last_0(hud.c2r_1)).z45_1, [])]);
     replay(this.v4a_1, 'announce');
   }
-  this.g4c(this.j4b_1);
+  if (hud.g2r_1.m() > this.h4b_1) {
+    this.w4a_1.replaceChildren();
+    var _iterator__ex2g4s_0 = drop(hud.g2r_1, this.h4b_1).i();
+    while (_iterator__ex2g4s_0.j()) {
+      var mission = _iterator__ex2g4s_0.k();
+      var name = this.l4a_1.j4a(MissionWords_instance.z46(mission), [mission.p17_1]);
+      this.w4a_1.append(element('div', '', [this.l4a_1.j4a(299, [name]) + '  ', basketLabel(mission.q17_1)]));
+    }
+    this.h4b_1 = hud.g2r_1.m();
+    replay(this.w4a_1, 'announce');
+  }
+  this.i4c(this.k4b_1);
 };
 var static_init_called_69;
 function static_init_69() {
@@ -51620,36 +51675,36 @@ function Setting(name, ordinal) {
   Enum.call(this, name, ordinal);
 }
 function RunSummary(cause, score, best, newBest, fruit, landmarks, newTales, missions) {
-  this.m4f_1 = cause;
-  this.n4f_1 = score;
-  this.o4f_1 = best;
-  this.p4f_1 = newBest;
-  this.q4f_1 = fruit;
-  this.r4f_1 = landmarks;
-  this.s4f_1 = newTales;
-  this.t4f_1 = missions;
+  this.r4f_1 = cause;
+  this.s4f_1 = score;
+  this.t4f_1 = best;
+  this.u4f_1 = newBest;
+  this.v4f_1 = fruit;
+  this.w4f_1 = landmarks;
+  this.x4f_1 = newTales;
+  this.y4f_1 = missions;
 }
 function open_0($this, card, place, focus) {
-  $this.k4c_1.className = 'layer ' + place;
-  $this.k4c_1.replaceChildren(card);
-  show($this.k4c_1, true);
+  $this.m4c_1.className = 'layer ' + place;
+  $this.m4c_1.replaceChildren(card);
+  show($this.m4c_1, true);
   if (focus == null)
     null;
   else
     focus.focus();
 }
 function button($this, label, onClick) {
-  return $this.i4c_1.c48(label, onClick);
+  return $this.k4c_1.c48(label, onClick);
 }
 function button_0($this, label, onLit, onClick) {
   // Inline function 'kotlin.arrayOf' call
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   var tmp$ret$0 = [label];
-  return $this.i4c_1.d48('choice', true, VOID, onLit, onClick, tmp$ret$0);
+  return $this.k4c_1.d48('choice', true, VOID, onLit, onClick, tmp$ret$0);
 }
 function missionsPanel($this, missions) {
-  var panel = element('div', 'missions', [element('h3', '', [$this.h4c_1.i4a(280, [])])]);
+  var panel = element('div', 'missions', [element('h3', '', [$this.j4c_1.j4a(286, [])])]);
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
   var _iterator__ex2g4s = missions.m17().i();
@@ -51659,11 +51714,11 @@ function missionsPanel($this, missions) {
     index = _unary__edvuaz + 1 | 0;
     var i = checkIndexOverflow(_unary__edvuaz);
     var done = missions.n17(i);
-    var count = done ? '\u2713' : $this.h4c_1.i4a(282, [missions.k17_1.p(i), item.p17_1]);
-    panel.append(element('div', done ? 'mission good' : 'mission', [element('span', '', [$this.h4c_1.i4a(MissionWords_instance.z46(item), [item.p17_1])]), element('span', 'tally', [count, basketLabel(item.q17_1)])]));
+    var count = done ? '\u2713' : $this.j4c_1.j4a(288, [missions.k17_1.p(i), item.p17_1]);
+    panel.append(element('div', done ? 'mission good' : 'mission', [element('span', '', [$this.j4c_1.j4a(MissionWords_instance.z46(item), [item.p17_1])]), element('span', 'tally', [count, basketLabel(item.q17_1)])]));
   }
   if (missions.u1p() === 3) {
-    panel.append(element('p', 'note', [$this.h4c_1.i4a(281, [])]));
+    panel.append(element('p', 'note', [$this.j4c_1.j4a(287, [])]));
   }
   return panel;
 }
@@ -51674,25 +51729,25 @@ function settingButton($this, setting, data) {
   var tmp;
   switch (setting.k1_1) {
     case 0:
-      tmp = $this.h4c_1.i4a(99, [$this.h4c_1.u4f(data.o41_1)]);
+      tmp = $this.j4c_1.j4a(99, [$this.j4c_1.z4f(data.o41_1)]);
       break;
     case 1:
-      tmp = $this.h4c_1.i4a(100, [$this.h4c_1.v4f(data.p41_1)]);
+      tmp = $this.j4c_1.j4a(100, [$this.j4c_1.a4g(data.p41_1)]);
       break;
     case 2:
-      tmp = $this.h4c_1.i4a(101, [$this.h4c_1.w4f(data.q41_1)]);
+      tmp = $this.j4c_1.j4a(101, [$this.j4c_1.b4g(data.q41_1)]);
       break;
     case 3:
-      tmp = $this.h4c_1.i4a(103, [$this.h4c_1.x4f(data.r41_1)]);
+      tmp = $this.j4c_1.j4a(103, [$this.j4c_1.c4g(data.r41_1)]);
       break;
     case 4:
-      tmp = $this.h4c_1.i4a(112, [$this.h4c_1.y4f(data.s41_1)]);
+      tmp = $this.j4c_1.j4a(112, [$this.j4c_1.d4g(data.s41_1)]);
       break;
     case 5:
-      tmp = $this.h4c_1.i4a(104, [$this.h4c_1.z4f(data.t41_1)]);
+      tmp = $this.j4c_1.j4a(104, [$this.j4c_1.e4g(data.t41_1)]);
       break;
     case 6:
-      tmp = $this.h4c_1.i4a(108, [$this.h4c_1.a4g(data.u41_1)]);
+      tmp = $this.j4c_1.j4a(108, [$this.j4c_1.f4g(data.u41_1)]);
       break;
     default:
       noWhenBranchMatchedException();
@@ -51712,125 +51767,125 @@ function openAfterPause($this, card, buttons) {
   get_window().setTimeout(WebMenus$openAfterPause$lambda(buttons, first), numberToInt(0.8 * 1000));
 }
 function open_1($this, book, place) {
-  return open_0($this, book.g4a_1, place, book.e4a_1);
+  return open_0($this, book.h4a_1, place, book.f4a_1);
 }
 function MenuChoices$play$ref(p0) {
   return constructCallableReference(function () {
-    p0.w4d();
+    p0.y4d();
     return Unit_instance;
-  }, 0, 0, 7, 'play', [p0]);
+  }, 0, 0, 8, 'play', [p0]);
 }
 function MenuChoices$openVillage$ref(p0) {
   return constructCallableReference(function () {
-    p0.o4b();
+    p0.q4b();
     return Unit_instance;
-  }, 0, 0, 8, 'openVillage', [p0]);
+  }, 0, 0, 9, 'openVillage', [p0]);
 }
 function MenuChoices$openFriends$ref(p0) {
   return constructCallableReference(function () {
-    p0.y4d();
+    p0.d4e();
     return Unit_instance;
-  }, 0, 0, 9, 'openFriends', [p0]);
+  }, 0, 0, 10, 'openFriends', [p0]);
 }
 function MenuChoices$openShop$ref(p0) {
   return constructCallableReference(function () {
-    p0.i4e();
+    p0.n4e();
     return Unit_instance;
-  }, 0, 0, 10, 'openShop', [p0]);
+  }, 0, 0, 11, 'openShop', [p0]);
 }
 function MenuChoices$openBook$ref(p0) {
   return constructCallableReference(function () {
-    p0.r4e();
+    p0.w4e();
     return Unit_instance;
-  }, 0, 0, 11, 'openBook', [p0]);
+  }, 0, 0, 12, 'openBook', [p0]);
 }
 function MenuChoices$openMiniGames$ref(p0) {
   return constructCallableReference(function () {
-    p0.r4b();
+    p0.t4b();
     return Unit_instance;
-  }, 0, 0, 12, 'openMiniGames', [p0]);
+  }, 0, 0, 13, 'openMiniGames', [p0]);
 }
 function MenuChoices$openSettings$ref(p0) {
   return constructCallableReference(function () {
-    p0.t4e();
+    p0.y4e();
     return Unit_instance;
-  }, 0, 0, 13, 'openSettings', [p0]);
+  }, 0, 0, 14, 'openSettings', [p0]);
 }
 function WebMenus$showMiniGames$lambda(this$0, $game) {
   return function () {
-    this$0.j4c_1.m4e(new MiniChoice($game, MiniLevel_EASY_getInstance()));
+    this$0.l4c_1.r4e(new MiniChoice($game, MiniLevel_EASY_getInstance()));
     return Unit_instance;
   };
 }
 function WebMenus$showMiniGames$lambda_0(this$0, $game) {
   return function () {
-    this$0.j4c_1.s4b($game);
+    this$0.l4c_1.u4b($game);
     return Unit_instance;
   };
 }
 function MenuChoices$goHome$ref(p0) {
   return constructCallableReference(function () {
-    p0.q4b();
+    p0.s4b();
     return Unit_instance;
-  }, 0, 0, 14, 'goHome', [p0]);
+  }, 0, 0, 15, 'goHome', [p0]);
 }
 function WebMenus$showMiniLevels$lambda(this$0, $choice) {
   return function () {
-    this$0.j4c_1.m4e($choice);
+    this$0.l4c_1.r4e($choice);
     return Unit_instance;
   };
 }
 function WebMenus$showMiniLevels$lambda_0(this$0, $choice) {
   return function () {
-    this$0.j4c_1.p4e($choice);
+    this$0.l4c_1.u4e($choice);
     return Unit_instance;
   };
 }
 function WebMenus$showMiniLevels$lambda_1(this$0, $choice) {
   return function () {
-    this$0.j4c_1.m4e($choice);
+    this$0.l4c_1.r4e($choice);
     return Unit_instance;
   };
 }
 function WebMenus$showMiniLevels$lambda_2(this$0, $choice) {
   return function () {
-    this$0.j4c_1.p4e($choice);
+    this$0.l4c_1.u4e($choice);
     return Unit_instance;
   };
 }
 function WebMenus$showMiniWon$lambda(this$0, $choice, $next) {
   return function () {
-    this$0.j4c_1.p4e($choice.j1p(VOID, $next));
+    this$0.l4c_1.u4e($choice.j1p(VOID, $next));
     return Unit_instance;
   };
 }
 function WebMenus$showMiniWon$lambda_0(this$0, $choice) {
   return function () {
-    this$0.j4c_1.p4e($choice);
+    this$0.l4c_1.u4e($choice);
     return Unit_instance;
   };
 }
 function WebMenus$showTogetherWon$lambda(this$0, $choice) {
   return function () {
-    this$0.j4c_1.p4e($choice);
+    this$0.l4c_1.u4e($choice);
     return Unit_instance;
   };
 }
 function MenuChoices$resume$ref(p0) {
   return constructCallableReference(function () {
-    p0.p4b();
+    p0.r4b();
     return Unit_instance;
-  }, 0, 0, 15, 'resume', [p0]);
+  }, 0, 0, 16, 'resume', [p0]);
 }
 function MenuChoices$restart$ref(p0) {
   return constructCallableReference(function () {
-    p0.q4e();
+    p0.v4e();
     return Unit_instance;
-  }, 0, 0, 16, 'restart', [p0]);
+  }, 0, 0, 17, 'restart', [p0]);
 }
 function WebMenus$settingButton$lambda(this$0, $setting) {
   return function () {
-    this$0.j4c_1.v4e($setting);
+    this$0.l4c_1.a4f($setting);
     return Unit_instance;
   };
 }
@@ -51856,25 +51911,37 @@ function WebMenus$showFriends$lambda($row) {
 }
 function WebMenus$showFriends$lambda_0(this$0, $friend) {
   return function () {
-    this$0.j4c_1.z4d($friend);
+    this$0.l4c_1.e4e($friend);
     return Unit_instance;
   };
 }
 function WebMenus$showFriends$lambda_1(this$0, $friend) {
   return function () {
-    this$0.j4c_1.a4e($friend);
+    this$0.l4c_1.f4e($friend);
     return Unit_instance;
   };
 }
+function MenuChoices$useNewVersion$ref(p0) {
+  return constructCallableReference(function () {
+    p0.c4e();
+    return Unit_instance;
+  }, 0, 0, 18, 'useNewVersion', [p0]);
+}
+function MenuChoices$putOffNewVersion$ref(p0) {
+  return constructCallableReference(function () {
+    p0.p4b();
+    return Unit_instance;
+  }, 0, 0, 19, 'putOffNewVersion', [p0]);
+}
 function WebMenus$showBuyFriend$lambda(this$0, $friend) {
   return function () {
-    this$0.j4c_1.d4e($friend);
+    this$0.l4c_1.i4e($friend);
     return Unit_instance;
   };
 }
 function WebMenus$showBuyFriend$lambda_0(this$0) {
   return function () {
-    this$0.j4c_1.y4d();
+    this$0.l4c_1.d4e();
     return Unit_instance;
   };
 }
@@ -51885,7 +51952,7 @@ function WebMenus$showVillage$lambda($row) {
 }
 function WebMenus$showVillage$lambda_0(this$0, $building, $focus, $line, $data) {
   return function () {
-    this$0.j4c_1.e4e($building);
+    this$0.l4c_1.j4e($building);
     var tmp;
     if (!$building.equals($focus)) {
       $line.replaceChildren(basketLabel($data.l41_1, true));
@@ -51896,25 +51963,25 @@ function WebMenus$showVillage$lambda_0(this$0, $building, $focus, $line, $data) 
 }
 function WebMenus$showVillage$lambda_1(this$0, $building) {
   return function () {
-    this$0.j4c_1.f4e($building);
+    this$0.l4c_1.k4e($building);
     return Unit_instance;
   };
 }
 function WebMenus$showBuild$lambda(this$0, $building) {
   return function () {
-    this$0.j4c_1.h4e($building);
+    this$0.l4c_1.m4e($building);
     return Unit_instance;
   };
 }
 function WebMenus$showBuild$lambda_0(this$0) {
   return function () {
-    this$0.j4c_1.o4b();
+    this$0.l4c_1.q4b();
     return Unit_instance;
   };
 }
 function WebMenus$showShop$showPrices$lambda(this$0, $fruit, $payer) {
   return function () {
-    this$0.j4c_1.k4e($fruit, $payer);
+    this$0.l4c_1.p4e($fruit, $payer);
     return Unit_instance;
   };
 }
@@ -51940,7 +52007,7 @@ function showShop$showPrices(shown, wantTiles, payRow, $data, this$0, $pay, payF
       continue $l$loop;
     var price = Shop_getInstance().s1u(payer, fruit);
     var have = $data.l41_1.k11(payer);
-    var status = price == null ? this$0.h4c_1.i4a(74, []) : have >= price ? this$0.h4c_1.i4a(70, [have]) : this$0.h4c_1.i4a(73, [price - have | 0]);
+    var status = price == null ? this$0.j4c_1.j4a(74, []) : have >= price ? this$0.j4c_1.j4a(70, [have]) : this$0.j4c_1.j4a(73, [price - have | 0]);
     var tmp = !(price == null) && have >= price ? 'tile' : 'tile dim';
     var tmp_0 = WebMenus$showShop$showPrices$lambda(this$0, fruit, payer);
     var tmp_1 = fruitPicture(payer);
@@ -51949,7 +52016,7 @@ function showShop$showPrices(shown, wantTiles, payRow, $data, this$0, $pay, payF
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$3 = [tmp_1, element('strong', '', [tmp1_elvis_lhs == null ? '\u2014' : tmp1_elvis_lhs]), element('span', '', [status])];
-    var tile_0 = this$0.i4c_1.d48(tmp, true, true, VOID, tmp_0, tmp$ret$3);
+    var tile_0 = this$0.k4c_1.d48(tmp, true, true, VOID, tmp_0, tmp$ret$3);
     tile_0.disabled = price == null;
     payRow.append(tile_0);
     if (payer.equals($pay) && !(price == null)) {
@@ -51962,86 +52029,86 @@ function WebMenus$showShop$lambda($fruit, $shown, $hint, this$0, $wantTiles, $pa
     var tmp;
     if (!$fruit.equals($shown._v)) {
       showShop$showPrices($shown, $wantTiles, $payRow, $data, this$0, $pay, $payFocus, $fruit);
-      tmp = $hint.textContent = this$0.h4c_1.i4a(72, []);
+      tmp = $hint.textContent = this$0.j4c_1.j4a(72, []);
     }
     return Unit_instance;
   };
 }
 function WebMenus(parent, words, buttons, choices) {
-  this.h4c_1 = words;
-  this.i4c_1 = buttons;
-  this.j4c_1 = choices;
-  this.k4c_1 = element('div', 'layer', []);
-  parent.append(this.k4c_1);
-  this.o4d();
+  this.j4c_1 = words;
+  this.k4c_1 = buttons;
+  this.l4c_1 = choices;
+  this.m4c_1 = element('div', 'layer', []);
+  parent.append(this.m4c_1);
+  this.q4d();
 }
-protoOf(WebMenus).o4d = function () {
-  this.k4c_1.replaceChildren();
-  show(this.k4c_1, false);
+protoOf(WebMenus).q4d = function () {
+  this.m4c_1.replaceChildren();
+  show(this.m4c_1, false);
 };
-protoOf(WebMenus).x4d = function (data) {
-  var tmp = this.h4c_1.i4a(4, []);
-  var play = button(this, tmp, MenuChoices$play$ref(this.j4c_1));
+protoOf(WebMenus).z4d = function (data) {
+  var tmp = this.j4c_1.j4a(4, []);
+  var play = button(this, tmp, MenuChoices$play$ref(this.l4c_1));
   var pages = (data.y41_1.m() + Companion_instance_71.i45(data).m() | 0) + data.w41_1.m() | 0;
   var allPages = (get_entries_2().m() + get_entries_22().m() | 0) + get_entries_1().m() | 0;
-  var tmp_0 = element('h1', '', [this.h4c_1.i4a(2, []), element('span', '', [this.h4c_1.i4a(3, [])])]);
-  var tmp_1 = element('p', 'note', [this.h4c_1.i4a(9, [this.h4c_1.u4f(data.o41_1)]) + '  \xB7  ' + this.h4c_1.i4a(10, [Progress_instance.k42(data, data.o41_1)])]);
+  var tmp_0 = element('h1', '', [this.j4c_1.j4a(2, []), element('span', '', [this.j4c_1.j4a(3, [])])]);
+  var tmp_1 = element('p', 'note', [this.j4c_1.j4a(9, [this.j4c_1.z4f(data.o41_1)]) + '  \xB7  ' + this.j4c_1.j4a(10, [Progress_instance.k42(data, data.o41_1)])]);
   var tmp_2 = element('p', '', [basketLabel(data.l41_1, true)]);
-  var tmp_3 = element('p', 'note', [this.h4c_1.i4a(40, [data.w41_1.m(), get_entries_1().m(), data.x41_1])]);
-  var tmp_4 = this.h4c_1.i4a(425, []);
-  var tmp_5 = button(this, tmp_4, MenuChoices$openVillage$ref(this.j4c_1));
-  var tmp_6 = this.h4c_1.i4a(5, []);
-  var tmp_7 = button(this, tmp_6, MenuChoices$openFriends$ref(this.j4c_1));
-  var tmp_8 = this.h4c_1.i4a(6, []);
-  var tmp_9 = element('div', 'pair', [tmp_7, button(this, tmp_8, MenuChoices$openShop$ref(this.j4c_1))]);
-  var tmp_10 = this.h4c_1.i4a(156, [pages, allPages]);
-  var tmp_11 = button(this, tmp_10, MenuChoices$openBook$ref(this.j4c_1));
-  var tmp_12 = this.h4c_1.i4a(295, []);
-  var tmp_13 = element('div', 'pair', [tmp_11, button(this, tmp_12, MenuChoices$openMiniGames$ref(this.j4c_1))]);
-  var tmp_14 = this.h4c_1.i4a(7, []);
-  var card = element('div', 'card', [tmp_0, tmp_1, tmp_2, tmp_3, play, tmp_5, tmp_9, tmp_13, button(this, tmp_14, MenuChoices$openSettings$ref(this.j4c_1))]);
+  var tmp_3 = element('p', 'note', [this.j4c_1.j4a(40, [data.w41_1.m(), get_entries_1().m(), data.x41_1])]);
+  var tmp_4 = this.j4c_1.j4a(431, []);
+  var tmp_5 = button(this, tmp_4, MenuChoices$openVillage$ref(this.l4c_1));
+  var tmp_6 = this.j4c_1.j4a(5, []);
+  var tmp_7 = button(this, tmp_6, MenuChoices$openFriends$ref(this.l4c_1));
+  var tmp_8 = this.j4c_1.j4a(6, []);
+  var tmp_9 = element('div', 'pair', [tmp_7, button(this, tmp_8, MenuChoices$openShop$ref(this.l4c_1))]);
+  var tmp_10 = this.j4c_1.j4a(162, [pages, allPages]);
+  var tmp_11 = button(this, tmp_10, MenuChoices$openBook$ref(this.l4c_1));
+  var tmp_12 = this.j4c_1.j4a(301, []);
+  var tmp_13 = element('div', 'pair', [tmp_11, button(this, tmp_12, MenuChoices$openMiniGames$ref(this.l4c_1))]);
+  var tmp_14 = this.j4c_1.j4a(7, []);
+  var card = element('div', 'card', [tmp_0, tmp_1, tmp_2, tmp_3, play, tmp_5, tmp_9, tmp_13, button(this, tmp_14, MenuChoices$openSettings$ref(this.l4c_1))]);
   open_0(this, card, 'side', play);
   var tmp0_safe_receiver = data.b42_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    this.k4c_1.append(missionsPanel(this, tmp0_safe_receiver));
+    this.m4c_1.append(missionsPanel(this, tmp0_safe_receiver));
   }
 };
-protoOf(WebMenus).n4e = function (data, focus) {
-  var card = element('div', 'card wide mini', [element('h2', '', [this.h4c_1.i4a(295, [])])]);
+protoOf(WebMenus).s4e = function (data, focus) {
+  var card = element('div', 'card wide mini', [element('h2', '', [this.j4c_1.j4a(301, [])])]);
   var list = element('div', 'minis', []);
   card.append(list);
   var focused = null;
   var _iterator__ex2g4s = get_entries_8().i();
   while (_iterator__ex2g4s.j()) {
     var game = _iterator__ex2g4s.k();
-    var tmp = this.h4c_1.i4a(MiniWords_instance.j46(game), []);
+    var tmp = this.j4c_1.j4a(MiniWords_instance.j46(game), []);
     var tmp_0 = WebMenus$showMiniGames$lambda(this, game);
     var button_1 = button_0(this, tmp, tmp_0, WebMenus$showMiniGames$lambda_0(this, game));
-    button_1.append(element('span', 'stars', [this.h4c_1.i4a(309, [data.c42_1.p(game.k1_1).el(), Companion_getInstance_68().g41_1])]));
+    button_1.append(element('span', 'stars', [this.j4c_1.j4a(315, [data.c42_1.p(game.k1_1).el(), Companion_getInstance_68().g41_1])]));
     button_1.classList.add('level');
     list.append(button_1);
     if (game.equals(focus))
       focused = button_1;
   }
-  var tmp_1 = this.h4c_1.i4a(163, []);
-  var back = button(this, tmp_1, MenuChoices$goHome$ref(this.j4c_1));
+  var tmp_1 = this.j4c_1.j4a(169, []);
+  var back = button(this, tmp_1, MenuChoices$goHome$ref(this.l4c_1));
   card.append(back);
   var tmp0_elvis_lhs = focused;
   open_0(this, card, 'side picking', tmp0_elvis_lhs == null ? back : tmp0_elvis_lhs);
 };
-protoOf(WebMenus).o4e = function (data, game, pays, focus) {
-  var card = element('div', 'card wide mini', [element('h2', '', [this.h4c_1.i4a(MiniWords_instance.j46(game), [])])]);
+protoOf(WebMenus).t4e = function (data, game, pays, focus) {
+  var card = element('div', 'card wide mini', [element('h2', '', [this.j4c_1.j4a(MiniWords_instance.j46(game), [])])]);
   var focused = null;
   if (Progress_instance.n42(data, game)) {
-    card.append(element('p', 'note', [this.h4c_1.i4a(pays ? 300 : 301, [])]));
+    card.append(element('p', 'note', [this.j4c_1.j4a(pays ? 306 : 307, [])]));
     var _iterator__ex2g4s = get_entries_9().i();
     while (_iterator__ex2g4s.j()) {
       var level = _iterator__ex2g4s.k();
       var choice = new MiniChoice(game, level);
-      var tmp = this.h4c_1.i4a(MiniWords_instance.k46(choice), []);
+      var tmp = this.j4c_1.j4a(MiniWords_instance.k46(choice), []);
       var tmp_0 = WebMenus$showMiniLevels$lambda(this, choice);
       var button_1 = button_0(this, tmp, tmp_0, WebMenus$showMiniLevels$lambda_0(this, choice));
       button_1.append(element('span', 'stars', [MiniWords_instance.y46(data.c42_1.p(game.k1_1).h41_1.p(level.k1_1))]));
@@ -52055,7 +52122,7 @@ protoOf(WebMenus).o4e = function (data, game, pays, focus) {
     }
     if (game.z1o()) {
       var choice_0 = new MiniChoice(game, MiniLevel_MEDIUM_getInstance(), true);
-      var tmp_1 = this.h4c_1.i4a(MiniWords_instance.t46(game), []);
+      var tmp_1 = this.j4c_1.j4a(MiniWords_instance.t46(game), []);
       var tmp_2 = WebMenus$showMiniLevels$lambda_1(this, choice_0);
       var button_2 = button_0(this, tmp_1, tmp_2, WebMenus$showMiniLevels$lambda_2(this, choice_0));
       button_2.classList.add('level');
@@ -52064,24 +52131,24 @@ protoOf(WebMenus).o4e = function (data, game, pays, focus) {
         focused = button_2;
     }
   } else {
-    var tmp_3 = this.h4c_1;
+    var tmp_3 = this.j4c_1;
     var tmp0_safe_receiver = Progress_instance.o42(game);
     var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.s42_1;
-    card.append(element('p', '', [tmp_3.i4a(302, [tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs])]));
+    card.append(element('p', '', [tmp_3.j4a(308, [tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs])]));
   }
-  var tmp_4 = this.h4c_1.i4a(163, []);
-  var back = button(this, tmp_4, MenuChoices$openMiniGames$ref(this.j4c_1));
+  var tmp_4 = this.j4c_1.j4a(169, []);
+  var back = button(this, tmp_4, MenuChoices$openMiniGames$ref(this.l4c_1));
   card.append(back);
   var tmp2_elvis_lhs = focused;
   open_0(this, card, 'side picking', tmp2_elvis_lhs == null ? back : tmp2_elvis_lhs);
 };
-protoOf(WebMenus).m4c = function (choice, stars, points, reward) {
-  var card = element('div', 'card', [element('h2', '', [this.h4c_1.i4a(MiniWords_instance.l46(choice.f1p_1), [])]), element('p', 'won-stars', [MiniWords_instance.y46(stars)])]);
+protoOf(WebMenus).o4c = function (choice, stars, points, reward) {
+  var card = element('div', 'card', [element('h2', '', [this.j4c_1.j4a(MiniWords_instance.l46(choice.f1p_1), [])]), element('p', 'won-stars', [MiniWords_instance.y46(stars)])]);
   if (!(points == null)) {
-    card.append(element('p', 'points', [this.h4c_1.i4a(330, [points])]));
+    card.append(element('p', 'points', [this.j4c_1.j4a(336, [points])]));
   }
   if (!(reward == null)) {
-    card.append(element('p', 'good', [this.h4c_1.i4a(62, []) + ' ', basketLabel(reward)]));
+    card.append(element('p', 'good', [this.j4c_1.j4a(62, []) + ' ', basketLabel(reward)]));
   }
   var tmp0_safe_receiver = choice.g1p_1.ml();
   var tmp;
@@ -52089,14 +52156,14 @@ protoOf(WebMenus).m4c = function (choice, stars, points, reward) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    var tmp_0 = this.h4c_1.i4a(307, []);
+    var tmp_0 = this.j4c_1.j4a(313, []);
     tmp = button(this, tmp_0, WebMenus$showMiniWon$lambda(this, choice, tmp0_safe_receiver));
   }
   var tmp_1 = tmp;
-  var tmp_2 = this.h4c_1.i4a(64, []);
+  var tmp_2 = this.j4c_1.j4a(64, []);
   var tmp_3 = button(this, tmp_2, WebMenus$showMiniWon$lambda_0(this, choice));
-  var tmp_4 = this.h4c_1.i4a(295, []);
-  var buttons = listOfNotNull_0([tmp_1, tmp_3, button(this, tmp_4, MenuChoices$openMiniGames$ref(this.j4c_1))]);
+  var tmp_4 = this.j4c_1.j4a(301, []);
+  var buttons = listOfNotNull_0([tmp_1, tmp_3, button(this, tmp_4, MenuChoices$openMiniGames$ref(this.l4c_1))]);
   var _iterator__ex2g4s = buttons.i();
   while (_iterator__ex2g4s.j()) {
     var button_0 = _iterator__ex2g4s.k();
@@ -52104,12 +52171,12 @@ protoOf(WebMenus).m4c = function (choice, stars, points, reward) {
   }
   openAfterPause(this, card, buttons);
 };
-protoOf(WebMenus).l4c = function (choice, title, score) {
+protoOf(WebMenus).n4c = function (choice, title, score) {
   var card = element('div', 'card', [element('h2', '', [title]), element('p', 'points', [score])]);
-  var tmp = this.h4c_1.i4a(64, []);
+  var tmp = this.j4c_1.j4a(64, []);
   var tmp_0 = button(this, tmp, WebMenus$showTogetherWon$lambda(this, choice));
-  var tmp_1 = this.h4c_1.i4a(295, []);
-  var buttons = listOf_0([tmp_0, button(this, tmp_1, MenuChoices$openMiniGames$ref(this.j4c_1))]);
+  var tmp_1 = this.j4c_1.j4a(301, []);
+  var buttons = listOf_0([tmp_0, button(this, tmp_1, MenuChoices$openMiniGames$ref(this.l4c_1))]);
   var _iterator__ex2g4s = buttons.i();
   while (_iterator__ex2g4s.j()) {
     var button_0 = _iterator__ex2g4s.k();
@@ -52117,9 +52184,9 @@ protoOf(WebMenus).l4c = function (choice, title, score) {
   }
   openAfterPause(this, card, buttons);
 };
-protoOf(WebMenus).y4e = function (data, focus) {
-  var tmp = this.h4c_1.i4a(44, []);
-  var resume = button(this, tmp, MenuChoices$resume$ref(this.j4c_1));
+protoOf(WebMenus).d4f = function (data, focus) {
+  var tmp = this.j4c_1.j4a(44, []);
+  var resume = button(this, tmp, MenuChoices$resume$ref(this.l4c_1));
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = listOf_0([Setting_SOUND_getInstance(), Setting_CONTROLS_getInstance()]);
   // Inline function 'kotlin.collections.filterTo' call
@@ -52141,33 +52208,33 @@ protoOf(WebMenus).y4e = function (data, focus) {
     result.e3(element_1, tmp$ret$5);
   }
   var settings = result;
-  var tmp_0 = element('h2', '', [this.h4c_1.i4a(43, [])]);
-  var tmp_1 = this.h4c_1.i4a(45, []);
-  var card = element('div', 'card', [tmp_0, resume, button(this, tmp_1, MenuChoices$restart$ref(this.j4c_1))]);
+  var tmp_0 = element('h2', '', [this.j4c_1.j4a(43, [])]);
+  var tmp_1 = this.j4c_1.j4a(45, []);
+  var card = element('div', 'card', [tmp_0, resume, button(this, tmp_1, MenuChoices$restart$ref(this.l4c_1))]);
   var _iterator__ex2g4s_1 = settings.g1().i();
   while (_iterator__ex2g4s_1.j()) {
     var button_0 = _iterator__ex2g4s_1.k();
     card.append(button_0);
   }
-  var tmp_2 = this.h4c_1.i4a(46, []);
-  card.append(button(this, tmp_2, MenuChoices$goHome$ref(this.j4c_1)));
+  var tmp_2 = this.j4c_1.j4a(46, []);
+  card.append(button(this, tmp_2, MenuChoices$goHome$ref(this.l4c_1)));
   // Inline function 'kotlin.collections.get' call
   var tmp0_elvis_lhs = (isInterface(settings, KtMap) ? settings : THROW_CCE()).e1(focus);
   open_0(this, card, '', tmp0_elvis_lhs == null ? resume : tmp0_elvis_lhs);
 };
-protoOf(WebMenus).p4d = function (data, focus, $super) {
+protoOf(WebMenus).r4d = function (data, focus, $super) {
   focus = focus === VOID ? null : focus;
   var tmp;
   if ($super === VOID) {
-    this.y4e(data, focus);
+    this.d4f(data, focus);
     tmp = Unit_instance;
   } else {
-    tmp = $super.y4e.call(this, data, focus);
+    tmp = $super.d4f.call(this, data, focus);
   }
   return tmp;
 };
-protoOf(WebMenus).x4e = function (data, focus) {
-  var card = element('div', 'card wide', [element('h2', '', [this.h4c_1.i4a(98, [])])]);
+protoOf(WebMenus).c4f = function (data, focus) {
+  var card = element('div', 'card wide', [element('h2', '', [this.j4c_1.j4a(98, [])])]);
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = get_entries_23();
   // Inline function 'kotlin.collections.filterTo' call
@@ -52194,61 +52261,61 @@ protoOf(WebMenus).x4e = function (data, focus) {
     var button_0 = _iterator__ex2g4s_1.k();
     card.append(button_0);
   }
-  var tmp = this.h4c_1.i4a(102, []);
-  card.append(button(this, tmp, MenuChoices$goHome$ref(this.j4c_1)));
+  var tmp = this.j4c_1.j4a(102, []);
+  card.append(button(this, tmp, MenuChoices$goHome$ref(this.l4c_1)));
   open_0(this, card, 'side', settings.e1(focus));
 };
-protoOf(WebMenus).u4e = function (data, focus, $super) {
+protoOf(WebMenus).z4e = function (data, focus, $super) {
   focus = focus === VOID ? Setting_MODE_getInstance() : focus;
   var tmp;
   if ($super === VOID) {
-    this.x4e(data, focus);
+    this.c4f(data, focus);
     tmp = Unit_instance;
   } else {
-    tmp = $super.x4e.call(this, data, focus);
+    tmp = $super.c4f.call(this, data, focus);
   }
   return tmp;
 };
-protoOf(WebMenus).m4d = function (run) {
-  var card = element('div', 'card', [element('h2', '', [this.h4c_1.b4g(run.m4f_1)]), element('p', 'big', [this.h4c_1.i4a(59, [run.n4f_1])]), element('p', run.p4f_1 ? 'good' : 'note', [run.p4f_1 ? this.h4c_1.i4a(61, []) : this.h4c_1.i4a(60, [run.o4f_1])])]);
-  if (run.q4f_1.l()) {
-    card.append(element('p', 'note', [this.h4c_1.i4a(63, [])]));
+protoOf(WebMenus).o4d = function (run) {
+  var card = element('div', 'card', [element('h2', '', [this.j4c_1.g4g(run.r4f_1)]), element('p', 'big', [this.j4c_1.j4a(59, [run.s4f_1])]), element('p', run.u4f_1 ? 'good' : 'note', [run.u4f_1 ? this.j4c_1.j4a(61, []) : this.j4c_1.j4a(60, [run.t4f_1])])]);
+  if (run.v4f_1.l()) {
+    card.append(element('p', 'note', [this.j4c_1.j4a(63, [])]));
   } else {
-    card.append(element('p', 'note', [this.h4c_1.i4a(62, []) + ' ', basketLabel(run.q4f_1)]));
+    card.append(element('p', 'note', [this.j4c_1.j4a(62, []) + ' ', basketLabel(run.v4f_1)]));
   }
   // Inline function 'kotlin.collections.isNotEmpty' call
-  if (!run.r4f_1.l()) {
-    var tmp = this.h4c_1;
-    card.append(element('p', 'good', [tmp.i4a(41, [joinToString_0(run.r4f_1, ', ', VOID, VOID, VOID, VOID, Words$landmark$ref(this.h4c_1))])]));
+  if (!run.w4f_1.l()) {
+    var tmp = this.j4c_1;
+    card.append(element('p', 'good', [tmp.j4a(41, [joinToString_0(run.w4f_1, ', ', VOID, VOID, VOID, VOID, Words$landmark$ref(this.j4c_1))])]));
   }
   // Inline function 'kotlin.collections.isNotEmpty' call
-  if (!run.s4f_1.l()) {
-    var tmp0_safe_receiver = singleOrNull(run.s4f_1);
+  if (!run.x4f_1.l()) {
+    var tmp0_safe_receiver = singleOrNull(run.x4f_1);
     var tmp_0;
     if (tmp0_safe_receiver == null) {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp_0 = this.h4c_1.i4a(165, [this.h4c_1.i4a(BookPages_instance.h46(tmp0_safe_receiver).z45_1, [])]);
+      tmp_0 = this.j4c_1.j4a(171, [this.j4c_1.j4a(BookPages_instance.h46(tmp0_safe_receiver).z45_1, [])]);
     }
     var line = tmp_0;
-    card.append(element('p', 'gold-text', [line == null ? this.h4c_1.i4a(252, [run.s4f_1.m()]) : line]));
+    card.append(element('p', 'gold-text', [line == null ? this.j4c_1.j4a(258, [run.x4f_1.m()]) : line]));
   }
-  var tmp2_safe_receiver = run.t4f_1;
+  var tmp2_safe_receiver = run.y4f_1;
   if (tmp2_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    card.append(element('p', 'good', [this.h4c_1.i4a(294, [tmp2_safe_receiver.u1p(), 3])]));
+    card.append(element('p', 'good', [this.j4c_1.j4a(300, [tmp2_safe_receiver.u1p(), 3])]));
   }
-  var tmp_1 = this.h4c_1.i4a(64, []);
-  var again = button(this, tmp_1, MenuChoices$play$ref(this.j4c_1));
-  var tmp_2 = this.h4c_1.i4a(65, []);
-  var home = button(this, tmp_2, MenuChoices$goHome$ref(this.j4c_1));
+  var tmp_1 = this.j4c_1.j4a(64, []);
+  var again = button(this, tmp_1, MenuChoices$play$ref(this.l4c_1));
+  var tmp_2 = this.j4c_1.j4a(65, []);
+  var home = button(this, tmp_2, MenuChoices$goHome$ref(this.l4c_1));
   card.append(again, home);
   openAfterPause(this, card, listOf_0([again, home]));
 };
-protoOf(WebMenus).q4d = function (data, focus, message) {
+protoOf(WebMenus).s4d = function (data, focus, message) {
   var row = element('div', 'strip group', []);
   row.addEventListener('wheel', WebMenus$showFriends$lambda(row));
   var focused = null;
@@ -52256,35 +52323,44 @@ protoOf(WebMenus).q4d = function (data, focus, message) {
   while (_iterator__ex2g4s.j()) {
     var friend = _iterator__ex2g4s.k();
     var unlocked = data.m41_1.q(friend);
-    var status = friend.equals(data.n41_1) ? element('span', '', [this.h4c_1.i4a(80, [])]) : unlocked ? element('span', '', [this.h4c_1.i4a(81, [])]) : basketLabel(friend.y10_1);
+    var status = friend.equals(data.n41_1) ? element('span', '', [this.j4c_1.j4a(80, [])]) : unlocked ? element('span', '', [this.j4c_1.j4a(81, [])]) : basketLabel(friend.y10_1);
     var tmp = 'tile' + (unlocked || Progress_instance.x42(data, friend) ? '' : ' dim') + (friend.equals(data.n41_1) ? ' chosen' : '');
     var tmp_0 = WebMenus$showFriends$lambda_0(this, friend);
     var tmp_1 = WebMenus$showFriends$lambda_1(this, friend);
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    var tmp$ret$0 = [element('strong', '', [this.h4c_1.a3k(friend)]), status];
-    var button_0 = this.i4c_1.d48(tmp, true, VOID, tmp_0, tmp_1, tmp$ret$0);
+    var tmp$ret$0 = [element('strong', '', [this.j4c_1.a3k(friend)]), status];
+    var button_0 = this.k4c_1.d48(tmp, true, VOID, tmp_0, tmp_1, tmp$ret$0);
     row.append(button_0);
     if (friend.equals(focus))
       focused = button_0;
   }
-  var tmp_2 = element('h2', '', [this.h4c_1.i4a(66, [])]);
+  var tmp_2 = element('h2', '', [this.j4c_1.j4a(66, [])]);
   var tmp_3 = element('p', 'note', [message == null ? basketLabel(data.l41_1, true) : message]);
-  var tmp_4 = this.h4c_1.i4a(163, []);
-  var card = element('div', 'card full', [tmp_2, tmp_3, row, button(this, tmp_4, MenuChoices$goHome$ref(this.j4c_1))]);
+  var tmp_4 = this.j4c_1.j4a(169, []);
+  var card = element('div', 'card full', [tmp_2, tmp_3, row, button(this, tmp_4, MenuChoices$goHome$ref(this.l4c_1))]);
   open_0(this, card, 'high', focused);
 };
-protoOf(WebMenus).c4e = function (friend) {
-  var tmp = this.h4c_1.i4a(85, []);
+protoOf(WebMenus).a4e = function () {
+  var tmp = this.j4c_1.j4a(137, []);
+  var yes = button(this, tmp, MenuChoices$useNewVersion$ref(this.l4c_1));
+  var tmp_0 = element('h2', '', [this.j4c_1.j4a(132, [])]);
+  var tmp_1 = element('p', 'note', [this.j4c_1.j4a(136, [])]);
+  var tmp_2 = this.j4c_1.j4a(135, []);
+  var card = element('div', 'card', [tmp_0, tmp_1, yes, button(this, tmp_2, MenuChoices$putOffNewVersion$ref(this.l4c_1))]);
+  open_0(this, card, 'high', yes);
+};
+protoOf(WebMenus).h4e = function (friend) {
+  var tmp = this.j4c_1.j4a(85, []);
   var yes = button(this, tmp, WebMenus$showBuyFriend$lambda(this, friend));
-  var tmp_0 = element('h2', '', [this.h4c_1.i4a(83, [this.h4c_1.a3k(friend)])]);
-  var tmp_1 = element('p', 'note', [this.h4c_1.i4a(84, []) + ' ', basketLabel(friend.y10_1)]);
-  var tmp_2 = this.h4c_1.i4a(86, []);
+  var tmp_0 = element('h2', '', [this.j4c_1.j4a(83, [this.j4c_1.a3k(friend)])]);
+  var tmp_1 = element('p', 'note', [this.j4c_1.j4a(84, []) + ' ', basketLabel(friend.y10_1)]);
+  var tmp_2 = this.j4c_1.j4a(86, []);
   var card = element('div', 'card', [tmp_0, tmp_1, yes, button(this, tmp_2, WebMenus$showBuyFriend$lambda_0(this))]);
   open_0(this, card, 'high', yes);
 };
-protoOf(WebMenus).r4d = function (data, focus, message) {
+protoOf(WebMenus).t4d = function (data, focus, message) {
   var row = element('div', 'strip group', []);
   row.addEventListener('wheel', WebMenus$showVillage$lambda(row));
   var line = element('p', 'note', [message == null ? basketLabel(data.l41_1, true) : message]);
@@ -52299,31 +52375,31 @@ protoOf(WebMenus).r4d = function (data, focus, message) {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    var tmp$ret$0 = [element('strong', '', [this.h4c_1.i4a(VillageWords_instance.i47(building), [])]), built ? element('span', '', [this.h4c_1.i4a(426, [])]) : basketLabel(building.b1y_1)];
-    var button_0 = this.i4c_1.d48(tmp, true, VOID, tmp_0, tmp_1, tmp$ret$0);
+    var tmp$ret$0 = [element('strong', '', [this.j4c_1.j4a(VillageWords_instance.i47(building), [])]), built ? element('span', '', [this.j4c_1.j4a(432, [])]) : basketLabel(building.b1y_1)];
+    var button_0 = this.k4c_1.d48(tmp, true, VOID, tmp_0, tmp_1, tmp$ret$0);
     row.append(button_0);
     if (building.equals(focus))
       focused = button_0;
   }
-  var tmp_2 = element('h2', '', [this.h4c_1.i4a(425, [])]);
-  var tmp_3 = this.h4c_1.i4a(163, []);
-  var card = element('div', 'card full village', [element('div', 'heading', [tmp_2, line, button(this, tmp_3, MenuChoices$goHome$ref(this.j4c_1))]), row]);
+  var tmp_2 = element('h2', '', [this.j4c_1.j4a(431, [])]);
+  var tmp_3 = this.j4c_1.j4a(169, []);
+  var card = element('div', 'card full village', [element('div', 'heading', [tmp_2, line, button(this, tmp_3, MenuChoices$goHome$ref(this.l4c_1))]), row]);
   open_0(this, card, 'high', focused);
 };
-protoOf(WebMenus).g4e = function (building) {
-  var tmp = this.h4c_1.i4a(429, []);
+protoOf(WebMenus).l4e = function (building) {
+  var tmp = this.j4c_1.j4a(435, []);
   var yes = button(this, tmp, WebMenus$showBuild$lambda(this, building));
-  var tmp_0 = element('h2', '', [this.h4c_1.i4a(428, [this.h4c_1.i4a(VillageWords_instance.i47(building), [])])]);
-  var tmp_1 = element('p', 'note', [this.h4c_1.i4a(84, []) + ' ', basketLabel(building.b1y_1)]);
-  var tmp_2 = this.h4c_1.i4a(86, []);
+  var tmp_0 = element('h2', '', [this.j4c_1.j4a(434, [this.j4c_1.j4a(VillageWords_instance.i47(building), [])])]);
+  var tmp_1 = element('p', 'note', [this.j4c_1.j4a(84, []) + ' ', basketLabel(building.b1y_1)]);
+  var tmp_2 = this.j4c_1.j4a(86, []);
   var card = element('div', 'card', [tmp_0, tmp_1, yes, button(this, tmp_2, WebMenus$showBuild$lambda_0(this))]);
   open_0(this, card, 'high', yes);
 };
-protoOf(WebMenus).b4e = function (label, short) {
-  return element('span', '', [this.h4c_1.i4a(label, []) + ' ', basketLabel(short)]);
+protoOf(WebMenus).g4e = function (label, short) {
+  return element('span', '', [this.j4c_1.j4a(label, []) + ' ', basketLabel(short)]);
 };
-protoOf(WebMenus).l4e = function (data, want, pay, message) {
-  var hint = element('p', 'note', [message == null ? this.h4c_1.i4a(72, []) : message]);
+protoOf(WebMenus).q4e = function (data, want, pay, message) {
+  var hint = element('p', 'note', [message == null ? this.j4c_1.j4a(72, []) : message]);
   var wantRow = element('div', 'shelf group', []);
   var payRow = element('div', 'shelf group', []);
   var wantTiles = HashMap_init_$Create$();
@@ -52336,37 +52412,37 @@ protoOf(WebMenus).l4e = function (data, want, pay, message) {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    var tmp$ret$0 = [fruitPicture(fruit), element('strong', '', [this.h4c_1.i3h(fruit)]), element('span', '', [this.h4c_1.i4a(70, [data.l41_1.k11(fruit)])])];
-    var tile = this.i4c_1.d48('tile', false, VOID, pick, pick, tmp$ret$0);
+    var tmp$ret$0 = [fruitPicture(fruit), element('strong', '', [this.j4c_1.i3h(fruit)]), element('span', '', [this.j4c_1.j4a(70, [data.l41_1.k11(fruit)])])];
+    var tile = this.k4c_1.d48('tile', false, VOID, pick, pick, tmp$ret$0);
     // Inline function 'kotlin.collections.set' call
     wantTiles.e3(fruit, tile);
     wantRow.append(tile);
   }
   showShop$showPrices(shown, wantTiles, payRow, data, this, pay, payFocus, want);
-  var tmp = element('h2', '', [this.h4c_1.i4a(67, [])]);
-  var tmp_0 = element('p', 'note', [this.h4c_1.i4a(69, [])]);
-  var tmp_1 = element('p', 'note', [this.h4c_1.i4a(71, [])]);
-  var tmp_2 = this.h4c_1.i4a(163, []);
-  var card = element('div', 'card full', [tmp, tmp_0, wantRow, tmp_1, payRow, hint, button(this, tmp_2, MenuChoices$goHome$ref(this.j4c_1))]);
+  var tmp = element('h2', '', [this.j4c_1.j4a(67, [])]);
+  var tmp_0 = element('p', 'note', [this.j4c_1.j4a(69, [])]);
+  var tmp_1 = element('p', 'note', [this.j4c_1.j4a(71, [])]);
+  var tmp_2 = this.j4c_1.j4a(169, []);
+  var card = element('div', 'card full', [tmp, tmp_0, wantRow, tmp_1, payRow, hint, button(this, tmp_2, MenuChoices$goHome$ref(this.l4c_1))]);
   var tmp1_elvis_lhs = payFocus._v;
   var focus = tmp1_elvis_lhs == null ? wantTiles.e1(want) : tmp1_elvis_lhs;
   open_0(this, card, '', focus);
 };
-protoOf(WebMenus).j4e = function (data, want, pay, message, $super) {
+protoOf(WebMenus).o4e = function (data, want, pay, message, $super) {
   pay = pay === VOID ? null : pay;
   message = message === VOID ? null : message;
   var tmp;
   if ($super === VOID) {
-    this.l4e(data, want, pay, message);
+    this.q4e(data, want, pay, message);
     tmp = Unit_instance;
   } else {
-    tmp = $super.l4e.call(this, data, want, pay, message);
+    tmp = $super.q4e.call(this, data, want, pay, message);
   }
   return tmp;
 };
-protoOf(WebMenus).s4e = function (data) {
-  var tmp = this.h4c_1;
-  return open_1(this, new WebBook(tmp, this.i4c_1, data, MenuChoices$goHome$ref(this.j4c_1)), '');
+protoOf(WebMenus).x4e = function (data) {
+  var tmp = this.j4c_1;
+  return open_1(this, new WebBook(tmp, this.k4c_1, data, MenuChoices$goHome$ref(this.l4c_1)), '');
 };
 function Setting_MODE_getInstance() {
   static_init_69();
@@ -52397,62 +52473,62 @@ function Setting_CONTROLS_getInstance() {
   return Setting_CONTROLS_instance;
 }
 function showShells($this, shells) {
-  $this.v4b_1.textContent = $this.u4b_1.i4a(282, [shells.w2r_1, 5]);
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
-  $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.m46(shells.v2r_1, get_touchScreen()), []);
-  show($this.b4c_1, true);
+  $this.x4b_1.textContent = $this.w4b_1.j4a(288, [shells.w2r_1, 5]);
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
+  $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.m46(shells.v2r_1, get_touchScreen()), []);
+  show($this.d4c_1, true);
 }
 function showDurian($this, durian) {
   var hearts = element('span', '', []);
   fillHearts(hearts, durian.c2s_1, 3);
-  $this.v4b_1.replaceChildren(hearts, element('span', 'left', [$this.u4b_1.i4a(329, [durian.d2s_1])]));
+  $this.x4b_1.replaceChildren(hearts, element('span', 'left', [$this.w4b_1.j4a(335, [durian.d2s_1])]));
   if (durian.e2s_1 > 0) {
-    $this.v4b_1.append(basketLabel(Companion_getInstance_25().v10([to(Fruit_DURIAN_getInstance(), durian.e2s_1)])));
+    $this.x4b_1.append(basketLabel(Companion_getInstance_25().v10([to(Fruit_DURIAN_getInstance(), durian.e2s_1)])));
   }
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
   var tmp0_safe_receiver = durian.b2s_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.n46(tmp0_safe_receiver), []);
+    $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.n46(tmp0_safe_receiver), []);
   }
-  show($this.b4c_1, !(durian.b2s_1 == null));
+  show($this.d4c_1, !(durian.b2s_1 == null));
 }
 function showWau($this, wau) {
   var hearts = element('span', '', []);
   fillHearts(hearts, wau.k2s_1, 3);
-  $this.v4b_1.replaceChildren(hearts, element('span', 'left', [$this.u4b_1.i4a(329, [wau.l2s_1])]));
+  $this.x4b_1.replaceChildren(hearts, element('span', 'left', [$this.w4b_1.j4a(335, [wau.l2s_1])]));
   if (wau.m2s_1 > 0) {
-    $this.v4b_1.append(element('span', '', [$this.u4b_1.i4a(340, [wau.m2s_1])]));
+    $this.x4b_1.append(element('span', '', [$this.w4b_1.j4a(346, [wau.m2s_1])]));
   }
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
   var tmp0_safe_receiver = wau.j2s_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.o46(tmp0_safe_receiver), []);
+    $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.o46(tmp0_safe_receiver), []);
   }
-  show($this.b4c_1, !(wau.j2s_1 == null));
+  show($this.d4c_1, !(wau.j2s_1 == null));
 }
 function showTimun($this, timun) {
   var hearts = element('span', '', []);
   fillHearts(hearts, timun.f2t_1, 3);
-  $this.v4b_1.replaceChildren(hearts, element('span', 'left', ['' + timun.g2t_1 + '/' + timun.h2t_1]));
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
+  $this.x4b_1.replaceChildren(hearts, element('span', 'left', ['' + timun.g2t_1 + '/' + timun.h2t_1]));
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
   var tmp0_safe_receiver = timun.e2t_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.p46(tmp0_safe_receiver), []);
+    $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.p46(tmp0_safe_receiver), []);
   }
-  show($this.b4c_1, !(timun.e2t_1 == null));
+  show($this.d4c_1, !(timun.e2t_1 == null));
 }
 function showMatch($this, match) {
   // Inline function 'kotlin.collections.map' call
@@ -52462,7 +52538,7 @@ function showMatch($this, match) {
   var _iterator__ex2g4s = this_0.i();
   while (_iterator__ex2g4s.j()) {
     var item = _iterator__ex2g4s.k();
-    var tmp$ret$2 = $this.u4b_1.a3k(item);
+    var tmp$ret$2 = $this.w4b_1.a3k(item);
     destination.h(tmp$ret$2);
   }
   var names = destination;
@@ -52472,7 +52548,7 @@ function showMatch($this, match) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = $this.u4b_1.i4a(MiniWords_instance.r35(tmp0_safe_receiver), []);
+    tmp = $this.w4b_1.j4a(MiniWords_instance.r35(tmp0_safe_receiver), []);
   }
   // Inline function 'kotlin.text.orEmpty' call
   var tmp0_elvis_lhs = tmp;
@@ -52485,21 +52561,21 @@ function showMatch($this, match) {
     tmp_0 = match.p2t_1;
   }
   var player = names.p(tmp_0);
-  $this.v4b_1.textContent = match.n2t_1 ? $this.u4b_1.i4a(356, [names.p(0), match.q2t_1.p(0), names.p(1), match.q2t_1.p(1)]) : $this.u4b_1.i4a(380, [match.q2t_1.p(0), match.r2t_1]);
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
+  $this.x4b_1.textContent = match.n2t_1 ? $this.w4b_1.j4a(362, [names.p(0), match.q2t_1.p(0), names.p(1), match.q2t_1.p(1)]) : $this.w4b_1.j4a(386, [match.q2t_1.p(0), match.r2t_1]);
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
   var ofPlayer = match.m2t_1.equals(Hint_CHOOSE_getInstance_0()) || match.m2t_1.equals(Hint_WON_getInstance_0());
-  $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.s46(match.m2t_1, match.n2t_1, get_touchScreen()), [ofPlayer ? player : kuih, player]);
-  show($this.b4c_1, true);
+  $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.s46(match.m2t_1, match.n2t_1, get_touchScreen()), [ofPlayer ? player : kuih, player]);
+  show($this.d4c_1, true);
 }
 function showRace($this, race, before) {
-  $this.c4c_1.i4g(race, $this.u4b_1);
+  $this.e4c_1.n4g(race, $this.w4b_1);
   if (!(before == null) && equals(before.b2u_1, race.b2u_1))
     return Unit_instance;
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
   var tmp0 = race.d2u_1;
-  var tmp2_map_this = $this.u4b_1;
+  var tmp2_map_this = $this.w4b_1;
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(tmp0, 10));
@@ -52515,34 +52591,34 @@ function showRace($this, race, before) {
     null;
   else {
     // Inline function 'kotlin.let' call
-    var tmp = $this.u4b_1;
+    var tmp = $this.w4b_1;
     var tmp_0 = MiniWords_instance.u46(tmp0_safe_receiver, race.c2u_1, get_touchScreen());
     var tmp0_elvis_lhs = race.i2u_1;
-    $this.b4c_1.textContent = tmp.i4a(tmp_0, [names.p(tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs), last_0(names)]);
+    $this.d4c_1.textContent = tmp.j4a(tmp_0, [names.p(tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs), last_0(names)]);
   }
-  show($this.b4c_1, !(race.b2u_1 == null));
+  show($this.d4c_1, !(race.b2u_1 == null));
 }
 function showGong($this, gong, before) {
-  $this.c4c_1.j4g(gong.q2u_1, $this.u4b_1);
+  $this.e4c_1.o4g(gong.q2u_1, $this.w4b_1);
   if (!(before == null) && equals(before.n2u_1, gong.n2u_1) && before.o2u_1 === gong.o2u_1 && before.p2u_1 === gong.p2u_1)
     return Unit_instance;
   var hearts = element('span', '', []);
   fillHearts(hearts, gong.o2u_1, 3);
-  $this.v4b_1.replaceChildren(hearts, element('span', 'left', [$this.u4b_1.i4a(416, [gong.p2u_1])]));
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
+  $this.x4b_1.replaceChildren(hearts, element('span', 'left', [$this.w4b_1.j4a(422, [gong.p2u_1])]));
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
   var tmp0_safe_receiver = gong.n2u_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.q46(tmp0_safe_receiver), []);
+    $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.q46(tmp0_safe_receiver), []);
   }
-  show($this.b4c_1, !(gong.n2u_1 == null));
+  show($this.d4c_1, !(gong.n2u_1 == null));
 }
 function showCongkak($this, congkak) {
   var tmp0 = congkak.u2s_1;
-  var tmp2_map_this = $this.u4b_1;
+  var tmp2_map_this = $this.w4b_1;
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(tmp0, 10));
@@ -52553,26 +52629,26 @@ function showCongkak($this, congkak) {
     destination.h(tmp$ret$2);
   }
   var names = destination;
-  $this.v4b_1.textContent = $this.u4b_1.i4a(356, [names.p(0), congkak.w2s_1.p(0), names.p(1), congkak.w2s_1.p(1)]);
-  show($this.w4b_1, false);
-  $this.a4c_1.classList.remove('announce');
-  $this.b4c_1.textContent = $this.u4b_1.i4a(MiniWords_instance.r46(congkak.t2s_1, get_touchScreen()), [names.p(congkak.a2t()), congkak.y2s_1]);
-  show($this.b4c_1, true);
+  $this.x4b_1.textContent = $this.w4b_1.j4a(362, [names.p(0), congkak.w2s_1.p(0), names.p(1), congkak.w2s_1.p(1)]);
+  show($this.y4b_1, false);
+  $this.c4c_1.classList.remove('announce');
+  $this.d4c_1.textContent = $this.w4b_1.j4a(MiniWords_instance.r46(congkak.t2s_1, get_touchScreen()), [names.p(congkak.a2t()), congkak.y2s_1]);
+  show($this.d4c_1, true);
 }
 function showCount($this, count, before) {
-  $this.v4b_1.textContent = $this.u4b_1.i4a(282, [count.o2r_1, count.p2r_1]);
+  $this.x4b_1.textContent = $this.w4b_1.j4a(288, [count.o2r_1, count.p2r_1]);
   if (!equals(count.n2r_1, before == null ? null : before.n2r_1)) {
-    $this.w4b_1.replaceChildren();
+    $this.y4b_1.replaceChildren();
     var _iterator__ex2g4s = count.n2r_1.i();
     while (_iterator__ex2g4s.j()) {
       var n = _iterator__ex2g4s.k();
       var tmp = n == null ? 'gap' : '';
       var tmp1_elvis_lhs = n == null ? null : n.toString();
-      $this.w4b_1.append(element('span', tmp, [tmp1_elvis_lhs == null ? '?' : tmp1_elvis_lhs]));
+      $this.y4b_1.append(element('span', tmp, [tmp1_elvis_lhs == null ? '?' : tmp1_elvis_lhs]));
     }
     // Inline function 'kotlin.collections.isNotEmpty' call
     var tmp$ret$0 = !count.n2r_1.l();
-    show($this.w4b_1, tmp$ret$0);
+    show($this.y4b_1, tmp$ret$0);
   }
   var number = count.q2r_1;
   var tmp_0;
@@ -52582,16 +52658,16 @@ function showCount($this, count, before) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    $this.y4b_1.textContent = number.toString();
-    $this.z4b_1.textContent = NumberWords_getInstance().d47(number, $this.u4b_1.i4a(424, []));
-    replay($this.a4c_1, 'announce');
+    $this.a4c_1.textContent = number.toString();
+    $this.b4c_1.textContent = NumberWords_getInstance().d47(number, $this.w4b_1.j4a(430, []));
+    replay($this.c4c_1, 'announce');
   } else {
     if (before == null) {
-      $this.a4c_1.classList.remove('announce');
+      $this.c4c_1.classList.remove('announce');
     }
   }
-  $this.b4c_1.textContent = $this.u4b_1.i4a(count.r2r_1 ? 305 : get_touchScreen() ? 304 : 303, []);
-  show($this.b4c_1, count.m2r_1.equals(State_READY_getInstance_0()) || count.r2r_1);
+  $this.d4c_1.textContent = $this.w4b_1.j4a(count.r2r_1 ? 311 : get_touchScreen() ? 310 : 309, []);
+  show($this.d4c_1, count.m2r_1.equals(State_READY_getInstance_0()) || count.r2r_1);
 }
 function WebMiniHud$lambda($onPause) {
   return function () {
@@ -52600,33 +52676,33 @@ function WebMiniHud$lambda($onPause) {
   };
 }
 function WebMiniHud(parent, words, onPause) {
-  this.u4b_1 = words;
-  this.v4b_1 = element('div', 'panel progress', []);
-  this.w4b_1 = element('div', 'card numbers', []);
-  this.x4b_1 = element('button', 'pause', []);
-  this.y4b_1 = element('div', 'figure', []);
-  this.z4b_1 = element('div', 'word', []);
-  this.a4c_1 = element('div', 'card said', [this.y4b_1, this.z4b_1]);
-  this.b4c_1 = element('div', 'card hint', []);
-  this.c4c_1 = new WebRaceHud();
-  this.d4c_1 = element('div', 'hud counting', [this.c4c_1.h4g_1, element('div', 'top', [this.v4b_1, this.x4b_1]), this.w4b_1, this.a4c_1, this.b4c_1]);
-  this.e4c_1 = null;
-  this.x4b_1.type = 'button';
-  this.x4b_1.tabIndex = -1;
-  this.x4b_1.addEventListener('click', WebMiniHud$lambda(onPause));
-  parent.append(this.d4c_1);
-  this.s4d(this.u4b_1);
-  this.g4c(false);
+  this.w4b_1 = words;
+  this.x4b_1 = element('div', 'panel progress', []);
+  this.y4b_1 = element('div', 'card numbers', []);
+  this.z4b_1 = element('button', 'pause', []);
+  this.a4c_1 = element('div', 'figure', []);
+  this.b4c_1 = element('div', 'word', []);
+  this.c4c_1 = element('div', 'card said', [this.a4c_1, this.b4c_1]);
+  this.d4c_1 = element('div', 'card hint', []);
+  this.e4c_1 = new WebRaceHud();
+  this.f4c_1 = element('div', 'hud counting', [this.e4c_1.m4g_1, element('div', 'top', [this.x4b_1, this.z4b_1]), this.y4b_1, this.c4c_1, this.d4c_1]);
+  this.g4c_1 = null;
+  this.z4b_1.type = 'button';
+  this.z4b_1.tabIndex = -1;
+  this.z4b_1.addEventListener('click', WebMiniHud$lambda(onPause));
+  parent.append(this.f4c_1);
+  this.u4d(this.w4b_1);
+  this.i4c(false);
 }
-protoOf(WebMiniHud).s4d = function (words) {
-  this.u4b_1 = words;
-  this.x4b_1.setAttribute('aria-label', words.i4a(43, []));
+protoOf(WebMiniHud).u4d = function (words) {
+  this.w4b_1 = words;
+  this.z4b_1.setAttribute('aria-label', words.j4a(43, []));
 };
-protoOf(WebMiniHud).g4c = function (visible) {
-  return show(this.d4c_1, visible);
+protoOf(WebMiniHud).i4c = function (visible) {
+  return show(this.f4c_1, visible);
 };
-protoOf(WebMiniHud).f4c = function (mini) {
-  var tmp0_safe_receiver = this.e4c_1;
+protoOf(WebMiniHud).h4c = function (mini) {
+  var tmp0_safe_receiver = this.g4c_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -52641,8 +52717,8 @@ protoOf(WebMiniHud).f4c = function (mini) {
     tmp = tmp_0;
   }
   var before = tmp;
-  this.e4c_1 = mini;
-  this.d4c_1.classList.toggle('no-numbers', !(mini instanceof CountSnapshot));
+  this.g4c_1 = mini;
+  this.f4c_1.classList.toggle('no-numbers', !(mini instanceof CountSnapshot));
   var tmp_1;
   var tmp_2;
   var tmp_3;
@@ -52685,28 +52761,28 @@ protoOf(WebMiniHud).f4c = function (mini) {
     }
     tmp_1 = tmp_7;
   }
-  this.d4c_1.classList.toggle('beside', tmp_1);
+  this.f4c_1.classList.toggle('beside', tmp_1);
   var tmp_8;
   if (mini instanceof SiputSnapshot) {
     tmp_8 = 'hidden';
   } else {
     tmp_8 = '';
   }
-  this.v4b_1.style.visibility = tmp_8;
+  this.x4b_1.style.visibility = tmp_8;
   var tmp_9;
   if (mini instanceof SiputSnapshot) {
     tmp_9 = true;
   } else {
     tmp_9 = mini instanceof GongSnapshot;
   }
-  show(this.c4c_1.h4g_1, tmp_9);
+  show(this.e4c_1.m4g_1, tmp_9);
   var tmp_10;
   if (mini instanceof SiputSnapshot) {
     tmp_10 = mini.c2u_1;
   } else {
     tmp_10 = false;
   }
-  this.d4c_1.classList.toggle('for-two', tmp_10);
+  this.f4c_1.classList.toggle('for-two', tmp_10);
   if (mini instanceof CountSnapshot) {
     showCount(this, mini, before instanceof CountSnapshot ? before : null);
   } else {
@@ -52746,7 +52822,7 @@ protoOf(WebMiniHud).f4c = function (mini) {
   }
 };
 function speak($this, said, words) {
-  var iterator = $this.g4g_1.i();
+  var iterator = $this.l4g_1.i();
   var index = 0;
   $l$loop: while (iterator.j()) {
     var i = index;
@@ -52756,7 +52832,7 @@ function speak($this, said, words) {
     show(bubble, !(one == null));
     if (one == null)
       continue $l$loop;
-    say($this, bubble, words.i4a(MiniWords_instance.v46(one.v2t_1), []));
+    say($this, bubble, words.j4a(MiniWords_instance.v46(one.v2t_1), []));
     var tmp = bubble.offsetWidth;
     var half = '' + ((((!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE()) / 2 | 0) + 8 | 0) + 'px';
     bubble.style.left = 'clamp(' + half + ', ' + one.w2t_1 * 100 + '%, 100% - ' + half + ')';
@@ -52782,9 +52858,9 @@ function WebRaceHud() {
       list.h(tmp$ret$4);
     }
      while (inductionVariable < 2);
-  tmp.c4g_1 = list;
-  this.d4g_1 = picture(40);
-  this.e4g_1 = element('div', 'way', [this.d4g_1, this.c4g_1.p(1), this.c4g_1.p(0), element('span', 'flag', ['\uD83C\uDFC1'])]);
+  tmp.h4g_1 = list;
+  this.i4g_1 = picture(40);
+  this.j4g_1 = element('div', 'way', [this.i4g_1, this.h4g_1.p(1), this.h4g_1.p(0), element('span', 'flag', ['\uD83C\uDFC1'])]);
   var tmp_0 = this;
   // Inline function 'kotlin.collections.List' call
   // Inline function 'kotlin.collections.MutableList' call
@@ -52799,7 +52875,7 @@ function WebRaceHud() {
       list_0.h(tmp$ret$9);
     }
      while (inductionVariable_0 < 2);
-  tmp_0.f4g_1 = list_0;
+  tmp_0.k4g_1 = list_0;
   var tmp_1 = this;
   // Inline function 'kotlin.collections.List' call
   // Inline function 'kotlin.collections.MutableList' call
@@ -52814,20 +52890,20 @@ function WebRaceHud() {
       list_1.h(tmp$ret$14);
     }
      while (inductionVariable_1 < 4);
-  tmp_1.g4g_1 = list_1;
-  this.h4g_1 = element('div', 'race', [element('div', 'divider', []), element('div', 'panel track', [this.e4g_1]), this.f4g_1.p(0), this.f4g_1.p(1)]);
-  this.d4g_1.className = 'snail';
-  var _iterator__ex2g4s = this.g4g_1.i();
+  tmp_1.l4g_1 = list_1;
+  this.m4g_1 = element('div', 'race', [element('div', 'divider', []), element('div', 'panel track', [this.j4g_1]), this.k4g_1.p(0), this.k4g_1.p(1)]);
+  this.i4g_1.className = 'snail';
+  var _iterator__ex2g4s = this.l4g_1.i();
   while (_iterator__ex2g4s.j()) {
     var bubble = _iterator__ex2g4s.k();
-    this.h4g_1.append(bubble);
+    this.m4g_1.append(bubble);
   }
-  show(this.h4g_1, false);
+  show(this.m4g_1, false);
 }
-protoOf(WebRaceHud).i4g = function (race, words) {
-  this.h4g_1.classList.remove('only-words');
-  this.h4g_1.classList.toggle('two', race.c2u_1);
-  var iterator = this.c4g_1.i();
+protoOf(WebRaceHud).n4g = function (race, words) {
+  this.m4g_1.classList.remove('only-words');
+  this.m4g_1.classList.toggle('two', race.c2u_1);
+  var iterator = this.h4g_1.i();
   var index = 0;
   while (iterator.j()) {
     var i = index;
@@ -52842,9 +52918,9 @@ protoOf(WebRaceHud).i4g = function (race, words) {
       runner.style.left = '' + tmp0_safe_receiver * 100 + '%';
     }
   }
-  show(this.d4g_1, !race.c2u_1);
-  this.d4g_1.style.left = '' + race.f2u_1 * 100 + '%';
-  var iterator_0 = this.f4g_1.i();
+  show(this.i4g_1, !race.c2u_1);
+  this.i4g_1.style.left = '' + race.f2u_1 * 100 + '%';
+  var iterator_0 = this.k4g_1.i();
   var index_0 = 0;
   while (iterator_0.j()) {
     var i_0 = index_0;
@@ -52857,14 +52933,14 @@ protoOf(WebRaceHud).i4g = function (race, words) {
   }
   speak(this, race.g2u_1, words);
 };
-protoOf(WebRaceHud).j4g = function (said, words) {
-  this.h4g_1.classList.add('only-words');
+protoOf(WebRaceHud).o4g = function (said, words) {
+  this.m4g_1.classList.add('only-words');
   speak(this, said, words);
 };
 function after($this, millis, then) {
   var tmp = $this;
   // Inline function 'kotlin.js.unsafeCast' call
-  tmp.s4c_1 = get_window().setTimeout(then, millis);
+  tmp.u4c_1 = get_window().setTimeout(then, millis);
 }
 function write_0($this, page) {
   var tmp;
@@ -52882,17 +52958,17 @@ function write_0($this, page) {
   var line = _destruct__k2r9zo.s9();
   var shown = element('div', 'shown', [picture(entry.b46_1)]);
   if (page instanceof Find) {
-    shown.append(element('p', 'gift', [$this.n4c_1.i4a(258, []), element('span', 'amount', [fruitPicture(page.x1s_1), '1'])]));
+    shown.append(element('p', 'gift', [$this.p4c_1.j4a(264, []), element('span', 'amount', [fruitPicture(page.x1s_1), '1'])]));
   }
-  return element('div', 'written', [element('h2', '', [$this.n4c_1.i4a(line, [])]), element('div', 'telling', [shown, element('div', '', [element('h3', '', [$this.n4c_1.i4a(entry.z45_1, [])]), element('p', 'story', [$this.n4c_1.i4a(entry.a46_1, [])])])]), element('p', 'go-on', [$this.n4c_1.k4g()])]);
+  return element('div', 'written', [element('h2', '', [$this.p4c_1.j4a(line, [])]), element('div', 'telling', [shown, element('div', '', [element('h3', '', [$this.p4c_1.j4a(entry.z45_1, [])]), element('p', 'story', [$this.p4c_1.j4a(entry.a46_1, [])])])]), element('p', 'go-on', [$this.p4c_1.p4g()])]);
 }
 function Companion_79() {
-  this.l4g_1 = 700;
-  this.m4g_1 = 380;
-  this.n4g_1 = 350;
-  this.o4g_1 = 650;
-  this.p4g_1 = 28.0;
-  this.q4g_1 = 60;
+  this.q4g_1 = 700;
+  this.r4g_1 = 380;
+  this.s4g_1 = 350;
+  this.t4g_1 = 650;
+  this.u4g_1 = 28.0;
+  this.v4g_1 = 60;
 }
 var Companion_instance_79;
 function Companion_getInstance_78() {
@@ -52902,11 +52978,11 @@ function WebScroll$lambda(this$0) {
   return function (e) {
     var tmp = this$0;
     // Inline function 'kotlin.js.unsafeCast' call
-    tmp.t4c_1 = e.clientX;
+    tmp.v4c_1 = e.clientX;
     var tmp_0 = this$0;
     // Inline function 'kotlin.js.unsafeCast' call
-    tmp_0.u4c_1 = e.clientY;
-    this$0.v4c_1 = this$0.w4c_1;
+    tmp_0.w4c_1 = e.clientY;
+    this$0.x4c_1 = this$0.y4c_1;
     return Unit_instance;
   };
 }
@@ -52914,12 +52990,12 @@ function WebScroll$lambda_0(this$0, $onTap) {
   return function (e) {
     var tmp;
     var tmp_0;
-    if (this$0.v4c_1) {
+    if (this$0.x4c_1) {
       // Inline function 'kotlin.js.unsafeCast' call
-      var tmp0 = e.clientX - this$0.t4c_1;
+      var tmp0 = e.clientX - this$0.v4c_1;
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.math.hypot' call
-      var y = e.clientY - this$0.u4c_1;
+      var y = e.clientY - this$0.w4c_1;
       tmp_0 = hypot(tmp0, y) < 28.0;
     } else {
       tmp_0 = false;
@@ -52932,14 +53008,14 @@ function WebScroll$lambda_0(this$0, $onTap) {
 }
 function WebScroll$open$lambda(this$0) {
   return function () {
-    this$0.w4c_1 = true;
-    this$0.q4c_1.classList.add('read');
+    this$0.y4c_1 = true;
+    this$0.s4c_1.classList.add('read');
     return Unit_instance;
   };
 }
 function WebScroll$rollUp$lambda(this$0, $then) {
   return function () {
-    this$0.o4d();
+    this$0.q4d();
     $then();
     return Unit_instance;
   };
@@ -52952,33 +53028,33 @@ function WebScroll$countDown$say$lambda($number, this$0, $then, $onCount) {
 }
 function countDown$say(this$0, $then, $onCount, number) {
   if (number === 0) {
-    this$0.o4d();
+    this$0.q4d();
     $then();
     return Unit_instance;
   }
-  this$0.p4c_1.textContent = number.toString();
-  replay(this$0.p4c_1, 'pop');
+  this$0.r4c_1.textContent = number.toString();
+  replay(this$0.r4c_1, 'pop');
   $onCount();
   after(this$0, 650, WebScroll$countDown$say$lambda(number, this$0, $then, $onCount));
 }
 function WebScroll(parent, words, onTap) {
-  this.n4c_1 = words;
-  this.o4c_1 = element('div', 'layer scroll-layer', []);
-  this.p4c_1 = element('div', 'count', []);
-  this.q4c_1 = null;
-  this.r4c_1 = null;
+  this.p4c_1 = words;
+  this.q4c_1 = element('div', 'layer scroll-layer', []);
+  this.r4c_1 = element('div', 'count', []);
   this.s4c_1 = null;
-  this.t4c_1 = 0.0;
-  this.u4c_1 = 0.0;
-  this.v4c_1 = false;
-  this.w4c_1 = false;
-  this.o4c_1.addEventListener('pointerdown', WebScroll$lambda(this));
-  this.o4c_1.addEventListener('click', WebScroll$lambda_0(this, onTap));
-  parent.append(this.o4c_1, this.p4c_1);
-  this.o4d();
+  this.t4c_1 = null;
+  this.u4c_1 = null;
+  this.v4c_1 = 0.0;
+  this.w4c_1 = 0.0;
+  this.x4c_1 = false;
+  this.y4c_1 = false;
+  this.q4c_1.addEventListener('pointerdown', WebScroll$lambda(this));
+  this.q4c_1.addEventListener('click', WebScroll$lambda_0(this, onTap));
+  parent.append(this.q4c_1, this.r4c_1);
+  this.q4d();
 }
-protoOf(WebScroll).x4c = function (page) {
-  this.o4d();
+protoOf(WebScroll).z4c = function (page) {
+  this.q4d();
   var tmp = this;
   var tmp0_elvis_lhs = write_0(this, page);
   var tmp_0;
@@ -52987,44 +53063,44 @@ protoOf(WebScroll).x4c = function (page) {
   } else {
     tmp_0 = tmp0_elvis_lhs;
   }
-  tmp.r4c_1 = element('div', 'paper', [tmp_0]);
-  this.q4c_1 = element('div', 'scroll', [element('div', 'rod', []), this.r4c_1, element('div', 'rod', [])]);
-  this.o4c_1.append(this.q4c_1);
-  show(this.o4c_1, true);
-  var height = this.r4c_1.scrollHeight;
-  this.q4c_1.classList.add('open');
-  this.r4c_1.style.height = '' + height + 'px';
+  tmp.t4c_1 = element('div', 'paper', [tmp_0]);
+  this.s4c_1 = element('div', 'scroll', [element('div', 'rod', []), this.t4c_1, element('div', 'rod', [])]);
+  this.q4c_1.append(this.s4c_1);
+  show(this.q4c_1, true);
+  var height = this.t4c_1.scrollHeight;
+  this.s4c_1.classList.add('open');
+  this.t4c_1.style.height = '' + height + 'px';
   after(this, 1050, WebScroll$open$lambda(this));
 };
-protoOf(WebScroll).l4d = function (then) {
-  this.w4c_1 = false;
-  this.q4c_1.classList.remove('read');
-  this.q4c_1.classList.remove('open');
-  this.r4c_1.style.height = '0';
+protoOf(WebScroll).n4d = function (then) {
+  this.y4c_1 = false;
+  this.s4c_1.classList.remove('read');
+  this.s4c_1.classList.remove('open');
+  this.t4c_1.style.height = '0';
   after(this, 380, WebScroll$rollUp$lambda(this, then));
 };
-protoOf(WebScroll).u4d = function (onCount, then) {
-  this.o4d();
-  show(this.p4c_1, true);
+protoOf(WebScroll).w4d = function (onCount, then) {
+  this.q4d();
+  show(this.r4c_1, true);
   countDown$say(this, then, onCount, 3);
 };
-protoOf(WebScroll).o4d = function () {
-  var tmp0_safe_receiver = this.s4c_1;
+protoOf(WebScroll).q4d = function () {
+  var tmp0_safe_receiver = this.u4c_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     get_window().clearTimeout(tmp0_safe_receiver);
   }
-  this.s4c_1 = null;
-  this.w4c_1 = false;
-  this.o4c_1.replaceChildren();
-  show(this.o4c_1, false);
-  show(this.p4c_1, false);
+  this.u4c_1 = null;
+  this.y4c_1 = false;
+  this.q4c_1.replaceChildren();
+  show(this.q4c_1, false);
+  show(this.r4c_1, false);
 };
-protoOf(WebScroll).v4d = function (lines) {
-  if (this.w4c_1) {
-    this.r4c_1.scrollTop += imul_0(lines, 60);
+protoOf(WebScroll).x4d = function (lines) {
+  if (this.y4c_1) {
+    this.t4c_1.scrollTop += imul_0(lines, 60);
   }
 };
 function now($this) {
@@ -53033,8 +53109,8 @@ function now($this) {
 }
 function tick($this) {
   var now_0 = now($this);
-  var tick = $this.c4d_1.r45(numberToLong(now_0 - $this.h4d_1));
-  $this.h4d_1 = now_0;
+  var tick = $this.e4d_1.r45(numberToLong(now_0 - $this.j4d_1));
+  $this.j4d_1 = now_0;
   updateLabel($this);
   var tmp0_safe_receiver = tick.n45_1;
   if (tmp0_safe_receiver == null)
@@ -53044,32 +53120,32 @@ function tick($this) {
     warn($this, tmp0_safe_receiver);
   }
   if (tick.o45_1) {
-    get_window().clearInterval($this.g4d_1);
-    $this.g4d_1 = null;
+    get_window().clearInterval($this.i4d_1);
+    $this.i4d_1 = null;
     save($this);
-    $this.k4d_1 = true;
-    $this.b4d_1.a4f();
-    $this.j4d_1 = 0;
+    $this.m4d_1 = true;
+    $this.d4d_1.f4f();
+    $this.l4d_1 = 0;
     ask_0($this);
-  } else if (compare(subtract($this.i4d_1, $this.c4d_1.p45_1), new Long(10000, 0)) >= 0) {
+  } else if (compare(subtract($this.k4d_1, $this.e4d_1.p45_1), new Long(10000, 0)) >= 0) {
     save($this);
   }
 }
 function save($this) {
-  $this.i4d_1 = $this.c4d_1.p45_1;
-  $this.a4d_1.g45(coerceAtLeast_1($this.c4d_1.p45_1, new Long(1, 0)));
+  $this.k4d_1 = $this.e4d_1.p45_1;
+  $this.c4d_1.g45(coerceAtLeast_1($this.e4d_1.p45_1, new Long(1, 0)));
 }
 function updateLabel($this) {
   var options = {hour: 'numeric', minute: '2-digit'};
   // Inline function 'kotlin.js.unsafeCast' call
-  var clock = (new Date()).toLocaleTimeString($this.y4c_1.h4a_1 ? 'ms-MY' : 'en-MY', options);
-  $this.d4d_1.textContent = $this.y4c_1.i4a(116, [clock, TimerRules_getInstance().m45($this.c4d_1.p45_1)]);
+  var clock = (new Date()).toLocaleTimeString($this.a4d_1.i4a_1 ? 'ms-MY' : 'en-MY', options);
+  $this.f4d_1.textContent = $this.a4d_1.j4a(116, [clock, TimerRules_getInstance().m45($this.e4d_1.p45_1)]);
 }
 function warn($this, minutes) {
-  $this.e4d_1.textContent = minutes.toString();
-  show($this.e4d_1, true);
+  $this.g4d_1.textContent = minutes.toString();
+  show($this.g4d_1, true);
   get_window().setTimeout(WebTimer$warn$lambda($this), 5000);
-  $this.b4d_1.z4e();
+  $this.d4d_1.e4f();
 }
 function ask_0($this) {
   var question = MathGate_instance.x45();
@@ -53081,23 +53157,23 @@ function ask_0($this) {
   while (_iterator__ex2g4s.j()) {
     var item = _iterator__ex2g4s.k();
     var tmp = item.toString();
-    var tmp$ret$2 = $this.z4c_1.c48(tmp, WebTimer$ask$lambda(item, question, $this));
+    var tmp$ret$2 = $this.b4d_1.c48(tmp, WebTimer$ask$lambda(item, question, $this));
     destination.h(tmp$ret$2);
   }
   var answers = destination;
-  var card = element('div', 'card', [element('h2', '', [$this.y4c_1.i4a(117, [])]), element('p', 'note', [$this.y4c_1.i4a(118, [])]), element('p', 'sum', [$this.y4c_1.i4a(119, [question.t45_1, question.u45_1])])]);
+  var card = element('div', 'card', [element('h2', '', [$this.a4d_1.j4a(117, [])]), element('p', 'note', [$this.a4d_1.j4a(118, [])]), element('p', 'sum', [$this.a4d_1.j4a(119, [question.t45_1, question.u45_1])])]);
   var _iterator__ex2g4s_0 = answers.i();
   while (_iterator__ex2g4s_0.j()) {
     var answer = _iterator__ex2g4s_0.k();
     card.append(answer);
   }
-  if ($this.j4d_1 > 0) {
-    card.append(element('p', 'note', [$this.y4c_1.i4a(120, [])]));
+  if ($this.l4d_1 > 0) {
+    card.append(element('p', 'note', [$this.a4d_1.j4a(120, [])]));
   }
   open_2($this, card, first_0(answers));
 }
 function offerMoreTime($this) {
-  var card = element('div', 'card', [element('h2', '', [$this.y4c_1.i4a(121, [])]), element('p', 'note', [$this.y4c_1.i4a(122, [])])]);
+  var card = element('div', 'card', [element('h2', '', [$this.a4d_1.j4a(121, [])]), element('p', 'note', [$this.a4d_1.j4a(122, [])])]);
   // Inline function 'kotlin.collections.map' call
   var this_0 = TimerRules_getInstance().t44_1;
   // Inline function 'kotlin.collections.mapTo' call
@@ -53105,8 +53181,8 @@ function offerMoreTime($this) {
   var _iterator__ex2g4s = this_0.i();
   while (_iterator__ex2g4s.j()) {
     var item = _iterator__ex2g4s.k();
-    var tmp = $this.y4c_1.z4f(item);
-    var tmp$ret$2 = $this.z4c_1.c48(tmp, WebTimer$offerMoreTime$lambda($this, item));
+    var tmp = $this.a4d_1.e4g(item);
+    var tmp$ret$2 = $this.b4d_1.c48(tmp, WebTimer$offerMoreTime$lambda($this, item));
     destination.h(tmp$ret$2);
   }
   var choices = destination;
@@ -53118,31 +53194,31 @@ function offerMoreTime($this) {
   open_2($this, card, first_0(choices));
 }
 function rest_0($this) {
-  var card = element('div', 'card', [element('h2', '', [$this.y4c_1.i4a(117, [])]), element('p', 'note', [$this.y4c_1.r4g()])]);
+  var card = element('div', 'card', [element('h2', '', [$this.a4d_1.j4a(117, [])]), element('p', 'note', [$this.a4d_1.w4g()])]);
   open_2($this, card, null);
   get_window().setTimeout(WebTimer$rest$lambda($this, card), 60000);
 }
 function open_2($this, card, focus) {
-  $this.f4d_1.replaceChildren(card);
-  show($this.f4d_1, true);
+  $this.h4d_1.replaceChildren(card);
+  show($this.h4d_1, true);
   if (focus == null)
     null;
   else
     focus.focus();
 }
 function extend($this, minutes) {
-  $this.k4d_1 = false;
-  $this.f4d_1.replaceChildren();
-  show($this.f4d_1, false);
-  $this.w4e(minutes);
-  $this.b4d_1.b4f();
-  $this.p4b();
+  $this.m4d_1 = false;
+  $this.h4d_1.replaceChildren();
+  show($this.h4d_1, false);
+  $this.b4f(minutes);
+  $this.d4d_1.g4f();
+  $this.r4b();
 }
 function Companion_80() {
   Companion_instance_80 = this;
-  this.s4g_1 = new Long(10000, 0);
-  this.t4g_1 = 5000;
-  this.u4g_1 = 60000;
+  this.x4g_1 = new Long(10000, 0);
+  this.y4g_1 = 5000;
+  this.z4g_1 = 60000;
 }
 var Companion_instance_80;
 function Companion_getInstance_79() {
@@ -53158,21 +53234,21 @@ function WebTimer$resume$lambda(this$0) {
 }
 function WebTimer$warn$lambda(this$0) {
   return function () {
-    show(this$0.e4d_1, false);
+    show(this$0.g4d_1, false);
     return Unit_instance;
   };
 }
 function WebTimer$ask$lambda($choice, $question, this$0) {
   return function () {
     var tmp;
-    switch (MathGate_instance.y45($choice === $question.b1v(), this$0.j4d_1).k1_1) {
+    switch (MathGate_instance.y45($choice === $question.b1v(), this$0.l4d_1).k1_1) {
       case 0:
         offerMoreTime(this$0);
         tmp = Unit_instance;
         break;
       case 1:
-        var _unary__edvuaz = this$0.j4d_1;
-        this$0.j4d_1 = _unary__edvuaz + 1 | 0;
+        var _unary__edvuaz = this$0.l4d_1;
+        this$0.l4d_1 = _unary__edvuaz + 1 | 0;
         ask_0(this$0);
         tmp = Unit_instance;
         break;
@@ -53195,71 +53271,71 @@ function WebTimer$offerMoreTime$lambda(this$0, $minutes) {
 }
 function WebTimer$rest$lambda$lambda(this$0) {
   return function () {
-    this$0.j4d_1 = 0;
+    this$0.l4d_1 = 0;
     ask_0(this$0);
     return Unit_instance;
   };
 }
 function WebTimer$rest$lambda(this$0, $card) {
   return function () {
-    var tmp = this$0.y4c_1.i4a(146, []);
-    var again = this$0.z4c_1.c48(tmp, WebTimer$rest$lambda$lambda(this$0));
+    var tmp = this$0.a4d_1.j4a(152, []);
+    var again = this$0.b4d_1.c48(tmp, WebTimer$rest$lambda$lambda(this$0));
     $card.append(again);
     return again.focus();
   };
 }
 function WebTimer(parent, words, buttons, store, minutes, listener) {
   Companion_getInstance_79();
-  this.y4c_1 = words;
-  this.z4c_1 = buttons;
-  this.a4d_1 = store;
-  this.b4d_1 = listener;
-  this.c4d_1 = new Countdown(TimerRules_getInstance().k45(this.a4d_1.e45(), minutes));
-  this.d4d_1 = element('div', 'panel clock', []);
-  this.e4d_1 = element('div', 'bubble', []);
-  this.f4d_1 = element('div', 'layer gate', []);
-  this.g4d_1 = null;
-  this.h4d_1 = 0.0;
-  this.i4d_1 = new Long(0, 0);
-  this.j4d_1 = 0;
-  this.k4d_1 = false;
-  show(this.e4d_1, false);
-  show(this.f4d_1, false);
-  parent.append(this.d4d_1, this.e4d_1, this.f4d_1);
+  this.a4d_1 = words;
+  this.b4d_1 = buttons;
+  this.c4d_1 = store;
+  this.d4d_1 = listener;
+  this.e4d_1 = new Countdown(TimerRules_getInstance().k45(this.c4d_1.e45(), minutes));
+  this.f4d_1 = element('div', 'panel clock', []);
+  this.g4d_1 = element('div', 'bubble', []);
+  this.h4d_1 = element('div', 'layer gate', []);
+  this.i4d_1 = null;
+  this.j4d_1 = 0.0;
+  this.k4d_1 = new Long(0, 0);
+  this.l4d_1 = 0;
+  this.m4d_1 = false;
+  show(this.g4d_1, false);
+  show(this.h4d_1, false);
+  parent.append(this.f4d_1, this.g4d_1, this.h4d_1);
   updateLabel(this);
 }
-protoOf(WebTimer).s4d = function (words) {
-  this.y4c_1 = words;
+protoOf(WebTimer).u4d = function (words) {
+  this.a4d_1 = words;
   updateLabel(this);
 };
-protoOf(WebTimer).p4b = function () {
-  if (this.k4d_1 || !(this.g4d_1 == null))
+protoOf(WebTimer).r4b = function () {
+  if (this.m4d_1 || !(this.i4d_1 == null))
     return Unit_instance;
-  this.h4d_1 = now(this);
+  this.j4d_1 = now(this);
   var tmp = this;
   // Inline function 'kotlin.js.unsafeCast' call
-  tmp.g4d_1 = get_window().setInterval(WebTimer$resume$lambda(this), 1000);
+  tmp.i4d_1 = get_window().setInterval(WebTimer$resume$lambda(this), 1000);
   tick(this);
 };
 protoOf(WebTimer).ld = function () {
-  var tmp0_safe_receiver = this.g4d_1;
+  var tmp0_safe_receiver = this.i4d_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     get_window().clearInterval(tmp0_safe_receiver);
-    var tmp = numberToLong(now(this) - this.h4d_1);
+    var tmp = numberToLong(now(this) - this.j4d_1);
     // Inline function 'kotlin.Long.minus' call
-    var this_0 = this.c4d_1.p45_1;
+    var this_0 = this.e4d_1.p45_1;
     var tmp$ret$2 = subtract(this_0, fromInt(1));
     var elapsed = coerceAtLeast_1(coerceAtMost_1(tmp, tmp$ret$2), new Long(0, 0));
-    this.c4d_1.r45(elapsed);
+    this.e4d_1.r45(elapsed);
   }
-  this.g4d_1 = null;
+  this.i4d_1 = null;
   save(this);
 };
-protoOf(WebTimer).w4e = function (minutes) {
-  this.c4d_1.s45(multiply(numberToLong(minutes), new Long(60000, 0)));
+protoOf(WebTimer).b4f = function (minutes) {
+  this.e4d_1.s45(multiply(numberToLong(minutes), new Long(60000, 0)));
   save(this);
   updateLabel(this);
 };
@@ -53290,32 +53366,32 @@ function Words(language) {
       noWhenBranchMatchedException();
       break;
   }
-  tmp.h4a_1 = tmp_0;
+  tmp.i4a_1 = tmp_0;
 }
-protoOf(Words).i4a = function (id, values) {
-  var tmp0_elvis_lhs = this.h4a_1 ? get_MALAY()[id - 1 | 0] : null;
+protoOf(Words).j4a = function (id, values) {
+  var tmp0_elvis_lhs = this.i4a_1 ? get_MALAY()[id - 1 | 0] : null;
   return fill_2(tmp0_elvis_lhs == null ? get_ENGLISH()[id - 1 | 0] : tmp0_elvis_lhs, values);
 };
-protoOf(Words).l4f = function (swipe) {
-  return swipe ? this.h4a_1 ? 'Leret atau ketik untuk mula' : 'Swipe or tap to start' : this.h4a_1 ? 'Tekan anak panah untuk mula' : 'Press an arrow to start';
+protoOf(Words).q4f = function (swipe) {
+  return swipe ? this.i4a_1 ? 'Leret atau ketik untuk mula' : 'Swipe or tap to start' : this.i4a_1 ? 'Tekan anak panah untuk mula' : 'Press an arrow to start';
 };
-protoOf(Words).k4g = function () {
-  return get_touchScreen() ? this.i4a(260, []) : this.h4a_1 ? 'Tekan Enter untuk teruskan' : 'Press Enter to go on';
+protoOf(Words).p4g = function () {
+  return get_touchScreen() ? this.j4a(266, []) : this.i4a_1 ? 'Tekan Enter untuk teruskan' : 'Press Enter to go on';
 };
-protoOf(Words).r4g = function () {
-  return this.h4a_1 ? 'Jumpa lagi nanti!' : 'See you later!';
+protoOf(Words).w4g = function () {
+  return this.i4a_1 ? 'Jumpa lagi nanti!' : 'See you later!';
 };
-protoOf(Words).v4f = function (language) {
+protoOf(Words).a4g = function (language) {
   var tmp;
   switch (language.k1_1) {
     case 0:
-      tmp = this.h4a_1 ? 'Ikut pelayar' : 'Same as browser';
+      tmp = this.i4a_1 ? 'Ikut pelayar' : 'Same as browser';
       break;
     case 1:
-      tmp = this.i4a(126, []);
+      tmp = this.j4a(126, []);
       break;
     case 2:
-      tmp = this.i4a(127, []);
+      tmp = this.j4a(127, []);
       break;
     default:
       noWhenBranchMatchedException();
@@ -53323,7 +53399,7 @@ protoOf(Words).v4f = function (language) {
   }
   return tmp;
 };
-protoOf(Words).w4f = function (graphics) {
+protoOf(Words).b4g = function (graphics) {
   var tmp;
   switch (graphics.k1_1) {
     case 0:
@@ -53339,9 +53415,9 @@ protoOf(Words).w4f = function (graphics) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).y4f = function (music) {
+protoOf(Words).d4g = function (music) {
   var tmp;
   switch (music.k1_1) {
     case 0:
@@ -53357,10 +53433,10 @@ protoOf(Words).y4f = function (music) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).z4f = function (minutes) {
-  return minutes === 60 ? this.i4a(124, []) : this.i4a(123, [minutes]);
+protoOf(Words).e4g = function (minutes) {
+  return minutes === 60 ? this.j4a(124, []) : this.j4a(123, [minutes]);
 };
 protoOf(Words).i3h = function (fruit) {
   var tmp;
@@ -53384,15 +53460,15 @@ protoOf(Words).i3h = function (fruit) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
 protoOf(Words).a3k = function (friend) {
-  return this.i4a(MiniWords_instance.a3k(friend), []);
+  return this.j4a(MiniWords_instance.a3k(friend), []);
 };
-protoOf(Words).u4f = function (mode) {
-  return this.i4a(mode.equals(GameMode_KIDS_getInstance()) ? 11 : 12, []);
+protoOf(Words).z4f = function (mode) {
+  return this.j4a(mode.equals(GameMode_KIDS_getInstance()) ? 11 : 12, []);
 };
-protoOf(Words).x4f = function (sound) {
+protoOf(Words).c4g = function (sound) {
   var tmp;
   switch (sound.k1_1) {
     case 0:
@@ -53408,9 +53484,9 @@ protoOf(Words).x4f = function (sound) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).a4g = function (controls) {
+protoOf(Words).f4g = function (controls) {
   var tmp;
   switch (controls.k1_1) {
     case 0:
@@ -53426,9 +53502,9 @@ protoOf(Words).a4g = function (controls) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).h4f = function (landmark) {
+protoOf(Words).m4f = function (landmark) {
   var tmp;
   switch (landmark.k1_1) {
     case 0:
@@ -53456,9 +53532,9 @@ protoOf(Words).h4f = function (landmark) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).j4a = function (area) {
+protoOf(Words).k4a = function (area) {
   var tmp;
   switch (area.k1_1) {
     case 0:
@@ -53486,9 +53562,9 @@ protoOf(Words).j4a = function (area) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).i4f = function (area, daytime) {
+protoOf(Words).n4f = function (area, daytime) {
   var tmp;
   switch (area.k1_1) {
     case 0:
@@ -53516,9 +53592,9 @@ protoOf(Words).i4f = function (area, daytime) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
-protoOf(Words).b4g = function (cause) {
+protoOf(Words).g4g = function (cause) {
   var tmp;
   switch (cause == null ? -1 : cause.k1_1) {
     case 1:
@@ -53562,7 +53638,7 @@ protoOf(Words).b4g = function (cause) {
       noWhenBranchMatchedException();
       break;
   }
-  return this.i4a(tmp, []);
+  return this.j4a(tmp, []);
 };
 function fruitPicture(fruit) {
   var tmp;
@@ -53612,8 +53688,8 @@ function fillHearts(box, remaining, max) {
 }
 function Words$landmark$ref(p0) {
   return constructCallableReference(function (p0_0) {
-    return p0.h4f(p0_0);
-  }, 1, 0, 17, 'landmark', [p0]);
+    return p0.m4f(p0_0);
+  }, 1, 0, 20, 'landmark', [p0]);
 }
 //region block: post-declaration
 protoOf(InternalHashMap).o4 = containsAllEntries;
