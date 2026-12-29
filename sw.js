@@ -50,8 +50,8 @@ const FILES = {
  "img/ic_tale_kerbau.svg": "3c3c116b35bde2a52d54650ae8e926ca3e439ac30089f735d8bdc4dfeb1ee011",
  "img/ic_tale_siput.svg": "b6a928d0aab3f710c57749d235dc5ef74d1620c6b28396077528659ea5ee5b04",
  "img/ic_tale_timun.svg": "3221519ba1c51b99420dd8f3fa3f2174556ac41d38914a0ff7905ea3cdc59a49",
- "index.html": "98afb4275f01beec8682b96ee83cc8896c65cc6bc5fc58a71f37234764881eae",
- "kancil.mjs": "3da0cf47a5c4b230a2eff80ac546c500e97e5112e3a0ec2020b0c772cfedd664",
+ "index.html": "23608aa1e79061633f36c7765117bb56acd795e49331fb2f59a32f9e64de65a4",
+ "kancil.mjs": "644ac3ca43794b885baa4e72d0069cb3de65d22b79595c4b172b6339dab66ac4",
  "kancil.webmanifest": "03245c16fa0cfdaba106de609f23b422fae98f43e5a16284d96ea8dca0259960",
  "sound/amb_crickets.wav": "093d2cf713618150143ada2ae62fa99fbd9a25a8fb2a052ef7d2f3c0b0dae08a",
  "sound/amb_forest.wav": "0c378e10430319b30b1f07bec8269ab11e7c9ed7f8f4b639d83f8336a1163bf4",
@@ -98,7 +98,7 @@ const FILES = {
  "sound/sfx_ui_select.wav": "8bec276eb62eb4c15d98069ec53f051287ccb93dbbeb0930189a8c7b58e2f517",
  "sound/sfx_whistle.wav": "7585504724abfe74ac225a5d3d079b1dc5d3078c780f9d01794bbad1569aacf3",
  "sound/sfx_wings.wav": "bd4bb848a5a78b572302211b3b407da5ef87359da03ccf47cec61130701b2d8b",
- "style.css": "cad83ea063bd46fec0ff4912decbfa3204c1db3fca08e991f6f6ba80a366717c"
+ "style.css": "9b755653503f1f08967df535aad3369939bab4bdae42e999d0269efac51f08f6"
 };
 
 const PREFIX = "kancil-";

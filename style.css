@@ -234,7 +234,7 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 }
 
 /* My kampung: one low line and a row, so the village shows below. */
-.layer .card.village { gap: 0; padding-block: .5rem .4rem; }
+.layer .card.village { gap: 0; padding-block: .5rem .4rem; width: auto; }
 .heading { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .2rem 1.6rem; }
 .heading .choice { width: auto; padding-inline: 1.6rem; }
 
