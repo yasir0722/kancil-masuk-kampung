@@ -198,10 +198,16 @@ p + .choice, h2 + .choice { margin-top: .7rem; }
 @media (orientation: portrait) { .two .owner.of-0, .race:not(.two) .track { top: var(--edge-top); } .two .track { top: calc(var(--edge-top) + 3.6rem); } }
 .counting.for-two .hint { top: calc(var(--edge-top) + 4.6rem); bottom: auto; }
 @media (orientation: portrait) { .counting.for-two .hint { top: calc(var(--edge-top) + 8rem); } }
-/* The mini games, two to a row; an odd one out has a row to itself. */
+/* The mini games, two to a row, or three where the screen is wide; one left over has a row to itself. */
 .minis { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem .5rem; width: 100%; flex: none; margin-top: .5rem; }
 .minis .choice { margin-top: 0; padding: .35rem .3rem .4rem; font-size: 1.05rem; line-height: 1.25; flex-direction: column; flex-wrap: nowrap; }
 .minis .choice:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (orientation: landscape) {
+  .layer .card.mini:has(.minis) { width: min(33rem, 100%); }
+  .minis { grid-template-columns: repeat(3, 1fr); }
+  .minis .choice:last-child:nth-child(odd) { grid-column: auto; }
+  .minis .choice:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+}
 .level { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .1rem .9rem; }
 .stars { letter-spacing: .1em; white-space: nowrap; }
 .won-stars { font-size: 3.4rem; line-height: 1.2; letter-spacing: .1em; color: var(--focus); }
